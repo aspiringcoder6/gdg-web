@@ -1,0 +1,8 @@
+@tailwind components;
+
+@layer components {
+  .header {
+    --header-text: hsl(197, 4%, 34%);
+    @apply flex items-center justify-between px-80 py-6 text-[var(--header-text)] shadow-md sticky;
+  }
+}
