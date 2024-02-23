@@ -1,0 +1,11 @@
+@tailwind components;
+
+@layer components {
+  .hero {
+    @apply flex flex-col justify-center bg-[url('../assets/image/error-bg.png')] bg-cover bg-[12%_10%] w-[110%] bg-no-repeat relative z-10;
+  }
+
+  .polygon {
+    clip-path: circle(67.5% at 62% 50%);
+  }
+}
