@@ -8,8 +8,8 @@ import {
 } from "@/components/ui/carousel";
 import Image from "next/image";
 import grp_1 from "@/assets/image/grp1.jpg";
-import grp_2 from "@/assets/image/grp2.jpg";
-import grp_3 from "@/assets/image/grp3.jpg";
+import glr_2 from "@/assets/image/glr2.png";
+import grp_3 from "@/assets/image/glr3.png";
 import { useEffect } from "react";
 
 export default function ImageSlide() {
@@ -38,7 +38,7 @@ export default function ImageSlide() {
             <Image src={grp_1} alt="GDSC" />
           </CarouselItem>
           <CarouselItem>
-            <Image src={grp_2} alt="GDSC" />
+            <Image src={glr_2} alt="GDSC" />
           </CarouselItem>
           <CarouselItem>
             <Image src={grp_3} alt="GDSC" />

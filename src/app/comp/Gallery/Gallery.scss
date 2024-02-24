@@ -1,0 +1,11 @@
+@tailwind components;
+
+@layer components {
+  .gallery {
+    @apply grid grid-cols-6 grid-rows-4 w-max gap-x-4 gap-y-4 mx-auto mt-12;
+  }
+
+  .gallery-item {
+    @apply w-max;
+  }
+}

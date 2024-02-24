@@ -1,30 +1,42 @@
 import "./page.scss";
 import banner from "../assets/image/hero.png";
 import ImageSlide from "./comp/HeroSlide/HeroSlide";
+import Gallery from "./comp/Gallery/Gallery";
 
 export default function Page() {
   return (
-    <section className="h-max grid grid-cols-2 bg-slate-200 bg-opacity-75">
-      <section className="hero">
-        <article className="pl-52">
-          <h1 className="text-6xl mb-2">We are in together</h1>
-          <h2 className="text-9xl font-semibold mb-8 mt-2">
-            <span className="text-red-600">G</span>
-            <span className="text-green-600">D</span>
-            <span className="text-yellow-500">S</span>
-            <span className="text-blue-600">C</span>
-            <span className="text-red-600">-HUST</span>
-          </h2>
-          <p className="text-2xl me-16 pr-40 leading-10">
-            Google Development Student Clubs (GDSC) là một cộng đồng sinh viên
-            của các trường đại học được hỗ trợ bởi Google. Tham gia vào GDSC,
-            sinh viên có thể mở rộng kiến thức của mình trong một môi trường hợp
-            tác, gắn kết và góp phần xây dựng các sản phẩm hỗ trợ cho các doanh
-            nghiệp và cộng đồng.
-          </p>
-        </article>
+    <>
+      <section className="h-max grid grid-cols-2 bg-slate-200 bg-opacity-75">
+        <section className="hero">
+          <article className="pl-52">
+            <h1 className="text-6xl mb-2">We are in together</h1>
+            <h2 className="text-9xl font-semibold mb-8 mt-2">
+              <span className="text-red-600">G</span>
+              <span className="text-green-600">D</span>
+              <span className="text-yellow-500">S</span>
+              <span className="text-blue-600">C</span>
+              <span className="text-red-600">-HUST</span>
+            </h2>
+            <p className="text-2xl me-20 pr-80 leading-10">
+              Là một thành viên trong mạng lưới Google Developer Student Clubs
+              (GDSC) toàn cầu, GDSC-HUST luôn cố gắng mang lại một cộng đồng
+              lành mạnh, phát triển kỹ năng chuyên môn cũng như các kỹ năng mềm
+              tới cho toàn thể sinh viên đam mê công nghệ tại Đại học Bách Khoa
+              Hà Nội.
+            </p>
+          </article>
+        </section>
+        <ImageSlide />
       </section>
-      <ImageSlide />
-    </section>
+      <main className="max-w-[1800px] mx-auto mb-[100rem]">
+        <section className="features">
+          <h1>
+            Highlights of <span className="text-red-600">GDSC-HUST</span>
+          </h1>
+          <p>Google Development Student Club</p>
+        </section>
+        <Gallery />
+      </main>
+    </>
   );
 }
