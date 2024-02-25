@@ -31,7 +31,7 @@ const DisplayImage = (props: GalleryItemProps) => {
       className={cn("gallery-item", props.className?.box)}
       initial={props.initialStyle}
       whileInView={props.inView}
-      transition={{ duration: 0.5 }}
+      transition={{ duration: 0.15, ease: "easeInOut" }}
       viewport={{ amount: "all" }}>
       <Image
         src={props.src}
@@ -51,17 +51,16 @@ export default function Gallery() {
         className={{ box: "" }}
         alt="test"
         width={250}
-        initialStyle={{ opacity: 0, y: 100 }}
+        initialStyle={{ opacity: 0, y: -100 }}
         inView={{ opacity: 1, y: 0 }}
       />
-
       <DisplayImage
         src={test_2}
         alt="test"
         className={{ box: "col-span-2", image: "h-full" }}
         width={525}
-        initialStyle={{ opacity: 0, y: 100 }}
-        inView={{ opacity: 1, y: 0 }}
+        initialStyle={{ opacity: 0, scale: 0 }}
+        inView={{ opacity: 1, scale: 1 }}
       />
       <DisplayImage
         src={test}
