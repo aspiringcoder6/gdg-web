@@ -2,7 +2,7 @@
 
 @layer components {
   .gallery {
-    @apply grid grid-cols-6 p-4 mt-40 grid-rows-4 gap-x-4 w-max gap-y-4 mx-auto;
+    @apply grid grid-cols-6 p-4 mt-32 grid-rows-4 gap-x-4 w-max gap-y-4 mx-auto;
   }
 
   .gallery-item {
