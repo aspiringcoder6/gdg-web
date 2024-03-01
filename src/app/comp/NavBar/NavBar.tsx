@@ -9,7 +9,7 @@ export default function NavBar() {
 
   return (
     <nav>
-      <ul className="flex gap-10 text-xl font-semibold tracking-[0.25px]">
+      <ul className="flex gap-10 text-lg font-semibold tracking-[0.25px]">
         <li className="flex flex-col group">
           <Link href="/" className="link">
             Trang chủ
@@ -17,8 +17,7 @@ export default function NavBar() {
           <span
             className={`deco${
               pathname.match(/^\/$/g) ? " active" : " "
-            } group-hover:w-1/2`}
-          ></span>
+            } group-hover:w-1/2`}></span>
         </li>
         <li className="flex flex-col group">
           <Link href="/about" className="link">
@@ -27,8 +26,7 @@ export default function NavBar() {
           <span
             className={`deco${
               pathname.includes("/about") ? " active" : " "
-            } group-hover:w-1/2`}
-          ></span>
+            } group-hover:w-1/2`}></span>
         </li>
         <li className="flex flex-col group">
           <Link href="/contact" className="link">
@@ -37,8 +35,7 @@ export default function NavBar() {
           <span
             className={`deco${
               pathname.includes("/contact") ? " active" : " "
-            } group-hover:w-1/2`}
-          ></span>
+            } group-hover:w-1/2`}></span>
         </li>
       </ul>
     </nav>

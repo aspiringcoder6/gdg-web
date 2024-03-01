@@ -30,7 +30,7 @@ export default function Page() {
         </section>
         <ImageSlide />
       </section>
-      <main className="max-w-[1800px] mx-auto mb-[50rem]">
+      <main className="max-w-[1800px] mx-auto mb-8">
         <section className="features">
           <h1>
             Highlights of <span className="text-red-600">GDSC-HUST</span>
