@@ -66,22 +66,19 @@ export default function Footer() {
                 <Link
                   href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
                   className="hover:text-blue-500 mr-5"
-                  target="_blank"
-                >
+                  target="_blank">
                   <FontAwesomeIcon icon={faGoogle} />
                 </Link>
                 <Link
                   href="https://www.facebook.com/gdsc.hust"
                   className="hover:text-blue-500 mr-5"
-                  target="_blank"
-                >
+                  target="_blank">
                   <FontAwesomeIcon icon={faFacebookF} />
                 </Link>
                 <Link
                   href="https://www.linkedin.com/company/gdsc-hust/mycompany/"
                   className="hover:text-blue-500 mr-5"
-                  target="_blank"
-                >
+                  target="_blank">
                   <FontAwesomeIcon icon={faLinkedin} />
                 </Link>
                 <Link

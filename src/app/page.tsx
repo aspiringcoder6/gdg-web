@@ -1,7 +1,7 @@
 import "./page.scss";
 import banner from "../assets/image/hero.png";
-import ImageSlide from "./comp/HeroSlide/HeroSlide";
-import Gallery from "./comp/Gallery/Gallery";
+import ImageSlide from "./comp/Homepage/HeroSlide/HeroSlide";
+import Gallery from "./comp/Homepage/Gallery/Gallery";
 
 export default function Page() {
   return (
