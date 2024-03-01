@@ -2,7 +2,7 @@
 
 @layer components {
   .hero {
-    @apply flex flex-col justify-center /* bg-[url('../assets/image/error-bg.png')] */ bg-cover bg-[12%_10%] w-[110%] bg-no-repeat bg-opacity-20 relative z-10;
+    @apply flex flex-col justify-center bg-[url('../assets/image/error-bg.png')]  bg-cover bg-[12%_10%] w-[110%] bg-no-repeat bg-opacity-20 relative z-10;
   }
 
   .polygon {
