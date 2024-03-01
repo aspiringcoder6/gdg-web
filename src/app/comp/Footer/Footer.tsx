@@ -6,6 +6,7 @@ import {
   faFacebookF,
   faGoogle,
   faLinkedin,
+  faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
 import logo from "@/assets/image/logo.png";
 import demo from "@/assets/image/hero.png";
@@ -25,10 +26,10 @@ export default function Footer() {
 
             <div className="mb-10 mx-auto">
               <div className="text-xl text-gray-500">Liên hệ</div> <br></br>
-              <div className="mb-2">
-                <p className="text-gray-600">Số điện thoại: </p> 037 828 3131
+              <div className="mb-3">
+                <p className="text-gray-600">Số điện thoại: </p> 037 838 3131
               </div>
-              <div className="mb-2">
+              <div className="mb-3">
                 <p className="text-gray-600">Thời gian hoạt động: </p> Thứ Hai -
                 Thứ Sáu | 8 AM - 11 PM
               </div>
@@ -40,30 +41,28 @@ export default function Footer() {
               <br></br>
               <ul>
                 <Link href="/">
-                  <li className="mb-0.5 hover:text-blue-500">
+                  <li className="mb-1 hover:text-blue-500">
                     {`>`} Về chúng tôi
                   </li>
                 </Link>
                 <Link href="/">
-                  <li className="mb-0.5 hover:text-blue-500">
-                    {`>`} Thành viên
-                  </li>
+                  <li className="mb-1 hover:text-blue-500">{`>`} Thành viên</li>
                 </Link>
                 <Link href="/">
-                  <li className="mb-0.5 hover:text-blue-500">{`>`} Sự kiện</li>
+                  <li className="mb-1 hover:text-blue-500">{`>`} Sự kiện</li>
                 </Link>
                 <Link href="/">
-                  <li className="mb-0.5 hover:text-blue-500">{`>`} Blogs</li>
+                  <li className="mb-1 hover:text-blue-500">{`>`} Blogs</li>
                 </Link>
                 <Link href="/">
-                  <li className="mb-0.5 hover:text-blue-500">{`>`} Liên hệ</li>
+                  <li className="mb-1 hover:text-blue-500">{`>`} Liên hệ</li>
                 </Link>
               </ul>
             </div>
 
             <div className="mb-10 mx-auto text-gray-500">
               <div className="text-xl">Liên kết</div> <br></br>
-              <div className="flex justify-start text-lg">
+              <div className="flex justify-start text-xl">
                 <Link
                   href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
                   className="hover:text-blue-500 mr-5"
@@ -84,6 +83,13 @@ export default function Footer() {
                   target="_blank"
                 >
                   <FontAwesomeIcon icon={faLinkedin} />
+                </Link>
+                <Link
+                  href="https://www.youtube.com/@gdsc-hanoiuniversityofscie5925"
+                  className="hover:text-blue-500 mr-5"
+                  target="_blank"
+                >
+                  <FontAwesomeIcon icon={faYoutube} />
                 </Link>
               </div>
             </div>
