@@ -3,7 +3,10 @@ import { Montserrat } from "next/font/google";
 import "./globals.css";
 import Header from "./comp/Header/Header";
 import Footer from "./comp/Footer/Footer";
+import { config } from "@fortawesome/fontawesome-svg-core";
+import "@fortawesome/fontawesome-svg-core/styles.css";
 
+config.autoAddCss = false;
 const inter = Montserrat({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
