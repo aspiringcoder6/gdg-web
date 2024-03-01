@@ -25,7 +25,8 @@ export default function Footer() {
             </div>
 
             <div className="mb-10 mx-auto">
-              <div className="text-xl text-gray-500">Liên hệ</div> <br></br>
+              <div className="text-xl text-gray-500 font-semibold">Liên hệ</div>{" "}
+              <br></br>
               <div className="mb-3">
                 <p className="text-gray-600">Số điện thoại: </p> 037 838 3131
               </div>
@@ -37,7 +38,9 @@ export default function Footer() {
               Bà Trưng, Hà Nội
             </div>
             <div className="mb-10 mx-auto">
-              <div className="text-xl text-gray-500">Truy cập nhanh</div>{" "}
+              <div className="text-xl text-gray-500 font-semibold">
+                Truy cập nhanh
+              </div>{" "}
               <br></br>
               <ul>
                 <Link href="/">
@@ -61,7 +64,7 @@ export default function Footer() {
             </div>
 
             <div className="mb-10 mx-auto text-gray-500">
-              <div className="text-xl">Liên kết</div> <br></br>
+              <div className="text-xl font-semibold">Liên kết</div> <br></br>
               <div className="flex justify-start text-xl">
                 <Link
                   href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
@@ -87,8 +90,7 @@ export default function Footer() {
                 <Link
                   href="https://www.youtube.com/@gdsc-hanoiuniversityofscie5925"
                   className="hover:text-blue-500 mr-5"
-                  target="_blank"
-                >
+                  target="_blank">
                   <FontAwesomeIcon icon={faYoutube} />
                 </Link>
               </div>
