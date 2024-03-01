@@ -8,21 +8,23 @@ export default function Page() {
     <>
       <section className="h-max grid grid-cols-2 bg-slate-200 bg-opacity-75">
         <section className="hero">
-          <article className="pl-52">
-            <h1 className="text-6xl mb-2">We are in together</h1>
-            <h2 className="text-9xl font-semibold mb-8 mt-2">
+          <article className="pl-28">
+            <h1 className="text-4xl mb-3">We are in together</h1>
+            <h2 className="text-7xl font-semibold mb-6 mt-2">
               <span className="text-red-600">G</span>
               <span className="text-green-600">D</span>
               <span className="text-yellow-500">S</span>
               <span className="text-blue-600">C</span>
               <span className="text-red-600">-HUST</span>
             </h2>
-            <p className="text-2xl me-20 pr-80 leading-10">
+            <p className="text-lg me-32 leading-10">
               Là một thành viên trong mạng lưới Google Developer Student Clubs
-              (GDSC) toàn cầu, GDSC-HUST luôn cố gắng mang lại một cộng đồng
-              lành mạnh, phát triển kỹ năng chuyên môn cũng như các kỹ năng mềm
-              tới cho toàn thể sinh viên đam mê công nghệ tại Đại học Bách Khoa
-              Hà Nội.
+              (GDSC) toàn cầu, GDSC-HUST luôn cố gắng trở thành một cộng đồng
+              chung lành mạnh{" "}
+              {/*phát triển kỹ năng chuyên môn cũng như các kỹ năng mềm
+              tới*/}{" "}
+              cho toàn thể sinh viên đam mê công nghệ tại Đại học Bách Khoa Hà
+              Nội.
             </p>
           </article>
         </section>

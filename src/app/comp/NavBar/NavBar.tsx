@@ -9,7 +9,7 @@ export default function NavBar() {
 
   return (
     <nav>
-      <ul className="flex gap-12 text-2xl font-semibold tracking-[0.25px]">
+      <ul className="flex gap-10 text-xl font-semibold tracking-[0.25px]">
         <li className="flex flex-col group">
           <Link href="/" className="link">
             Trang chủ
