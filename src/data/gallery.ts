@@ -16,6 +16,7 @@ import test_9 from "@/assets/image/test_9.jpg";
 import test_8_5 from "@/assets/image/test_8-5.jpg";
 import test_11 from "@/assets/image/test_11.jpg";
 import test_12 from "@/assets/image/test_12.jpg";
+import test_13 from "@/assets/image/test_13.jpg";
 
 export interface GalleryItemProps {
   src: StaticImageData;
@@ -27,8 +28,8 @@ export interface GalleryItemProps {
 
 export const gallery_items: GalleryItemProps[] = [
   {
-    src: test_7,
-    alt: "test_7",
+    src: test,
+    alt: "test",
     width: 200,
     style_aos: "fade-up-right",
   },
@@ -76,8 +77,8 @@ export const gallery_items: GalleryItemProps[] = [
   },
 
   {
-    src: test,
-    alt: "test",
+    src: test_13,
+    alt: "test_13",
     width: 200,
     style_aos: "zoom-out-down",
   },
