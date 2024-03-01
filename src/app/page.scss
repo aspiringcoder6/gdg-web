@@ -1,0 +1,23 @@
+@tailwind components;
+
+@layer components {
+  .hero {
+    @apply flex flex-col justify-center bg-[url('../assets/image/error-bg.png')] bg-cover bg-[12%_10%] w-[110%] bg-no-repeat bg-opacity-20 relative z-10;
+  }
+
+  .polygon {
+    clip-path: circle(67.5% at 62% 50%);
+  }
+
+  .features {
+    @apply mt-20;
+
+    h1 {
+      @apply text-7xl text-center mb-6 mt-24 font-semibold tracking-[0.015rem];
+    }
+
+    p {
+      @apply text-center text-[1.7rem] tracking-[0.015rem] text-slate-500;
+    }
+  }
+}
