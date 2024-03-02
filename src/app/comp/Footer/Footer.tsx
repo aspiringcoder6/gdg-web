@@ -8,9 +8,7 @@ import {
   faLinkedin,
   faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
-import logo from "@/assets/image/logo.png";
-import demo from "@/assets/image/hero.png";
-import logo2 from "@/assets/image/gdsc logo.svg";
+import logo2 from "@/assets/image/logo2.png";
 
 export default function Footer() {
   const curr_year = new Date().getFullYear();
@@ -22,7 +20,12 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-2 font-normal">
             <section className="mb-10 mx-auto">
               <Link href="/">
-                <Image src={logo2} alt="logo" width={300} />
+                <Image
+                  src={logo2}
+                  alt="logo"
+                  width={350}
+                  className="-ml-6 -mt-3"
+                />
               </Link>
             </section>
 
@@ -31,6 +34,9 @@ export default function Footer() {
               <br></br>
               <h2 className="mb-3">
                 <p className="text-gray-600">Số điện thoại: </p> 037 838 3131
+              </h2>
+              <h2 className="mb-3">
+                <p className="text-gray-600">Email: </p> dsc.hust.2020@gmail.com
               </h2>
               <h2 className="mb-3">
                 <p className="text-gray-600">Thời gian hoạt động: </p> Thứ Hai -
@@ -102,7 +108,7 @@ export default function Footer() {
             <section className="mb-10 mx-auto">
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14898.762303292177!2d105.845658!3d21.005037!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ad5569f4fbf1%3A0x5bf30cadcd91e2c3!2zQ-G7lW5nIFRy4bqnbiDEkOG6oWkgTmdoxKlhIC0gxJDhuqFpIEjhu41jIELDoWNoIEtob2EgSMOgIE7hu5lp!5e0!3m2!1svi!2sus!4v1709368079475!5m2!1svi!2sus"
-                className="border-none rounded-2xl w-80 h-60"
+                className="border-none rounded-2xl w-[22.5rem] h-[16rem]"
                 allowFullScreen={true}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
