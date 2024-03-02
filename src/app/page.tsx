@@ -61,7 +61,6 @@ export default function Page() {
             width={275}
             className="bg-[url('../assets/image/abt-element.png')] bg-contain bg-[right_0.75rem_top_3rem] bg-no-repeat"
             data-aos="zoom-in-left"
-            data-aos-anchor-placement="bottom-bottom"
           />
           <div className="flex flex-col ml-8" data-aos="zoom-in-right">
             <h1 className="text-5xl mb-6 text-left leading-tight">
