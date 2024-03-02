@@ -9,6 +9,7 @@ import {
   faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
 import logo2 from "@/assets/image/logo2.png";
+import { faLocationArrow } from "@fortawesome/free-solid-svg-icons";
 
 export default function Footer() {
   const curr_year = new Date().getFullYear();
@@ -53,8 +54,13 @@ export default function Footer() {
               <br></br>
               <ul>
                 <Link href="/about">
-                  <li className="mb-1.5 hover:text-blue-500 hover:font-semibold transition-all ease-in-out">
-                    {">"} <span className="ml-0.5">Về chúng tôi</span>
+                  <li className="mb-1.5 group hover:text-blue-500 hover:font-semibold transition-all ease-in-out">
+                    <FontAwesomeIcon
+                      icon={faLocationArrow}
+                      className="rotate-45 mr-0.5 text-stone-400 group-hover:text-blue-500"
+                      size="xs"
+                    />
+                    <span className="ml-1.5">Về chúng tôi</span>
                   </li>
                 </Link>
                 {/*<Link href="/">
@@ -67,9 +73,13 @@ export default function Footer() {
                   <li className="mb-1 hover:text-blue-500">{`>`} Blogs</li>
                 </Link>*/}
                 <Link href="/">
-                  <li className="mb-1.5 hover:text-blue-500 hover:font-semibold transition-all ease-in-out">
-                    {`> `}
-                    <span className="ml-0.5">Liên hệ</span>
+                  <li className="mb-1.5 group hover:text-blue-500 hover:font-semibold transition-all ease-in-out">
+                    <FontAwesomeIcon
+                      icon={faLocationArrow}
+                      className="rotate-45 mr-0.5 text-stone-400 group-hover:text-blue-500"
+                      size="xs"
+                    />
+                    <span className="ml-1.5">Liên hệ</span>
                   </li>
                 </Link>
               </ul>
