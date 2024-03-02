@@ -53,12 +53,13 @@ export default function Page() {
             width={275}
             className="bg-[url('../assets/image/abt-element.png')] bg-contain bg-[right_0.75rem_top_3rem] bg-no-repeat"
             data-aos="zoom-in-left"
+            data-aos-anchor-placement="bottom-bottom"
           />
           <div className="flex flex-col ml-8" data-aos="zoom-in-right">
             <h1 className="text-5xl mb-6 text-left leading-tight">
               Tham gia cùng <br /> chúng mình
             </h1>
-            <Button className="text-3xl p-8 px-10 w-max rounded-full bg-stone-50 text-neutral-700 hover:bg-blue-600 hover:text-stone-100 shadow-lg font-semibold">
+            <Button className="text-3xl mt-1 p-8 px-10 w-max rounded-full bg-stone-50 text-neutral-700 hover:bg-blue-600 hover:text-stone-100 shadow-lg font-semibold">
               <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
               JOIN US
             </Button>

@@ -13,42 +13,45 @@ import demo from "@/assets/image/hero.png";
 import logo2 from "@/assets/image/gdsc logo.svg";
 
 export default function Footer() {
+  const curr_year = new Date().getFullYear();
+
   return (
     <footer>
       <div className="p-12 border-t-2 border-gray-300">
-        <div className="max-w-screen-2xl mx-auto ">
+        <div className="max-w-screen-2xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-2 font-normal">
-            <div className="mb-10 mx-auto">
+            <section className="mb-10 mx-auto">
               <Link href="/">
                 <Image src={logo2} alt="logo" width={300} />
               </Link>
-            </div>
+            </section>
 
-            <div className="mb-10 mx-auto">
-              <div className="text-xl text-gray-500 font-semibold">Liên hệ</div>{" "}
+            <section className="mb-10 mx-auto">
+              <h1 className="text-xl text-gray-500 font-semibold">Liên hệ</h1>{" "}
               <br></br>
-              <div className="mb-3">
+              <h2 className="mb-3">
                 <p className="text-gray-600">Số điện thoại: </p> 037 838 3131
-              </div>
-              <div className="mb-3">
+              </h2>
+              <h2 className="mb-3">
                 <p className="text-gray-600">Thời gian hoạt động: </p> Thứ Hai -
                 Thứ Sáu | 8 AM - 11 PM
-              </div>
-              <p className="text-gray-600">Địa chỉ: </p> Số 01, Đại Cồ Việt, Hai
-              Bà Trưng, Hà Nội
-            </div>
-            <div className="mb-10 mx-auto">
-              <div className="text-xl text-gray-500 font-semibold">
+              </h2>
+              <h2 className="text-gray-600">Địa chỉ: </h2> Số 01, Đại Cồ Việt,
+              Hai Bà Trưng, Hà Nội
+            </section>
+
+            <section className="mb-10 mx-auto">
+              <h1 className="text-xl text-gray-500 font-semibold">
                 Truy cập nhanh
-              </div>{" "}
+              </h1>
               <br></br>
               <ul>
-                <Link href="/">
-                  <li className="mb-1 hover:text-blue-500">
-                    {`>`} Về chúng tôi
+                <Link href="/about">
+                  <li className="mb-1.5 hover:text-blue-500 hover:font-semibold transition-all ease-in-out">
+                    {">"} <span className="ml-0.5">Về chúng tôi</span>
                   </li>
                 </Link>
-                <Link href="/">
+                {/*<Link href="/">
                   <li className="mb-1 hover:text-blue-500">{`>`} Thành viên</li>
                 </Link>
                 <Link href="/">
@@ -56,35 +59,35 @@ export default function Footer() {
                 </Link>
                 <Link href="/">
                   <li className="mb-1 hover:text-blue-500">{`>`} Blogs</li>
-                </Link>
+                </Link>*/}
                 <Link href="/">
-                  <li className="mb-1 hover:text-blue-500">{`>`} Liên hệ</li>
+                  <li className="mb-1.5 hover:text-blue-500 hover:font-semibold transition-all ease-in-out">
+                    {`> `}
+                    <span className="ml-0.5">Liên hệ</span>
+                  </li>
                 </Link>
               </ul>
-            </div>
+            </section>
 
-            <div className="mb-10 mx-auto text-gray-500">
-              <div className="text-xl font-semibold">Liên kết</div> <br></br>
+            <section className="mb-10 mx-auto text-gray-500">
+              <h1 className="text-xl font-semibold">Liên kết</h1> <br></br>
               <div className="flex justify-start text-xl">
                 <Link
                   href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
                   className="hover:text-blue-500 mr-5"
-                  target="_blank"
-                >
+                  target="_blank">
                   <FontAwesomeIcon icon={faGoogle} />
                 </Link>
                 <Link
                   href="https://www.facebook.com/gdsc.hust"
                   className="hover:text-blue-500 mr-5"
-                  target="_blank"
-                >
+                  target="_blank">
                   <FontAwesomeIcon icon={faFacebookF} />
                 </Link>
                 <Link
                   href="https://www.linkedin.com/company/gdsc-hust/mycompany/"
                   className="hover:text-blue-500 mr-5"
-                  target="_blank"
-                >
+                  target="_blank">
                   <FontAwesomeIcon icon={faLinkedin} />
                 </Link>
                 <Link
@@ -94,28 +97,30 @@ export default function Footer() {
                   <FontAwesomeIcon icon={faYoutube} />
                 </Link>
               </div>
-            </div>
+            </section>
 
-            <div className="mb-10 mx-auto">
-              <Image src={demo} alt="demo" width={300} />
-            </div>
+            <section className="mb-10 mx-auto">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14898.762303292177!2d105.845658!3d21.005037!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ad5569f4fbf1%3A0x5bf30cadcd91e2c3!2zQ-G7lW5nIFRy4bqnbiDEkOG6oWkgTmdoxKlhIC0gxJDhuqFpIEjhu41jIELDoWNoIEtob2EgSMOgIE7hu5lp!5e0!3m2!1svi!2sus!4v1709368079475!5m2!1svi!2sus"
+                className="border-none rounded-2xl w-80 h-60"
+                allowFullScreen={true}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </section>
           </div>
         </div>
       </div>
 
-      <div className="w-3/5 px-20 border-t-2 border-gray-200 ml-auto mr-auto">
-        <div className="max-w-7xl flex flex-col sm:flex-row py-4 mx-auto justify-between items-center">
-          <div className="mx-auto font-normal">
-            <div className="text-center">
-              <p>
-                Copyright © 2024
-                <span className="font-semibold"> GDSC-HUST</span>. All Rights
-                Reserved.
-              </p>
-            </div>
-          </div>
+      <section className="w-3/5 px-20 border-t-2 border-stone-300 mx-auto">
+        <div className="max-w-7xl flex flex-col sm:flex-row py-4 justify-center items-center font-normal">
+          <p>
+            Copyright © {curr_year}
+            <span className="font-semibold text-red-600"> GDSC-HUST</span>. All
+            Rights Reserved.
+          </p>
         </div>
-      </div>
+      </section>
     </footer>
   );
 }
