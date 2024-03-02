@@ -8,6 +8,14 @@ import join_us from "@/assets/image/join_us.png";
 import { Button } from "@/components/ui/button";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Trang chủ | GDSC-HUST",
+  openGraph: {
+    title: "Trang chủ | GDSC-HUST",
+  },
+};
 
 export default function Page() {
   return (

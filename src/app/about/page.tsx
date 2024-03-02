@@ -1,3 +1,9 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Về chúng tôi | GDSC-HUST",
+};
+
 export default function Page() {
   return (
     <div>
