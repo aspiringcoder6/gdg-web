@@ -42,11 +42,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.className} font-medium tracking-[0.01px]`}>
-        <article className="mx-auto">
-          <Header />
-          {children}
-          <Footer />
-        </article>
+        <Header />
+        {children}
+        <Footer />
       </body>
     </html>
   );

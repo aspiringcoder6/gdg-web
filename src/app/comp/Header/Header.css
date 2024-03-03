@@ -3,6 +3,10 @@
 @layer components {
   .header {
     --header-text: hsl(197, 4%, 34%);
-    @apply flex items-center justify-around py-6 text-[var(--header-text)] shadow-md sticky;
+    @apply flex items-center justify-around py-6 text-[var(--header-text)] bg-neutral-50 bg-opacity-90 shadow-md sticky top-0 z-50;
+  }
+
+  .logo {
+    @apply max-lg:w-64;
   }
 }

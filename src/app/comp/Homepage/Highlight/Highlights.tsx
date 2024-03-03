@@ -8,7 +8,7 @@ import {
 
 export default function Highlights() {
   return (
-    <section className="grid grid-cols-4 mx-40 gap-8 mt-20">
+    <section className="grid max-lg:grid-rows-4 lg:grid-cols-4 px-6 lg:mx-40 gap-8 mt-20">
       <article
         className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md"
         data-aos="zoom-in-right">
@@ -45,7 +45,7 @@ export default function Highlights() {
       </article>
       <article
         className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md"
-        data-aos="zoom-in-left">
+        data-aos="zoom-in-up">
         <FontAwesomeIcon
           icon={faHandshake}
           className="text-blue-600 text-5xl mb-4"

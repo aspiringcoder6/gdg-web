@@ -15,7 +15,8 @@ const config = {
       padding: "2rem",
     },
     screens: {
-      phone: "320px",
+      "phone-s": "320px",
+      "phone-m": "375px",
       "phone-l": "425px",
       sm: "576px",
       md: "768px",

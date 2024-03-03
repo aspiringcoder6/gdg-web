@@ -21,18 +21,20 @@ export default function Page() {
   return (
     <>
       <Animation />
-      <section className="h-max grid grid-cols-2 bg-slate-200 bg-opacity-75">
+      <section className="h-max flex flex-col-reverse lg:grid lg:grid-cols-2 bg-slate-200 bg-opacity-75">
         <section className="hero">
-          <article className="pl-28">
-            <h1 className="text-5xl mb-3">We are in together</h1>
-            <h2 className="text-8xl font-semibold mb-6 mt-2">
+          <article className="max-lg:p-6 lg:pl-28" data-aos="fade-right">
+            <h1 className="text-[1.75rem] max-lg:mt-2 max-lg:leading-5 lg:text-5xl lg:mb-3">
+              We are in together
+            </h1>
+            <h2 className="text-[3.5rem] lg:text-8xl font-semibold mb-3 lg:mb-6 lg:mt-2">
               <span className="text-red-600">G</span>
               <span className="text-green-600">D</span>
               <span className="text-yellow-500">S</span>
               <span className="text-blue-600">C</span>
               <span className="text-red-600">-HUST</span>
             </h2>
-            <p className="text-[1.35rem] me-32 pr-16 leading-10">
+            <p className="text-base leading-8 lg:text-[1.35rem] lg:me-32 lg:pr-16 lg:leading-10">
               Là một thành viên trong mạng lưới Google Developer Student Clubs
               (GDSC) toàn cầu, GDSC-HUST luôn cố gắng trở thành một cộng đồng
               chung lành mạnh{" "}
@@ -46,15 +48,16 @@ export default function Page() {
         <ImageSlide />
       </section>
       <main className="max-w-[1800px] mx-auto mb-20">
-        <section className="features">
+        <section className="features" data-aos="zoom-in-down">
           <h1>
-            Highlights of <span className="text-red-600">GDSC-HUST</span>
+            Highlights of <br className="lg:hidden" />
+            <span className="text-red-600">GDSC-HUST</span>
           </h1>
           <p>Google Development Student Club</p>
         </section>
         <Highlights />
         <Gallery />
-        <article className="flex items-center mx-auto w-max mt-20 bg-slate-300/50 pl-[3.75rem] pr-20 rounded-3xl bg-no-repeat bg-contain shadow-md">
+        <article className="max-lg:hidden flex max-lg:flex-col items-center mx-auto w-max mt-20 bg-slate-300/50 pl-[3.75rem] pr-20 rounded-3xl bg-no-repeat bg-contain shadow-md">
           <Image
             src={join_us}
             alt="Join Us"

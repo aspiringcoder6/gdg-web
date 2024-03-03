@@ -19,18 +19,18 @@ export default function Footer() {
       <div className="p-12 border-t-2 border-gray-300">
         <div className="max-w-screen-2xl mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-2 font-normal">
-            <section className="mb-10 mx-auto">
+            <section className="mb-6 mx-auto">
               <Link href="/">
                 <Image
                   src={logo2}
                   alt="logo"
                   width={350}
-                  className="-ml-6 -mt-3 opacity-90"
+                  className="lg:-ml-6 -mt-3 opacity-90"
                 />
               </Link>
             </section>
 
-            <section className="mb-10 mx-auto">
+            <section className="mb-10 max-lg:text-center">
               <h1 className="text-xl text-gray-500 font-semibold">Liên hệ</h1>{" "}
               <br></br>
               <h2 className="mb-3">
@@ -47,7 +47,7 @@ export default function Footer() {
               Hai Bà Trưng, Hà Nội
             </section>
 
-            <section className="mb-10 mx-auto">
+            <section className="mb-10 mx-auto max-lg:text-center">
               <h1 className="text-xl text-gray-500 font-semibold">
                 Truy cập nhanh
               </h1>
@@ -85,30 +85,30 @@ export default function Footer() {
               </ul>
             </section>
 
-            <section className="mb-10 mx-auto text-gray-500">
+            <section className="mb-10 mx-auto text-gray-500 max-lg:text-center">
               <h1 className="text-xl font-semibold">Liên kết</h1> <br></br>
-              <div className="flex justify-start text-xl">
+              <div className="flex text-xl gap-5">
                 <Link
                   href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
-                  className="hover:text-blue-500 mr-5"
+                  className="hover:text-blue-500"
                   target="_blank">
                   <FontAwesomeIcon icon={faGoogle} />
                 </Link>
                 <Link
                   href="https://www.facebook.com/gdsc.hust"
-                  className="hover:text-blue-500 mr-5"
+                  className="hover:text-blue-500"
                   target="_blank">
                   <FontAwesomeIcon icon={faFacebookF} />
                 </Link>
                 <Link
                   href="https://www.linkedin.com/company/gdsc-hust/mycompany/"
-                  className="hover:text-blue-500 mr-5"
+                  className="hover:text-blue-500"
                   target="_blank">
                   <FontAwesomeIcon icon={faLinkedin} />
                 </Link>
                 <Link
                   href="https://www.youtube.com/@gdsc-hanoiuniversityofscie5925"
-                  className="hover:text-blue-500 mr-5"
+                  className="hover:text-blue-500"
                   target="_blank">
                   <FontAwesomeIcon icon={faYoutube} />
                 </Link>
@@ -118,7 +118,7 @@ export default function Footer() {
             <section className="mb-10 mx-auto">
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14898.762303292177!2d105.845658!3d21.005037!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ad5569f4fbf1%3A0x5bf30cadcd91e2c3!2zQ-G7lW5nIFRy4bqnbiDEkOG6oWkgTmdoxKlhIC0gxJDhuqFpIEjhu41jIELDoWNoIEtob2EgSMOgIE7hu5lp!5e0!3m2!1svi!2sus!4v1709368079475!5m2!1svi!2sus"
-                className="border-none rounded-2xl w-[22.5rem] h-[16rem] shadow-md"
+                className="border-none rounded-2xl -ml-3 w-[18.5rem] h-[12.5rem] lg:w-[22.5rem] lg:h-[16rem] shadow-md"
                 allowFullScreen={true}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -128,12 +128,13 @@ export default function Footer() {
         </div>
       </div>
 
-      <section className="w-3/5 px-20 border-t-2 border-stone-300 mx-auto">
-        <div className="max-w-7xl flex flex-col sm:flex-row py-4 justify-center items-center font-normal">
+      <section className="w-3/4 lg:w-3/5 lg:px-20 border-t-2 border-stone-300 mx-auto">
+        <div className="max-w-7xl py-4 font-normal text-center">
           <p>
             Copyright © {curr_year}
-            <span className="font-semibold text-red-600"> GDSC-HUST</span>. All
-            Rights Reserved.
+            <span className="font-semibold text-red-600"> GDSC-HUST</span>.{" "}
+            <br className="lg:hidden" />
+            All Rights Reserved.
           </p>
         </div>
       </section>

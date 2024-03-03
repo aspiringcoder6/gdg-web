@@ -17,7 +17,7 @@ export default function Gallery() {
             src={item.src}
             alt={item.alt}
             width={item.width}
-            className={cn("mx-auto rounded-2xl", item.className?.image)}
+            className={cn("gallery-image", item.className?.image)}
           />
         </figure>
       ))}

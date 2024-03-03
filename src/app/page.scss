@@ -2,22 +2,24 @@
 
 @layer components {
   .hero {
-    @apply flex flex-col justify-center bg-[url('../assets/image/error-bg.png')]  bg-cover bg-[12%_10%] w-[110%] bg-no-repeat bg-opacity-20 relative z-10;
+    @apply flex flex-col justify-center lg:bg-[url('../assets/image/error-bg.png')] bg-cover bg-[12%_10%] lg:w-[110%] bg-no-repeat bg-opacity-20 relative z-10;
   }
 
-  .polygon {
-    clip-path: circle(67.5% at 62% 50%);
+  @media screen and (min-width: 976px) {
+    .polygon {
+      clip-path: circle(67.5% at 62% 50%);
+    }
   }
 
   .features {
-    @apply mt-20;
+    @apply lg:mt-20 -mt-6;
 
     h1 {
-      @apply text-6xl text-center mb-6 mt-24 font-semibold tracking-[0.015rem];
+      @apply text-5xl leading-tight lg:text-6xl text-center mb-6 mt-24 font-semibold tracking-[0.015rem];
     }
 
     p {
-      @apply text-center text-2xl tracking-[0.015rem] text-slate-500;
+      @apply text-center px-8 text-2xl tracking-[0.015rem] text-slate-500;
     }
   }
 }

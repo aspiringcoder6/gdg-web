@@ -1,16 +1,17 @@
 import "./Header.css";
 import logo from "@/assets/image/logo.png";
 import Image from "next/image";
-import NavBar from "../NavBar/NavBar";
+import { NavBar, MobileNavBar } from "../NavBar/NavBar";
 import Link from "next/link";
 
 export default function Header() {
   return (
-    <header className="header">
+    <header className="header" id="header">
       <Link href="/">
-        <Image src={logo} alt="GDSC logo" width={375} />
+        <Image src={logo} alt="GDSC logo" width={375} className="logo" />
       </Link>
       <NavBar />
+      <MobileNavBar />
     </header>
   );
 }
