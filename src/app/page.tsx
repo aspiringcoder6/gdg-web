@@ -27,7 +27,7 @@ export default function Page() {
             <h1 className="text-[1.75rem] max-lg:mt-2 max-lg:leading-5 lg:text-5xl lg:mb-3">
               We are in together
             </h1>
-            <h2 className="text-[3.5rem] lg:text-8xl font-semibold mb-3 lg:mb-6 lg:mt-2">
+            <h2 className="text-[3.25rem] lg:text-8xl font-semibold mb-3 lg:mb-6 lg:mt-2">
               <span className="text-red-600">G</span>
               <span className="text-green-600">D</span>
               <span className="text-yellow-500">S</span>
