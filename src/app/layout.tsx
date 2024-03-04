@@ -10,7 +10,6 @@ config.autoAddCss = false;
 const inter = Montserrat({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://gdsc-web.vercel.app/"),
   authors: [
     {
       name: "GDSC-HUST",
