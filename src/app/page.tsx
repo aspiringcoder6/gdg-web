@@ -24,7 +24,7 @@ export default function Page() {
       <section className="h-max flex flex-col-reverse lg:grid lg:grid-cols-2 bg-slate-200 bg-opacity-75">
         <section className="hero">
           <article className="max-lg:p-6 lg:pl-28" data-aos="fade-right">
-            <h1 className="text-[1.5rem] max-lg:mt-2 max-lg:leading-5 lg:text-5xl lg:mb-3">
+            <h1 className="text-[1.5rem] font-semibold text-stone-800 max-lg:mt-2 max-lg:leading-5 lg:text-5xl lg:mb-3">
               We are in together
             </h1>
             <h2 className="text-[3rem] lg:text-8xl font-semibold mb-3 lg:mb-6 lg:mt-2">
