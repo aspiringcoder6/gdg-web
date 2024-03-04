@@ -3,7 +3,7 @@ import { StaticImageData } from "next/image";
 import grp_2 from "@/assets/image/grp2.jpg";
 import test from "@/assets/image/test.jpg";
 import grp_3 from "@/assets/image/grp3.jpg";
-import grp_4 from "@/assets/image/grp_4.jpg";
+import grp_4 from "@/assets/image/grp4.jpg";
 import grp_5 from "@/assets/image/grp5.jpg";
 import grp_6 from "@/assets/image/grp6.jpg";
 import test_3 from "@/assets/image/test_3.jpg";
