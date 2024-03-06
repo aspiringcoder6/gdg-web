@@ -57,18 +57,20 @@ export default function Page() {
         </section>
         <Highlights />
         <Gallery />
-        <article className="flex max-lg:flex-col items-center mx-auto w-max mt-20 bg-slate-300/50 max-lg:px-6 max-lg:pb-8 lg:pl-[3.75rem] lg:pr-20 rounded-3xl bg-no-repeat bg-contain shadow-md">
+        <article className="flex max-lg:flex-col items-center mx-6 phone-l:mx-10 lg:mx-auto lg:w-max mt-20 bg-slate-300/50 max-lg:px-6 max-lg:pb-8 lg:pl-[3.75rem] lg:pr-20 rounded-3xl bg-no-repeat bg-contain shadow-md">
           <Image
             src={join_us}
             alt="Join Us"
             width={275}
-            className="bg-[url('../assets/image/abt-element.png')] bg-contain bg-[right_0.75rem_top_3rem] bg-no-repeat phone-s:w-[220px] phone-l:w-[250px]"
+            className="bg-[url('../assets/image/abt-element.png')] bg-contain bg-[right_0.75rem_top_3rem] bg-no-repeat phone-s:w-[240px] phone-l:w-[260px]"
           />
           <div className="flex flex-col lg:ml-8 mt-4" data-aos="zoom-in-right">
-            <h1 className="max-lg:font-semibold text-stone-800 text-[2rem] lg:text-5xl mb-4 lg:mb-6 lg:text-left leading-tight">
+            <h1
+              className="max-lg:font-semibold text-stone-800 text-[2rem] phone-l:text-4xl lg:text-5xl mb-4 lg:mb-6 lg:text-left"
+              id="callout">
               Tham gia cùng <br /> chúng mình
             </h1>
-            <Button className="text-xl lg:text-3xl mt-1 p-6 lg:p-8 lg:px-10 w-max rounded-full bg-blue-600 text-stone-100 lg:bg-stone-50 lg:text-neutral-700 hover:bg-blue-600 hover:text-stone-100 shadow-lg font-semibold">
+            <Button className="text-xl phone-l:text-2xl lg:text-3xl mt-1 p-6 phone-l:p-7 lg:p-8 lg:px-10 w-max rounded-full bg-blue-600 text-stone-100 lg:bg-stone-50 lg:text-neutral-700 hover:bg-blue-600 hover:text-stone-100 shadow-lg font-semibold">
               <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
               JOIN US
             </Button>

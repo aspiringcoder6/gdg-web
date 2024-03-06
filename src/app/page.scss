@@ -22,4 +22,8 @@
       @apply text-center px-8 text-2xl tracking-[0.015rem] text-slate-500;
     }
   }
+
+  #callout {
+    @apply leading-tight;
+  }
 }
