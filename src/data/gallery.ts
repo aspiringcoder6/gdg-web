@@ -42,7 +42,7 @@ export const gallery_items: GalleryItemProps[] = [
     width: portrait_img_w.desktop,
     className: {
       image:
-        "phone-s:max-lg:w-40 phone-m:max-lg:w-[170px] phone-l:max-lg:w-[180px]",
+        "phone-s:max-md:w-40 phone-m:max-lg:w-[170px] phone-l:max-md:w-[180px]",
     },
     style_aos: "fade-up-right",
   },
@@ -51,7 +51,8 @@ export const gallery_items: GalleryItemProps[] = [
     alt: "grp_5",
     width: group_img_w.desktop,
     className: {
-      box: `col-span-2 max-lg:hidden`,
+      box: `col-span-2 max-md:hidden`,
+      image: "md:max-lg:w-[352px]",
     },
     style_aos: "zoom-in-up",
   },
@@ -62,7 +63,7 @@ export const gallery_items: GalleryItemProps[] = [
     width: portrait_img_w.desktop,
     className: {
       image:
-        "phone-s:max-lg:w-40 phone-m:max-lg:w-[170px] phone-l:max-lg:w-[180px]",
+        "phone-s:max-md:w-40 phone-m:max-lg:w-[170px] phone-l:max-md:w-[180px]",
     },
     style_aos: "fade-down",
   },
@@ -81,7 +82,7 @@ export const gallery_items: GalleryItemProps[] = [
     className: {
       box: `col-span-2`,
       image:
-        "phone-s:max-lg:w-[332px] phone-m:max-lg:w-[352px] phone-l:max-lg:w-[372px]",
+        "phone-s:max-md:w-[332px] phone-m:max-lg:w-[352px] phone-l:max-md:w-[372px]",
     },
     style_aos: "zoom-in-up",
   },
@@ -93,7 +94,7 @@ export const gallery_items: GalleryItemProps[] = [
     className: {
       box: `col-span-2`,
       image:
-        "phone-s:max-lg:w-[332px] phone-m:max-lg:w-[352px] phone-l:max-lg:w-[372px]",
+        "phone-s:max-md:w-[332px] phone-m:max-lg:w-[352px] phone-l:max-md:w-[372px]",
     },
     style_aos: "zoom-in-up",
   },
@@ -103,9 +104,9 @@ export const gallery_items: GalleryItemProps[] = [
     width: portrait_img_w.desktop,
     className: {
       image:
-        "phone-s:max-lg:w-40 phone-m:max-lg:w-[170px] phone-l:max-lg:w-[180px]",
+        "phone-s:max-md:w-40 phone-m:max-lg:w-[170px] phone-l:max-md:w-[180px]",
     },
-    style_aos: "zoom-in-left",
+    style_aos: "zoom-in-right",
   },
   {
     src: test_4,
@@ -113,7 +114,7 @@ export const gallery_items: GalleryItemProps[] = [
     width: portrait_img_w.desktop,
     className: {
       image:
-        "phone-s:max-lg:w-40 phone-m:max-lg:w-[170px] phone-l:max-lg:w-[180px]",
+        "phone-s:max-md:w-40 phone-m:max-lg:w-[170px] phone-l:max-md:w-[180px]",
     },
     style_aos: "zoom-out-up",
   },
@@ -122,9 +123,9 @@ export const gallery_items: GalleryItemProps[] = [
     alt: "grp_6",
     width: group_img_w.desktop,
     className: {
-      box: `col-span-2`,
+      box: `col-span-2 md:max-lg:hidden`,
       image:
-        "phone-s:max-lg:w-[332px] phone-m:max-lg:w-[352px] phone-l:max-lg:w-[372px]",
+        "phone-s:max-md:w-[332px] phone-m:max-lg:w-[352px] phone-l:max-md:w-[372px]",
     },
     style_aos: "zoom-in-up",
   },
@@ -133,7 +134,7 @@ export const gallery_items: GalleryItemProps[] = [
     src: test_13,
     alt: "test_13",
     width: portrait_img_w.desktop,
-    className: { box: `max-lg:hidden` },
+    className: { box: `max-md:hidden`, image: "md:max-lg:w-[170px]" },
     style_aos: "zoom-out-down",
   },
 
@@ -141,7 +142,7 @@ export const gallery_items: GalleryItemProps[] = [
     src: test_5,
     alt: "test_5",
     width: portrait_img_w.desktop,
-    className: { box: `max-lg:hidden` },
+    className: { box: `max-md:hidden`, image: "md:max-lg:w-[170px]" },
     style_aos: "fade-right",
   },
   {
@@ -156,7 +157,8 @@ export const gallery_items: GalleryItemProps[] = [
     alt: "grp_3",
     width: group_img_w.desktop,
     className: {
-      box: `col-span-2 max-lg:hidden`,
+      box: `col-span-2 max-md:hidden`,
+      image: "md:max-lg:w-[352px]",
     },
     style_aos: "flip-up",
   },
@@ -164,7 +166,7 @@ export const gallery_items: GalleryItemProps[] = [
     src: test_3,
     alt: "test_3",
     width: portrait_img_w.desktop,
-    className: { box: `max-lg:hidden` },
+    className: { box: `max-md:hidden`, image: "md:max-lg:w-[170px]" },
     style_aos: "fade-up-left",
   },
   {
@@ -178,7 +180,7 @@ export const gallery_items: GalleryItemProps[] = [
     src: test_12,
     alt: "test_12",
     width: portrait_img_w.desktop,
-    className: { box: `max-lg:hidden` },
+    className: { box: `max-md:hidden`, image: "md:max-lg:w-[170px]" },
     style_aos: "zoom-out-up",
   },
 ];

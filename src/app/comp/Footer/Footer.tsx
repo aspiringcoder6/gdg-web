@@ -25,12 +25,12 @@ export default function Footer() {
                   src={logo2}
                   alt="logo"
                   width={350}
-                  className="lg:-ml-6 -mt-3 opacity-90"
+                  className="md:-ml-4 lg:-ml-6 -mt-3 opacity-90"
                 />
               </Link>
             </section>
 
-            <section className="mb-10 max-lg:text-center">
+            <section className="mb-10 max-md:text-center">
               <h1 className="text-xl text-gray-500 font-semibold">Liên hệ</h1>{" "}
               <br></br>
               <h2 className="mb-3">
@@ -47,7 +47,7 @@ export default function Footer() {
               Hai Bà Trưng, Hà Nội
             </section>
 
-            <section className="mb-10 mx-auto max-lg:text-center">
+            <section className="mb-10 mx-auto max-md:text-center">
               <h1 className="text-xl text-gray-500 font-semibold">
                 Truy cập nhanh
               </h1>
@@ -85,7 +85,7 @@ export default function Footer() {
               </ul>
             </section>
 
-            <section className="mb-10 mx-auto text-gray-500 max-lg:text-center">
+            <section className="mb-10 mx-auto text-gray-500 max-md:text-center">
               <h1 className="text-xl font-semibold">Liên kết</h1> <br></br>
               <div className="flex text-xl gap-5">
                 <Link
@@ -118,7 +118,7 @@ export default function Footer() {
             <section className="mb-10 mx-auto">
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14898.762303292177!2d105.845658!3d21.005037!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ad5569f4fbf1%3A0x5bf30cadcd91e2c3!2zQ-G7lW5nIFRy4bqnbiDEkOG6oWkgTmdoxKlhIC0gxJDhuqFpIEjhu41jIELDoWNoIEtob2EgSMOgIE7hu5lp!5e0!3m2!1svi!2sus!4v1709368079475!5m2!1svi!2sus"
-                className="border-none rounded-2xl -ml-3 w-[18.5rem] h-[12.5rem] lg:w-[22.5rem] lg:h-[16rem] shadow-md"
+                className="border-none rounded-2xl -ml-2 md:max-lg:ml-2 w-[18.5rem] h-[12.5rem] lg:w-[22.5rem] lg:h-[16rem] shadow-md md:max-lg:col-span-2"
                 allowFullScreen={true}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -133,7 +133,7 @@ export default function Footer() {
           <p>
             Copyright © {curr_year}
             <span className="font-semibold text-red-600"> GDSC-HUST</span>.{" "}
-            <br className="lg:hidden" />
+            <br className="md:hidden" />
             All Rights Reserved.
           </p>
         </div>
