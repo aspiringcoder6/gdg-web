@@ -1,0 +1,29 @@
+@tailwind components;
+
+@layer components {
+  .shadow {
+    background: linear-gradient(145deg, #fefefe, #d5d5d5);
+    box-shadow: 50px 50px 100px #d3d3d3, -50px -50px 100px #ffffff;
+  }
+  .gradient {
+    background: hsla(225, 89%, 47%, 1);
+
+    background: linear-gradient(
+      90deg,
+      hsla(225, 89%, 47%, 1) 0%,
+      hsla(192, 95%, 50%, 1) 100%
+    );
+
+    background: -moz-linear-gradient(
+      90deg,
+      hsla(225, 89%, 47%, 1) 0%,
+      hsla(192, 95%, 50%, 1) 100%
+    );
+
+    background: -webkit-linear-gradient(
+      90deg,
+      hsla(225, 89%, 47%, 1) 0%,
+      hsla(192, 95%, 50%, 1) 100%
+    );
+  }
+}
