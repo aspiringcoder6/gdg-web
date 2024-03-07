@@ -1,4 +1,17 @@
 import type { Metadata } from "next";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+import "@/app/about/page.scss";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faLocationArrow,
+  faArrowRight,
+  faAngleRight,
+} from "@fortawesome/free-solid-svg-icons";
 
 export const metadata: Metadata = {
   title: "Về chúng tôi | GDSC-HUST",
@@ -7,20 +20,183 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <div>
-      <section className="flex justify-center items-center h-[600px] text-7xl bg-red-400">
+      <section className="flex justify-center items-center h-[400px] text-7xl bg-red-400">
         Banner
-      </section>{" "}
-      <section className="flex justify-center items-center h-[600px] text-7xl bg-green-400">
-        Giới thiệu
       </section>
+
+      <section className="flex justify-center items-center h-[600px] bg-slate-100 bg-[url('../assets/image/elements-bg2.png')] bg-no-repeat bg-auto bg-[right_2rem_top_-2rem]">
+        <div className="flex flex-col text-center">
+          <h1 className="text-6xl font-semibold mb-10 text-gray-600">
+            Giới thiệu
+          </h1>
+          <div className="w-7/12 mx-auto">
+            <p className="text-2xl font-normal mb-5 text-gray-500">
+              <span className="font-semibold text-red-600">Google </span>
+              <span className="font-semibold text-green-600">Developer </span>
+              <span className="font-semibold text-yellow-500">Student </span>
+              <span className="font-semibold text-blue-600">Clubs </span>
+              là một cộng đồng năng động và đa dạng, được tạo ra để kết nối và
+              truyền cảm hứng cho những sinh viên tại các trường Đại học trên
+              toàn quốc, những người sở hữu niềm đam mê sâu sắc đối với công
+              nghệ và ham muốn khám phá những xu hướng và đổi mới công nghệ toàn
+              cầu.
+            </p>
+            <p className="text-2xl font-normal text-gray-500">
+              Được sự ủng hộ và đồng hành của Google, mục tiêu chính của chúng
+              tôi là xây dựng các câu lạc bộ tại các trường Đại học, tập trung
+              vào việc tìm ra các giải pháp sáng tạo và hiệu quả cho những thách
+              thức và vấn đề mà cộng đồng đang phải đối mặt.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section className="grid grid-cols-2 h-[600px] text-7xl ">
         <article className="flex justify-center items-center bg-yellow-400">
           Ảnh
         </article>
-        <article className="flex justify-center items-center">Sứ mệnh</article>
+
+        <article className="flex justify-center items-center">
+          <div className="bg-slate-100 w-9/12 rounded-2xl drop-shadow-md border border-stone-300 mx-auto">
+            <div className="text-4xl font-semibold p-5 text-center rounded-2xl gradient text-slate-100 shadow-inner">
+              Sứ mệnh
+            </div>
+            <div className="p-12 font-normal text-gray-500">
+              <p className="text-xl mb-5">
+                <span className="font-semibold text-red-600">Google </span>
+                <span className="font-semibold text-green-600">Developer </span>
+                <span className="font-semibold text-yellow-500">Student </span>
+                <span className="font-semibold text-blue-600">Clubs </span> là
+                cầu nối giúp sinh viên thu hẹp khoảng cách giữa lý thuyết và
+                thực tiễn
+              </p>
+              <p className="text-xl mb-5">
+                <FontAwesomeIcon
+                  icon={faAngleRight}
+                  className="mr-2 text-gray-500"
+                  size="xs"
+                />
+                <span className="font-semibold">Sinh Viên : </span>Nâng cao kiến
+                thức, kĩ năng và mở rộng tầm nhìn về công nghệ
+              </p>
+              <p className="mb-5 text-xl ">
+                <FontAwesomeIcon
+                  icon={faAngleRight}
+                  className="mr-2 text-gray-500"
+                  size="xs"
+                />
+                <span className="font-semibold">Cộng Đồng : </span>
+                Sinh viên sử dụng các kỹ năng được hỗ trợ mạnh mẽ từ Google để
+                giải quyết các vấn đề về mà doanh nghiệp, địa phương đang gặp
+                phải
+              </p>
+            </div>
+          </div>
+        </article>
       </section>
-      <section className="grid grid-cols-2 h-[600px] text-7xl">
-        <article className="flex justify-center items-center">Lợi ích</article>
+
+      <section className="grid grid-cols-2 h-[700px] text-7xl">
+        <article className="flex justify-center items-center">
+          <div className="bg-slate-100 w-9/12 rounded-2xl drop-shadow-md border border-stone-300 mx-auto">
+            <div className="text-4xl font-semibold p-5 text-center rounded-2xl gradient text-slate-100 shadow-inner">
+              Lợi ích
+            </div>
+            <div className="text-xl p-12 font-normal text-gray-500">
+              <Accordion type="single" collapsible className="w-full">
+                <AccordionItem value="item-1">
+                  <AccordionTrigger className="hover:text-blue-500">
+                    Môi trường chuyên nghiệp
+                  </AccordionTrigger>
+                  <AccordionContent>
+                    <p className="text-lg">
+                      <FontAwesomeIcon
+                        icon={faAngleRight}
+                        className="mr-2 text-gray-500"
+                        size="2xs"
+                      />
+                      Làm việc trong môi trường chuyên nghiệp trong câu lạc bộ
+                      GDSC đề cao sự chuyên nghiệp, giao tiếp hiệu quả và sự hỗ
+                      trợ đồng đội, tạo điều kiện cho sự phát triển và thành
+                      công của mỗi thành viên trong cộng đồng
+                    </p>
+                  </AccordionContent>
+                </AccordionItem>
+                <AccordionItem value="item-2">
+                  <AccordionTrigger className="hover:text-blue-500">
+                    Mở rộng kết nối
+                  </AccordionTrigger>
+                  <AccordionContent>
+                    <p className="text-lg mb-3">
+                      <FontAwesomeIcon
+                        icon={faAngleRight}
+                        className="mr-2 text-gray-500"
+                        size="2xs"
+                      />
+                      Mở rộng mạng lưới liên kết và tận dụng cơ hội hợp tác chặt
+                      chẽ với các cộng đồng và các chuyên gia hàng đầu từ Google
+                      như các nhóm phát triển cộng đồng (GDG), các chuyên gia
+                      phát triển Google (GDE) và các chuyên gia khác trong lĩnh
+                      vực
+                    </p>
+                    <p className="text-lg">
+                      <FontAwesomeIcon
+                        icon={faAngleRight}
+                        className="mr-2 text-gray-500"
+                        size="2xs"
+                      />
+                      Tìm hiểu các hoạt động về chủ đề kỹ thuật (Web, App,
+                      AI/ML, Cloud) thông qua hội thảo, workshop và hoạt động
+                      xây dựng dự án
+                    </p>
+                  </AccordionContent>
+                </AccordionItem>
+                <AccordionItem value="item-3">
+                  <AccordionTrigger className="hover:text-blue-500">
+                    Xây dựng giải pháp
+                  </AccordionTrigger>
+                  <AccordionContent>
+                    <p className="text-lg">
+                      <FontAwesomeIcon
+                        icon={faAngleRight}
+                        className="mr-2 text-gray-500"
+                        size="2xs"
+                      />
+                      Sử dụng kiến thức và mối quan hệ mới của bạn để đưa ra
+                      những giải pháp đột phá và sáng tạo cho các thách thức
+                      doanh nghiệp
+                    </p>
+                  </AccordionContent>
+                </AccordionItem>
+                <AccordionItem value="item-4">
+                  <AccordionTrigger className="hover:text-blue-500">
+                    Nâng cao kĩ năng
+                  </AccordionTrigger>
+                  <AccordionContent>
+                    <p className="text-lg mb-3">
+                      <FontAwesomeIcon
+                        icon={faAngleRight}
+                        className="mr-2 text-gray-500"
+                        size="2xs"
+                      />
+                      Nâng cao kỹ năng công nghệ - Code, giải quyết vấn đề, quản
+                      lý dự án
+                    </p>
+                    <p className="text-lg">
+                      <FontAwesomeIcon
+                        icon={faAngleRight}
+                        className="mr-2 text-gray-500"
+                        size="2xs"
+                      />
+                      Nâng cao kỹ năng mềm - làm việc nhóm, giao tiếp, tư duy
+                      thiết kế
+                    </p>
+                  </AccordionContent>
+                </AccordionItem>
+              </Accordion>
+            </div>
+          </div>
+        </article>
+
         <article className="flex justify-center items-center bg-blue-400">
           Ảnh
         </article>
