@@ -8,7 +8,7 @@ import {
 } from "@/components/ui/carousel";
 import Image from "next/image";
 import grp_1 from "@/assets/image/grp1.jpg";
-import glr_2 from "@/assets/image/glr2.png";
+import glr_2 from "@/assets/image/heroslide.jpg";
 import grp_3 from "@/assets/image/glr3.png";
 import { useEffect } from "react";
 

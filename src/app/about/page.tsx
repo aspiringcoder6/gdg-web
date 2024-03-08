@@ -7,11 +7,7 @@ import {
 } from "@/components/ui/accordion";
 import "@/app/about/page.scss";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faLocationArrow,
-  faArrowRight,
-  faAngleRight,
-} from "@fortawesome/free-solid-svg-icons";
+import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 
 export const metadata: Metadata = {
   title: "Về chúng tôi | GDSC-HUST",
@@ -20,9 +16,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <div>
-      <section className="flex justify-center items-center h-[400px] text-7xl bg-red-400">
-        Banner
-      </section>
+      <section className="banner"></section>
 
       <section className="flex justify-center items-center h-[600px] bg-slate-100 bg-[url('../assets/image/elements-bg2.png')] bg-no-repeat bg-auto bg-[right_2rem_top_-2rem]">
         <div className="flex flex-col text-center">
@@ -104,7 +98,7 @@ export default function Page() {
             <div className="text-xl p-12 font-normal text-gray-500">
               <Accordion type="single" collapsible className="w-full">
                 <AccordionItem value="item-1">
-                  <AccordionTrigger className="hover:text-blue-500">
+                  <AccordionTrigger className="hover:text-blue-500 font-semibold text-2xl">
                     Môi trường chuyên nghiệp
                   </AccordionTrigger>
                   <AccordionContent>
@@ -122,7 +116,7 @@ export default function Page() {
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-2">
-                  <AccordionTrigger className="hover:text-blue-500">
+                  <AccordionTrigger className="hover:text-blue-500 font-semibold text-2xl">
                     Mở rộng kết nối
                   </AccordionTrigger>
                   <AccordionContent>
@@ -151,7 +145,7 @@ export default function Page() {
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-3">
-                  <AccordionTrigger className="hover:text-blue-500">
+                  <AccordionTrigger className="hover:text-blue-500 font-semibold text-2xl">
                     Xây dựng giải pháp
                   </AccordionTrigger>
                   <AccordionContent>
@@ -168,7 +162,7 @@ export default function Page() {
                   </AccordionContent>
                 </AccordionItem>
                 <AccordionItem value="item-4">
-                  <AccordionTrigger className="hover:text-blue-500">
+                  <AccordionTrigger className="hover:text-blue-500 font-semibold text-2xl">
                     Nâng cao kĩ năng
                   </AccordionTrigger>
                   <AccordionContent>

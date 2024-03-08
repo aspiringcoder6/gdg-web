@@ -8,6 +8,7 @@ export default function Gallery() {
     <article className="gallery">
       {gallery_items.map((item: GalleryItemProps) => (
         <figure
+          data-aos={item.style_aos}
           data-aos-duration="20"
           data-aos-anchor-placement="bottom-bottom"
           className={cn("gallery-item", item.className?.box)}

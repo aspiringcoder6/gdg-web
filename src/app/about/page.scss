@@ -26,4 +26,15 @@
       hsla(192, 95%, 50%, 1) 100%
     );
   }
+
+  .banner {
+    @apply bg-[url('../../assets/image/glr2.png')] bg-[center_-40rem] bg-no-repeat h-[500px] relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      height: 50%;
+    }
+  }
 }
