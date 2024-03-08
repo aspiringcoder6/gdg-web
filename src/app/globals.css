@@ -108,4 +108,15 @@ html {
   body {
     @apply bg-background text-foreground;
   }
+
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply rounded-full;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-sky-500 hover:bg-blue-600 rounded-full;
+  }
 }

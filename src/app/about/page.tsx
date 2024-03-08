@@ -7,11 +7,7 @@ import {
 } from "@/components/ui/accordion";
 import "@/app/about/page.scss";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faLocationArrow,
-  faArrowRight,
-  faAngleRight,
-} from "@fortawesome/free-solid-svg-icons";
+import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 
 export const metadata: Metadata = {
   title: "Về chúng tôi | GDSC-HUST",
@@ -26,7 +22,7 @@ export default function Page() {
 
       <section className="flex justify-center items-center h-[600px] bg-slate-100 bg-[url('../assets/image/elements-bg2.png')] bg-no-repeat bg-auto bg-[right_2rem_top_-2rem]">
         <div className="flex flex-col text-center">
-          <h1 className="text-6xl font-semibold mb-10 text-gray-600">
+          <h1 className="text-7xl font-semibold mb-10 text-gray-600">
             Giới thiệu
           </h1>
           <div className="w-7/12 mx-auto">
@@ -51,14 +47,18 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="grid grid-cols-2 h-[600px] text-7xl ">
-        <article className="flex justify-center items-center bg-yellow-400">
-          Ảnh
+      <section className="grid grid-cols-2 h-max text-7xl ">
+        <article className="h-full">
+          <section className="grid grid-cols-2 h-1/2">
+            <div className="bg-[url('../assets/image/duy2.jpg')] bg-cover bg-center shadow-sm border-r-stone-300 border-r-2"></div>
+            <div className="bg-[url('../assets/image/minh.jpg')] bg-cover bg-center shadow-sm border-r-stone-300 "></div>
+          </section>
+          <section className="bg-[url('../assets/image/banner_2.jpg')] h-1/2 bg-center bg-cover shadow-sm border-t-stone-300 border-r-stone-300 border-t-[3px]"></section>
         </article>
 
-        <article className="flex justify-center items-center">
+        <article className="flex flex-col gap-16 justify-center items-center py-20">
           <div className="bg-slate-100 w-9/12 rounded-2xl drop-shadow-md border border-stone-300 mx-auto">
-            <div className="text-4xl font-semibold p-5 text-center rounded-2xl gradient text-slate-100 shadow-inner">
+            <div className="text-4xl font-semibold pl-12 p-6 rounded-2xl gradient text-slate-100 shadow-inner">
               Sứ mệnh
             </div>
             <div className="p-12 font-normal text-gray-500">
@@ -92,13 +92,8 @@ export default function Page() {
               </p>
             </div>
           </div>
-        </article>
-      </section>
-
-      <section className="grid grid-cols-2 h-[700px] text-7xl">
-        <article className="flex justify-center items-center">
           <div className="bg-slate-100 w-9/12 rounded-2xl drop-shadow-md border border-stone-300 mx-auto">
-            <div className="text-4xl font-semibold p-5 text-center rounded-2xl gradient text-slate-100 shadow-inner">
+            <div className="text-4xl font-semibold pl-12 p-6 rounded-2xl gradient text-slate-100 shadow-inner">
               Lợi ích
             </div>
             <div className="text-xl p-12 font-normal text-gray-500">
@@ -195,10 +190,6 @@ export default function Page() {
               </Accordion>
             </div>
           </div>
-        </article>
-
-        <article className="flex justify-center items-center bg-blue-400">
-          Ảnh
         </article>
       </section>
     </div>
