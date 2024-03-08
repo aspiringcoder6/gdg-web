@@ -16,9 +16,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <div>
-      <section className="flex justify-center items-center h-[400px] text-7xl bg-red-400">
-        Banner
-      </section>
+      <section className="banner"></section>
 
       <section className="flex justify-center items-center h-[600px] bg-slate-100 bg-[url('../assets/image/elements-bg2.png')] bg-no-repeat bg-auto bg-[right_2rem_top_-2rem]">
         <div className="flex flex-col text-center">
