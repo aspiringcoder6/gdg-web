@@ -114,9 +114,9 @@ html {
   }
 
   ::-webkit-scrollbar-track {
-    @apply rounded-full;
+    @apply rounded-xl;
   }
   ::-webkit-scrollbar-thumb {
-    @apply bg-sky-500 hover:bg-blue-600 rounded-full;
+    @apply bg-sky-500 hover:bg-blue-600 rounded-xl;
   }
 }
