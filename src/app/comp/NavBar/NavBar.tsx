@@ -37,7 +37,7 @@ export function NavBar() {
             } group-hover:w-1/2`}></span>
         </li>
         <li className="flex flex-col group">
-          <Link href="/" className="link">
+          <Link href="/contact" className="link">
             Liên hệ
           </Link>
           <span
@@ -85,7 +85,7 @@ export function MobileNavBar() {
             </li>
             <li className="flex flex-col group w-max mb-4">
               <SheetClose asChild>
-                <Link href="/" className="link">
+                <Link href="/contact" className="link">
                   Liên hệ
                 </Link>
               </SheetClose>
