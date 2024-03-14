@@ -28,6 +28,25 @@
   }
 
   .banner {
-    @apply bg-[url('../../assets/image/glr2.png')] bg-[center_-40rem] bg-no-repeat h-[500px] relative;
+    @apply bg-[url('../../assets/image/glr2.png')] bg-[center_-40rem] bg-no-repeat h-[500px] flex items-center justify-center relative;
+
+    &::before {
+      content: "";
+      @apply absolute inset-0 bg-slate-800 bg-opacity-25;
+    }
+
+    h1 {
+      $blur: 2px;
+      @apply lg:text-[4.5rem] font-semibold w-max;
+      backdrop-filter: blur($blur);
+      -webkit-backdrop-filter: blur($blur);
+    }
+
+    .banner-link {
+      $blur: 2px;
+      @apply text-2xl mt-1 w-max;
+      backdrop-filter: blur($blur);
+      -webkit-backdrop-filter: blur($blur);
+    }
   }
 }
