@@ -7,6 +7,7 @@ import Header from "./comp/Header/Header";
 import Footer from "./comp/Footer/Footer";
 import { config } from "@fortawesome/fontawesome-svg-core";
 import "@fortawesome/fontawesome-svg-core/styles.css";
+import Animation from "@/data/Animation";
 
 config.autoAddCss = false;
 const inter = Montserrat({ subsets: ["latin"] });
@@ -44,6 +45,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${inter.className} font-medium tracking-[0.01px]`}>
+        <Animation />
         <Header />
         {children}
         <Footer />
