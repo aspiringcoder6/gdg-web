@@ -8,7 +8,7 @@ import {
   faLinkedin,
   faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
-import logo2 from "@/assets/image/logo2-1.png";
+import logo from "@/assets/image/logo.svg";
 import { faLocationArrow } from "@fortawesome/free-solid-svg-icons";
 
 export default function Footer() {
@@ -22,10 +22,10 @@ export default function Footer() {
             <section className="mb-6 mx-auto">
               <Link href="/">
                 <Image
-                  src={logo2}
+                  src={logo}
                   alt="logo"
-                  width={350}
-                  className="md:-ml-4 lg:-ml-6 -mt-3 opacity-90"
+                  width={300}
+                  className="md:-ml-3 mb-4"
                 />
               </Link>
             </section>
