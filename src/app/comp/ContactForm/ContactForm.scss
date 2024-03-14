@@ -1,0 +1,15 @@
+@tailwind components;
+
+@layer components {
+  .field {
+    @apply border-2 rounded-full p-4 px-6;
+  }
+
+  .content-field {
+    @apply border-2 col-span-2 mt-6 h-[12rem] rounded-3xl px-6 pt-5 resize-none;
+  }
+
+  .form-button {
+    @apply bg-blue-600 text-2xl text-white font-semibold p-6 rounded-full mt-8;
+  }
+}
