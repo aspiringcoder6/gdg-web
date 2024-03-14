@@ -1,5 +1,4 @@
 import "./page.scss";
-import Animation from "@/data/Animation";
 import ImageSlide from "./comp/Homepage/HeroSlide/HeroSlide";
 import Gallery from "./comp/Homepage/Gallery/Gallery";
 import Highlights from "./comp/Homepage/Highlight/Highlights";
@@ -20,7 +19,6 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <Animation />
       <section className="h-max flex flex-col-reverse lg:grid lg:grid-cols-2 bg-slate-200 bg-opacity-75">
         <section className="hero">
           <article className="max-lg:p-6 lg:pl-28" data-aos="fade-right">
@@ -57,7 +55,7 @@ export default function Page() {
         </section>
         <Highlights />
         <Gallery />
-        <article className="flex max-md:flex-col items-center mx-6 phone-l:mx-10 md:mx-auto md:w-max mt-20 max-md:px-6 max-md:pb-8 md:pl-[3.75rem] md:pr-20 rounded-3xl bg-no-repeat bg-contain shadow-md glass">
+        <article className="glass">
           <Image
             src={join_us}
             alt="Join Us"
@@ -65,21 +63,19 @@ export default function Page() {
             className="bg-[url('../assets/image/abt-element.png')] bg-contain bg-[right_0.75rem_top_3rem] bg-no-repeat phone-s:max-lg:w-[240px] phone-l:max-md:w-[260px]"
             data-aos="zoom-in"
           />
-          <div
+          <section
             className="flex flex-col md:ml-6 lg:ml-8 mt-4"
-            data-aos="zoom-in-right"
-          >
+            data-aos="zoom-in-right">
             <h1
               className="max-lg:font-semibold text-stone-800 text-[2rem] phone-l:text-4xl lg:text-5xl mb-4 lg:mb-6 lg:text-left"
-              id="callout"
-            >
+              id="callout">
               Tham gia cùng <br /> chúng mình
             </h1>
             <Button className="text-xl phone-l:text-2xl lg:text-3xl mt-1 p-6 phone-l:p-7 lg:p-8 lg:px-10 w-max rounded-full bg-blue-600 text-stone-100 lg:bg-stone-50 lg:text-neutral-700 hover:bg-blue-600 hover:text-stone-100 shadow-lg font-semibold">
               <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
               JOIN US
             </Button>
-          </div>
+          </section>
         </article>
       </main>
     </>
