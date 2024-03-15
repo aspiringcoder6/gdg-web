@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import type { Metadata } from "next";
+import Footer from "./comp/Footer/Footer";
 
 export const metadata: Metadata = {
   title: "Trang chủ | GDSC-HUST",
@@ -80,6 +81,7 @@ export default function Page() {
           </section>
         </article>
       </main>
+      <Footer />
     </>
   );
 }
