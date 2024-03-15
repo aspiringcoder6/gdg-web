@@ -2,7 +2,7 @@
 
 @layer components {
   .field {
-    @apply border-2 rounded-full p-4 px-6;
+    @apply border-2 rounded-full p-4 px-6 focus-visible:outline-blue-400;
   }
 
   .content-field {

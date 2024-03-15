@@ -17,8 +17,7 @@ export default function Contact() {
       <section className="banner-contact">
         <div
           className="w-2/3 px-8 relative top-16 text-stone-50"
-          data-aos="fade-left"
-        >
+          data-aos="fade-left">
           <h1>Liên hệ</h1>
           <section className="banner-link">
             <Link href="/" className="mr-2 hover:text-orange-600">
