@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import ContactForm from "@/app/comp/ContactForm/ContactForm";
 import Image from "next/image";
 import hero from "@/assets/image/hero.png";
+import Link from "next/link";
+import "@/app/contact/page.scss";
 
 export const metadata: Metadata = {
   title: "Liên hệ | GDSC-HUST",
@@ -10,8 +12,20 @@ export const metadata: Metadata = {
 export default function Contact() {
   return (
     <main className="h-full">
-      <section className="h-[500px] bg-red-300 flex justify-center items-center text-7xl">
-        Banner
+      <section className="banner">
+        <div
+          className="w-2/3 px-8 relative top-16 text-stone-50"
+          data-aos="fade-left"
+        >
+          <h1>Liên hệ</h1>
+          <section className="banner-link">
+            <Link href="/" className="mr-2 hover:text-blue-400">
+              Trang chủ
+            </Link>
+            {">"}
+            <span className="ml-2">Liên hệ</span>
+          </section>
+        </div>
       </section>
       <article className="h-[600px] text-xl px-32 py-12 grid grid-cols-2">
         <section>
