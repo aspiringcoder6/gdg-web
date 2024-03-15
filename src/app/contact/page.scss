@@ -1,8 +1,8 @@
 @tailwind components;
 
 @layer components {
-  .banner {
-    @apply bg-[url('../../assets/image/glr2.png')] bg-[center_-40rem] bg-no-repeat h-[340px] flex items-center justify-center relative;
+  .banner-contact {
+    @apply bg-[url('../../assets/image/contact-banner.png')] bg-cover bg-bottom bg-no-repeat h-[500px] flex items-center justify-center relative;
 
     &::before {
       content: "";
@@ -10,17 +10,11 @@
     }
 
     h1 {
-      $blur: 2px;
-      @apply lg:text-[3rem] font-semibold w-max;
-      backdrop-filter: blur($blur);
-      -webkit-backdrop-filter: blur($blur);
+      @apply lg:text-[4.5rem] font-semibold w-max;
     }
 
     .banner-link {
-      $blur: 2px;
-      @apply text-xl mt-1 w-max;
-      backdrop-filter: blur($blur);
-      -webkit-backdrop-filter: blur($blur);
+      @apply text-2xl mt-1 w-max;
     }
   }
 }

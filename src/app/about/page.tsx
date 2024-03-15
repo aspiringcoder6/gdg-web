@@ -21,13 +21,14 @@ export default function Page() {
         <section className="banner">
           <div
             className="w-2/3 px-8 relative top-16 text-stone-50"
-            data-aos="fade-left">
+            data-aos="fade-left"
+          >
             <h1>Về chúng tôi</h1>
             <section className="banner-link">
               <Link href="/" className="mr-2 hover:text-blue-400">
                 Trang chủ
               </Link>
-              {">"}
+              <FontAwesomeIcon icon={faAngleRight} className="mx-2" size="xs" />
               <span className="ml-2">Về chúng tôi</span>
             </section>
           </div>
@@ -37,7 +38,8 @@ export default function Page() {
           <div className="flex flex-col text-center">
             <h1
               className="text-7xl font-semibold mb-10 text-gray-600"
-              data-aos="zoom-in-down">
+              data-aos="zoom-in-down"
+            >
               Giới thiệu
             </h1>
             <div className="w-7/12 mx-auto" data-aos="zoom-in">

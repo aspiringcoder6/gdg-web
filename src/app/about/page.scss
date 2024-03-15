@@ -36,17 +36,11 @@
     }
 
     h1 {
-      $blur: 2px;
       @apply lg:text-[4.5rem] font-semibold w-max;
-      backdrop-filter: blur($blur);
-      -webkit-backdrop-filter: blur($blur);
     }
 
     .banner-link {
-      $blur: 2px;
       @apply text-2xl mt-1 w-max;
-      backdrop-filter: blur($blur);
-      -webkit-backdrop-filter: blur($blur);
     }
   }
 }

@@ -4,6 +4,8 @@ import Image from "next/image";
 import hero from "@/assets/image/hero.png";
 import Link from "next/link";
 import "@/app/contact/page.scss";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 
 export const metadata: Metadata = {
   title: "Liên hệ | GDSC-HUST",
@@ -12,17 +14,17 @@ export const metadata: Metadata = {
 export default function Contact() {
   return (
     <main className="h-full">
-      <section className="banner">
+      <section className="banner-contact">
         <div
           className="w-2/3 px-8 relative top-16 text-stone-50"
           data-aos="fade-left"
         >
           <h1>Liên hệ</h1>
           <section className="banner-link">
-            <Link href="/" className="mr-2 hover:text-blue-400">
+            <Link href="/" className="mr-2 hover:text-orange-600">
               Trang chủ
             </Link>
-            {">"}
+            <FontAwesomeIcon icon={faAngleRight} className="mx-2" size="xs" />
             <span className="ml-2">Liên hệ</span>
           </section>
         </div>
