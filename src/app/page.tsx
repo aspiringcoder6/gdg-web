@@ -65,10 +65,12 @@ export default function Page() {
           />
           <section
             className="flex flex-col md:ml-6 lg:ml-8 mt-4"
-            data-aos="zoom-in-right">
+            data-aos="zoom-in-right"
+          >
             <h1
               className="max-lg:font-semibold text-stone-800 text-[2rem] phone-l:text-4xl lg:text-5xl mb-4 lg:mb-6 lg:text-left"
-              id="callout">
+              id="callout"
+            >
               Tham gia cùng <br /> chúng mình
             </h1>
             <Button className="text-xl phone-l:text-2xl lg:text-3xl mt-1 p-6 phone-l:p-7 lg:p-8 lg:px-10 w-max rounded-full bg-blue-600 text-stone-100 lg:bg-stone-50 lg:text-neutral-700 hover:bg-blue-600 hover:text-stone-100 shadow-lg font-semibold">

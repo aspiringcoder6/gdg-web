@@ -9,6 +9,7 @@ import "@/app/about/page.scss";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
+import Footer from "@/app/comp/Footer/Footer";
 
 export const metadata: Metadata = {
   title: "Về chúng tôi | GDSC-HUST",
@@ -214,6 +215,7 @@ export default function Page() {
           </article>
         </section>
       </main>
+      <Footer />
     </>
   );
 }
