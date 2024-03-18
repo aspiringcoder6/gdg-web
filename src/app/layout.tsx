@@ -9,7 +9,7 @@ import "@fortawesome/fontawesome-svg-core/styles.css";
 import Animation from "@/data/Animation";
 
 config.autoAddCss = false;
-const inter = Montserrat({ subsets: ["latin"] });
+const montserrat = Montserrat({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://gdsc-web-temp.vercel.app/"),
@@ -45,7 +45,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${inter.className} font-medium tracking-[0.01px]`}>
+      <body className={`${montserrat.className} font-medium tracking-[0.01px]`}>
         <Animation />
         <Header />
         {children}
