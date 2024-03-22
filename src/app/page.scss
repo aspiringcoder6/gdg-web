@@ -27,13 +27,7 @@
     @apply leading-tight;
   }
 
-  .glass {
-    @apply flex max-md:flex-col items-center mx-6 phone-l:mx-10 md:mx-auto md:w-max mt-20 max-md:px-6 max-md:pb-8 md:pl-[3.75rem] md:pr-20 rounded-3xl bg-no-repeat bg-contain shadow-md;
-    background: rgba(212, 212, 212, 0.32);
-    border-radius: 16px;
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.13);
+  .callout {
+    @apply h-[450px] bg-[url('../assets/image/banner-5.png')] bg-cover bg-center relative;
   }
 }

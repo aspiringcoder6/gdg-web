@@ -10,7 +10,7 @@ export default function Highlights() {
   return (
     <section className="grid md:grid-cols-2 lg:grid-cols-4 px-6 lg:mx-40 gap-8 mt-20">
       <article
-        className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md"
+        className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md bg-opacity-90"
         data-aos="zoom-in-right"
       >
         <FontAwesomeIcon
@@ -23,7 +23,7 @@ export default function Highlights() {
         </p>
       </article>
       <article
-        className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md"
+        className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md bg-opacity-90"
         data-aos="zoom-in"
       >
         <FontAwesomeIcon
@@ -36,7 +36,7 @@ export default function Highlights() {
         </p>
       </article>
       <article
-        className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md"
+        className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md bg-opacity-90"
         data-aos="zoom-in"
       >
         <FontAwesomeIcon
@@ -47,7 +47,7 @@ export default function Highlights() {
         <p className="text-lg">Tiếp thu sự tiến bộ công nghệ</p>
       </article>
       <article
-        className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md"
+        className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md bg-opacity-90"
         data-aos="zoom-in-down"
       >
         <FontAwesomeIcon

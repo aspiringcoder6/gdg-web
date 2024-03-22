@@ -46,41 +46,33 @@ export default function Page() {
         </section>
         <ImageSlide />
       </section>
-      <main className="max-w-[1800px] mx-auto mb-20">
-        <section className="features" data-aos="zoom-in-down">
-          <h1>
-            Highlights of <br className="md:hidden" />
-            <span className="text-red-600">GDSC-HUST</span>
-          </h1>
-          <p>Google Development Student Club</p>
-        </section>
-        <Highlights />
-        <Gallery />
-        <article className="glass">
-          <Image
-            src={join_us}
-            alt="Join Us"
-            width={275}
-            className="bg-[url('../assets/image/abt-element.png')] bg-contain bg-[right_0.75rem_top_3rem] bg-no-repeat phone-s:max-lg:w-[240px] phone-l:max-md:w-[260px]"
-            data-aos="zoom-in"
-          />
-          <section
-            className="flex flex-col md:ml-6 lg:ml-8 mt-4"
-            data-aos="zoom-in-right"
-          >
-            <h1
-              className="max-lg:font-semibold text-stone-800 text-[2rem] phone-l:text-4xl lg:text-5xl mb-4 lg:mb-6 lg:text-left"
-              id="callout"
-            >
-              Tham gia cùng <br /> chúng mình
+      <div className="bg-[url('../assets/image/banner-6.png')] bg-no-repeat bg-cover">
+        <main className="max-w-[1800px] mx-auto mb-20">
+          <section className="features" data-aos="zoom-in-down">
+            <h1>
+              Highlights of <br className="md:hidden" />
+              <span className="text-red-600">GDSC-HUST</span>
             </h1>
-            <Button className="text-xl phone-l:text-2xl lg:text-3xl mt-1 p-6 phone-l:p-7 lg:p-8 lg:px-10 w-max rounded-full bg-blue-600 text-stone-100 lg:bg-stone-50 lg:text-neutral-700 hover:bg-blue-600 hover:text-stone-100 shadow-lg font-semibold">
-              <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
-              JOIN US
-            </Button>
+            <p>Google Development Student Club</p>
           </section>
-        </article>
-      </main>
+          <Highlights />
+          <Gallery />
+        </main>
+      </div>
+      <article className="callout">
+        <div className="flex flex-col justify-center items-center w-full h-full">
+          <h1
+            className="max-lg:font-semibold text-stone-100 text-[2rem] phone-l:text-4xl font-semibold lg:text-6xl mb-4 lg:mb-10"
+            id="callout"
+          >
+            Tham gia cùng chúng mình
+          </h1>
+          <Button className="text-xl phone-l:text-2xl lg:text-3xl mt-1 p-6 phone-l:p-7 lg:p-8 lg:px-10 w-max bg-stone-50 hover:bg-blue-600 focus-visible:ring-0 hover:text-white text-blue-500 font-semibold rounded-full shadow-lg">
+            <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
+            JOIN US
+          </Button>
+        </div>
+      </article>
       <Footer />
     </>
   );
