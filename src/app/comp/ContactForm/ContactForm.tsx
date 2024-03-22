@@ -51,7 +51,7 @@ export default function ContactForm() {
             .min(20, "Nội dung cần dài hơn 20 ký tự"),
         })}
         onSubmit={(values, formikBag) => {
-          axios.post("/api/send", values).then((res) => {
+          axios.post("/api/send", values).then(res => {
             if (res.data.status === 200) {
               formikBag.resetForm();
               setOpen(true);
@@ -60,8 +60,7 @@ export default function ContactForm() {
             }
           });
         }}
-        validateOnBlur
-      >
+        validateOnBlur>
         {({ errors, touched, setFieldTouched }) => (
           <Form className="mt-8 flex flex-col" autoComplete="off">
             <section className="grid grid-cols-2 gap-x-4">
@@ -145,10 +144,7 @@ export default function ContactForm() {
                 )}
               </div>
             </section>
-            <Button
-              type="submit"
-              className="form-button justify-center w-1/5 mx-auto"
-            >
+            <Button type="submit" className="form-button w-1/5 mx-auto">
               <FontAwesomeIcon icon={faArrowRight} className="mr-3" />
               Gửi
             </Button>
@@ -186,8 +182,7 @@ export default function ContactForm() {
               className="mt-4 w-5/6 mx-auto p-7 rounded-full text-[1.35rem] bg-teal-600/80 hover:bg-teal-700"
               onClick={() => {
                 setOpen(false);
-              }}
-            >
+              }}>
               Quay về trang
             </Button>
           </DialogClose>
