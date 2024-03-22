@@ -17,7 +17,7 @@ export default function PartnerSlide() {
   return (
     <>
       <AutoPlay />
-      <section className="mt-14 gap-x-20">
+      <section className="gap-x-20">
         <Carousel
           opts={{
             loop: true,
@@ -32,16 +32,6 @@ export default function PartnerSlide() {
           className="mx-auto">
           <CarouselContent className="lg:grid lg:grid-cols-6">
             <CarouselItem className="flex items-center justify-center">
-              <Image src={logo_gdg} alt="GDG Hanoi logo" width={250} />
-            </CarouselItem>
-            <CarouselItem className="flex items-center justify-center">
-              <Image
-                src={logo_google_dev}
-                alt="Google For Developers logo"
-                width={275}
-              />
-            </CarouselItem>
-            <CarouselItem className="flex items-center justify-center">
               <Image
                 src={logo_hust}
                 alt="HUST logo"
@@ -55,6 +45,16 @@ export default function PartnerSlide() {
                 alt="Doan TN HUST logo"
                 width={100}
                 className="lg:relative lg:left-10"
+              />
+            </CarouselItem>
+            <CarouselItem className="flex items-center justify-center">
+              <Image src={logo_gdg} alt="GDG Hanoi logo" width={250} />
+            </CarouselItem>
+            <CarouselItem className="flex items-center justify-center">
+              <Image
+                src={logo_google_dev}
+                alt="Google For Developers logo"
+                width={275}
               />
             </CarouselItem>
             <CarouselItem className="flex items-center justify-center">

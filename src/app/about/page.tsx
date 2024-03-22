@@ -63,12 +63,6 @@ export default function Page() {
             </div>
           </div>
         </section>
-        <section className="h-[8px] grid grid-cols-4 justify-center">
-          <div className="bg-blue-500"></div>
-          <div className="bg-red-500"></div>
-          <div className="bg-yellow-500"></div>
-          <div className="bg-green-500"></div>
-        </section>
 
         <section className="grid grid-cols-2 h-max text-7xl">
           <article className="h-full ">
@@ -220,10 +214,7 @@ export default function Page() {
           </article>
         </section>
 
-        <section className="h-max py-16 bg-slate-100 flex flex-col items-center justify-center">
-          <h1 className="text-5xl leading-tight lg:text-6xl font-semibold">
-            Đối tác của <span className="text-blue-600">GDSC-HUST</span>
-          </h1>
+        <section className="h-max py-16 bg-slate-50 flex flex-col items-center justify-center ">
           <PartnerSlide />
         </section>
       </main>

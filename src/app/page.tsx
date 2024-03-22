@@ -9,6 +9,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import type { Metadata } from "next";
 import Footer from "./comp/Footer/Footer";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Trang chủ | GDSC-HUST",
@@ -51,7 +52,7 @@ export default function Page() {
           <section className="features" data-aos="zoom-in-down">
             <h1>
               Highlights of <br className="md:hidden" />
-              <span className="text-red-600">GDSC-HUST</span>
+              <span className="text-blue-600">GDSC-HUST</span>
             </h1>
             <p>Google Development Student Club</p>
           </section>
@@ -66,9 +67,13 @@ export default function Page() {
             id="callout">
             Tham gia cùng chúng mình
           </h1>
-          <Button className="text-xl phone-l:text-2xl lg:text-3xl mt-1 p-6 phone-l:p-7 lg:p-8 lg:px-10 w-max bg-stone-50 hover:bg-blue-600 focus-visible:ring-0 hover:text-white text-blue-500 font-semibold rounded-full shadow-lg">
-            <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
-            JOIN US
+          <Button
+            className="text-xl phone-l:text-2xl lg:text-3xl mt-1 p-6 phone-l:p-7 lg:p-8 lg:px-10 w-max bg-stone-50 hover:bg-blue-600 focus-visible:ring-0 hover:text-white text-blue-500 font-semibold rounded-full shadow-lg"
+            asChild>
+            <Link href="/contact">
+              <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
+              JOIN US
+            </Link>
           </Button>
         </div>
       </article>

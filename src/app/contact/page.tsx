@@ -191,14 +191,14 @@ export default function Contact() {
                 <Link href="/">
                   <Image src={logo} alt="logo" width={200} className="" />
                 </Link>
-                <Link href="/about">
+                <Link href="/">
                   <li className="hover:text-blue-500 transition-all ease-in-out ml-10">
-                    <span className="ml-1.5">Về chúng tôi</span>
+                    <span className="ml-1.5">Trang chủ</span>
                   </li>
                 </Link>
-                <Link href="/">
+                <Link href="/about">
                   <li className="group hover:text-blue-500 transition-all ease-in-out ml-10">
-                    <span className="ml-1.5">Liên hệ</span>
+                    <span className="ml-1.5">Về chúng tôi</span>
                   </li>
                 </Link>
               </section>
