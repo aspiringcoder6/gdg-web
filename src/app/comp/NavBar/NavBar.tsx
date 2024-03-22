@@ -16,37 +16,46 @@ export function NavBar() {
   const pathname = usePathname();
 
   return (
-    <nav className="max-lg:hidden">
+    <nav className="max-lg:hidden h-full -mb-3">
       <ul className="flex gap-10 text-lg font-semibold tracking-[0.25px]">
         <li className="flex flex-col group">
-          <Link href="/" className="link">
+          <Link
+            href="/"
+            className={`link${
+              pathname.match(/^\/$/g) ? " text-blue-500" : " "
+            }`}>
             Trang chủ
           </Link>
           <span
             className={`deco${
               pathname.match(/^\/$/g) ? " active" : " "
-            } group-hover:w-1/2`}
-          ></span>
+            } group-hover:w-2/3`}></span>
         </li>
         <li className="flex flex-col group">
-          <Link href="/about" className="link">
+          <Link
+            href="/about"
+            className={`link${
+              pathname.includes("/about") ? " text-blue-500" : " "
+            }`}>
             Về chúng tôi
           </Link>
           <span
             className={`deco${
               pathname.includes("/about") ? " active" : " "
-            } group-hover:w-1/2`}
-          ></span>
+            } group-hover:w-2/3`}></span>
         </li>
         <li className="flex flex-col group">
-          <Link href="/contact" className="link">
+          <Link
+            href="/contact"
+            className={`link${
+              pathname.includes("/contact") ? " text-blue-500" : " "
+            }`}>
             Liên hệ
           </Link>
           <span
             className={`deco${
               pathname.includes("/contact") ? " active" : " "
-            } group-hover:w-1/2`}
-          ></span>
+            } group-hover:w-2/3`}></span>
         </li>
       </ul>
     </nav>
@@ -73,8 +82,7 @@ export function MobileNavBar() {
               <span
                 className={`deco${
                   pathname.match(/^\/$/g) ? " active" : " "
-                } group-hover:w-1/2`}
-              ></span>
+                } group-hover:w-1/2`}></span>
             </li>
             <li className="flex flex-col group w-max mb-4">
               <SheetClose asChild>
@@ -85,8 +93,7 @@ export function MobileNavBar() {
               <span
                 className={`deco${
                   pathname.includes("/about") ? " active" : " "
-                } group-hover:w-1/2`}
-              ></span>
+                } group-hover:w-1/2`}></span>
             </li>
             <li className="flex flex-col group w-max mb-4">
               <SheetClose asChild>
@@ -97,8 +104,7 @@ export function MobileNavBar() {
               <span
                 className={`deco${
                   pathname.includes("/contact") ? " active" : " "
-                } group-hover:w-1/2`}
-              ></span>
+                } group-hover:w-1/2`}></span>
             </li>
           </ul>
         </nav>

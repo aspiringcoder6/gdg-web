@@ -3,10 +3,10 @@
 @layer components {
   .header {
     --header-text: hsla(210, 4%, 35%, 1);
-    @apply flex items-center justify-around py-5 text-[var(--header-text)] bg-neutral-50 bg-opacity-90 shadow-md sticky top-0 z-50;
+    @apply flex max-lg:items-center justify-around text-[var(--header-text)] lg:pt-4 bg-neutral-50 bg-opacity-90 shadow-md sticky top-0 z-50;
   }
 
   .logo {
-    @apply max-lg:w-64;
+    @apply max-lg:w-64 max-lg:py-5 pb-[0.85rem];
   }
 }
