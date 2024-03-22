@@ -12,7 +12,8 @@ export default function Gallery() {
           data-aos-duration="20"
           data-aos-anchor-placement="bottom-bottom"
           className={cn("gallery-item", item.className?.box)}
-          key={item.alt}>
+          key={item.alt}
+        >
           <Image
             src={item.src}
             alt={item.alt}

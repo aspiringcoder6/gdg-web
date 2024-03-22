@@ -25,7 +25,8 @@ export function NavBar() {
           <span
             className={`deco${
               pathname.match(/^\/$/g) ? " active" : " "
-            } group-hover:w-1/2`}></span>
+            } group-hover:w-1/2`}
+          ></span>
         </li>
         <li className="flex flex-col group">
           <Link href="/about" className="link">
@@ -34,7 +35,8 @@ export function NavBar() {
           <span
             className={`deco${
               pathname.includes("/about") ? " active" : " "
-            } group-hover:w-1/2`}></span>
+            } group-hover:w-1/2`}
+          ></span>
         </li>
         <li className="flex flex-col group">
           <Link href="/contact" className="link">
@@ -43,7 +45,8 @@ export function NavBar() {
           <span
             className={`deco${
               pathname.includes("/contact") ? " active" : " "
-            } group-hover:w-1/2`}></span>
+            } group-hover:w-1/2`}
+          ></span>
         </li>
       </ul>
     </nav>
@@ -70,7 +73,8 @@ export function MobileNavBar() {
               <span
                 className={`deco${
                   pathname.match(/^\/$/g) ? " active" : " "
-                } group-hover:w-1/2`}></span>
+                } group-hover:w-1/2`}
+              ></span>
             </li>
             <li className="flex flex-col group w-max mb-4">
               <SheetClose asChild>
@@ -81,7 +85,8 @@ export function MobileNavBar() {
               <span
                 className={`deco${
                   pathname.includes("/about") ? " active" : " "
-                } group-hover:w-1/2`}></span>
+                } group-hover:w-1/2`}
+              ></span>
             </li>
             <li className="flex flex-col group w-max mb-4">
               <SheetClose asChild>
@@ -92,7 +97,8 @@ export function MobileNavBar() {
               <span
                 className={`deco${
                   pathname.includes("/contact") ? " active" : " "
-                } group-hover:w-1/2`}></span>
+                } group-hover:w-1/2`}
+              ></span>
             </li>
           </ul>
         </nav>

@@ -2,7 +2,7 @@
 
 @layer components {
   .link {
-    @apply lg:group-hover:text-blue-600 transition-all duration-300 ease-in-out;
+    @apply lg:group-hover:text-blue-500 transition-all duration-300 ease-in-out;
   }
 
   .deco {

@@ -110,7 +110,7 @@ html {
   }
 
   ::-webkit-scrollbar {
-    @apply w-2;
+    @apply w-2 bg-slate-100;
   }
 
   ::-webkit-scrollbar-track {

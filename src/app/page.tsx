@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
-      <section className="h-max flex flex-col-reverse lg:grid lg:grid-cols-2 bg-slate-200 bg-opacity-75">
+      <section className="h-max flex flex-col-reverse lg:grid lg:grid-cols-2 bg-slate-100 bg-opacity-75">
         <section className="hero">
           <article className="max-lg:p-6 lg:pl-28" data-aos="fade-right">
             <h1 className="text-[1.5rem] md:text-3xl font-semibold text-stone-800 max-lg:mt-2 max-lg:leading-5 lg:text-5xl lg:mb-3">
@@ -33,7 +33,7 @@ export default function Page() {
               <span className="text-blue-600">C</span>
               <span className="text-red-600">-HUST</span>
             </h2>
-            <p className="text-base md:text-xl leading-8 md:leading-9 lg:text-[1.35rem] lg:me-32 lg:pr-16 lg:leading-10">
+            <p className="text-base md:text-xl leading-8 md:leading-9 lg:text-[1.3rem] lg:me-32 lg:pr-16 lg:leading-10">
               Là một thành viên trong mạng lưới Google Developer Student Clubs
               (GDSC) toàn cầu, GDSC-HUST luôn cố gắng trở thành một cộng đồng
               chung lành mạnh{" "}
