@@ -8,14 +8,14 @@ import grp_5 from "@/assets/image/grp5.jpg";
 import grp_6 from "@/assets/image/grp6.jpg";
 import test_3 from "@/assets/image/test_3.jpg";
 import test_4 from "@/assets/image/test_4.jpg";
-import test_5 from "@/assets/image/test_5.jpg";
+import test_5 from "@/assets/image/test_11.jpg";
 import test_6 from "@/assets/image/test_6.jpg";
 import test_8 from "@/assets/image/test_8.jpg";
 import test_9 from "@/assets/image/test_9.jpg";
 import test_8_5 from "@/assets/image/test_8-5.jpg";
-import test_11 from "@/assets/image/test_11.jpg";
-import test_12 from "@/assets/image/test_12.jpg";
-import test_13 from "@/assets/image/test_13.jpg";
+import test_11 from "@/assets/image/test_12.jpg";
+import test_12 from "@/assets/image/hai.png";
+import test_13 from "@/assets/image/vu.jpg";
 
 export interface GalleryItemProps {
   src: StaticImageData;

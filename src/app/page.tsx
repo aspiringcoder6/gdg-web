@@ -61,7 +61,9 @@ export default function Page() {
         </main>
       </div>
       <article className="callout">
-        <div className="flex flex-col justify-center items-center w-full h-full">
+        <div
+          className="flex flex-col justify-center items-center w-full h-full"
+          data-aos="fade-down">
           <h1
             className="max-lg:font-semibold text-stone-100 text-[2rem] phone-l:text-4xl font-semibold lg:text-6xl mb-4 lg:mb-10"
             id="callout">
@@ -69,7 +71,8 @@ export default function Page() {
           </h1>
           <Button
             className="text-xl phone-l:text-2xl lg:text-3xl mt-1 p-6 phone-l:p-7 lg:p-8 lg:px-10 w-max bg-stone-50 hover:bg-blue-600 focus-visible:ring-0 hover:text-white text-blue-500 font-semibold rounded-full shadow-lg"
-            asChild>
+            asChild
+            data-aos="zoom-in">
             <Link href="/contact">
               <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
               JOIN US
