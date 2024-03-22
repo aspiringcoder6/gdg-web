@@ -31,8 +31,7 @@ export default function Contact() {
       <section className="banner-contact">
         <div
           className="w-2/3 px-8 relative top-16 text-stone-50"
-          data-aos="fade-left"
-        >
+          data-aos="fade-left">
           <h1>Liên hệ</h1>
           <section className="banner-link">
             <Link href="/" className="mr-2 hover:text-orange-600">
@@ -43,7 +42,7 @@ export default function Contact() {
           </section>
         </div>
       </section>
-      <article className="h-max text-xl py-16 bg-slate-50 bg-[url('../assets/image/banner-3.png')] bg-no-repeat bg-contain">
+      <article className="h-max text-xl py-10 bg-slate-50 bg-[url('../assets/image/banner-3.png')] bg-no-repeat bg-contain">
         <div className="w-[60%] mx-auto pb-20 rounded-2xl px-20 bg-white bg-[url('../assets/image/parabola.svg')] bg-no-repeat bg-bottom bg-auto bg-opacity-90 drop-shadow-md border border-stone-300">
           <section>
             <h1 className="text-6xl font-semibold mb-8 pt-8 text-gray-600 text-center">
@@ -117,13 +116,11 @@ export default function Contact() {
             <div className="flex text-xl gap-5">
               <Button
                 className=" py-6 px-6 mr-5 rounded-xl text-xl text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild
-              >
+                asChild>
                 <Link
                   href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
                   className=" mr-5 flex items-center"
-                  target="_blank"
-                >
+                  target="_blank">
                   <Image
                     src={GoogleIcon}
                     alt="Google"
@@ -136,13 +133,11 @@ export default function Contact() {
 
               <Button
                 className="py-6 px-6 mr-5 rounded-xl text-xl text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild
-              >
+                asChild>
                 <Link
                   href="https://www.facebook.com/gdsc.hust"
                   className=" flex items-center"
-                  target="_blank"
-                >
+                  target="_blank">
                   <Image
                     src={FacebookIcon}
                     alt="Facebook"
@@ -154,13 +149,11 @@ export default function Contact() {
               </Button>
               <Button
                 className="py-6 px-6 mr-5 rounded-xl text-xl text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild
-              >
+                asChild>
                 <Link
                   href="https://www.linkedin.com/company/gdsc-hust/mycompany/"
                   className=" flex items-center"
-                  target="_blank"
-                >
+                  target="_blank">
                   <Image
                     src={LinkedInIcon}
                     alt="LinkedIn"
@@ -172,13 +165,11 @@ export default function Contact() {
               </Button>
               <Button
                 className="py-6 px-6 mr-5 rounded-xl text-xl text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild
-              >
+                asChild>
                 <Link
                   href="https://www.youtube.com/@gdsc-hanoiuniversityofscie5925"
                   className="flex items-center"
-                  target="_blank"
-                >
+                  target="_blank">
                   <Image
                     src={YoutubeIcon}
                     alt="Youtube"
