@@ -43,7 +43,7 @@ export default function Contact() {
           </section>
         </div>
       </section>
-      <article className="h-max text-xl py-10 bg-slate-200 bg-[url('../assets/image/elements-bg2.png')] bg-no-repeat bg-contain">
+      <article className="h-max text-xl py-16 bg-slate-50 bg-[url('../assets/image/banner-3.png')] bg-no-repeat bg-contain">
         <div className="w-[60%] mx-auto pb-20 rounded-2xl px-20 bg-white bg-[url('../assets/image/parabola.svg')] bg-no-repeat bg-bottom bg-auto bg-opacity-90 drop-shadow-md border border-stone-300">
           <section>
             <h1 className="text-6xl font-semibold mb-8 pt-8 text-gray-600 text-center">

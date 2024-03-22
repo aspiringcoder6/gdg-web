@@ -35,7 +35,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="flex justify-center items-center h-[650px] bg-slate-100 bg-[url('../assets/image/elements-bg2.png')] bg-no-repeat bg-auto bg-[right_0rem_top_-3rem]">
+        <section className="flex justify-center items-center h-[650px] bg-slate-50 bg-[url('../assets/image/banner-4.png')] bg-no-repeat bg-cover bg-[right_0rem_top_-22rem]">
           <div className="flex flex-col text-center">
             <h1
               className="text-8xl font-semibold mb-20 text-gray-800"
@@ -43,7 +43,7 @@ export default function Page() {
             >
               Giới thiệu
             </h1>
-            <div className="w-7/12 mx-auto bg-slate-100" data-aos="zoom-in">
+            <div className="w-7/12 mx-auto bg-slate-50" data-aos="zoom-in">
               <p className="text-2xl font-normal mb-10 text-gray-600">
                 <span className="font-semibold text-red-600">Google </span>
                 <span className="font-semibold text-green-600">Developer </span>
@@ -63,6 +63,13 @@ export default function Page() {
               </p>
             </div>
           </div>
+        </section>
+
+        <section className="h-[8px] grid grid-cols-4 justify-center">
+          <div className="bg-blue-500"></div>
+          <div className="bg-red-500"></div>
+          <div className="bg-yellow-500"></div>
+          <div className="bg-green-500"></div>
         </section>
 
         <section className="grid grid-cols-2 h-max text-7xl">
