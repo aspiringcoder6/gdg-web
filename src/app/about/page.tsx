@@ -10,6 +10,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
 import Footer from "@/app/comp/Footer/Footer";
+import PartnerSlide from "../comp/Homepage/Carousel/AboutSlide";
 
 export const metadata: Metadata = {
   title: "Về chúng tôi | GDSC-HUST",
@@ -22,8 +23,7 @@ export default function Page() {
         <section className="banner">
           <div
             className="w-2/3 px-8 relative top-16 text-stone-50"
-            data-aos="fade-left"
-          >
+            data-aos="fade-left">
             <h1>Về chúng tôi</h1>
             <section className="banner-link">
               <Link href="/" className="mr-2 hover:text-blue-400">
@@ -39,8 +39,7 @@ export default function Page() {
           <div className="flex flex-col text-center">
             <h1
               className="text-8xl font-semibold mb-20 text-gray-800"
-              data-aos="zoom-in-down"
-            >
+              data-aos="zoom-in-down">
               Giới thiệu
             </h1>
             <div className="w-7/12 mx-auto bg-slate-50" data-aos="zoom-in">
@@ -64,7 +63,6 @@ export default function Page() {
             </div>
           </div>
         </section>
-
         <section className="h-[8px] grid grid-cols-4 justify-center">
           <div className="bg-blue-500"></div>
           <div className="bg-red-500"></div>
@@ -220,6 +218,13 @@ export default function Page() {
               </div>
             </div>
           </article>
+        </section>
+
+        <section className="h-max py-16 bg-slate-100 flex flex-col items-center justify-center">
+          <h1 className="text-5xl leading-tight lg:text-6xl font-semibold">
+            Đối tác của <span className="text-blue-600">GDSC-HUST</span>
+          </h1>
+          <PartnerSlide />
         </section>
       </main>
       <Footer />
