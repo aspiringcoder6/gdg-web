@@ -31,7 +31,8 @@ export default function Contact() {
       <section className="banner-contact">
         <div
           className="w-2/3 px-8 relative top-16 text-stone-50"
-          data-aos="fade-left">
+          data-aos="fade-left"
+        >
           <h1>Liên hệ</h1>
           <section className="banner-link">
             <Link href="/" className="mr-2 hover:text-orange-600">
@@ -42,39 +43,36 @@ export default function Contact() {
           </section>
         </div>
       </section>
-      <article className="h-max text-xl py-12 px-32">
-        <div className="grid grid-cols-2 w-[90%] gap-28">
+      <article className="h-max text-xl py-10 bg-slate-200 bg-[url('../assets/image/elements-bg2.png')] bg-no-repeat bg-contain">
+        <div className="w-[60%] mx-auto pb-20 rounded-2xl px-20 bg-white bg-[url('../assets/image/parabola.svg')] bg-no-repeat bg-bottom bg-auto bg-opacity-90 drop-shadow-md border border-stone-300">
           <section>
-            <h1 className="text-5xl font-semibold mb-4 text-blue-600/85">
-              Liên hệ với chúng tôi
+            <h1 className="text-6xl font-semibold mb-8 pt-8 text-gray-600 text-center">
+              Liên hệ
+              <span className="text-red-600"> G</span>
+              <span className="text-green-600">D</span>
+              <span className="text-yellow-500">S</span>
+              <span className="text-blue-600">C</span>
+              <span className="text-red-600">-HUST</span>
             </h1>
             <ContactForm />
           </section>
-          <section className="pt-4">
-            <div className="grid grid-cols-2 gap-32 gap-y-12 justify-center">
-              <div className="flex gap-8 text-xl w-max">
-                <FontAwesomeIcon
-                  icon={faPhone}
-                  className="text-red-600"
-                  size="lg"
-                />
-                <p>037 838 3131</p>
-              </div>
-              <div className="flex gap-8 text-xl w-max">
-                <FontAwesomeIcon
-                  icon={faEnvelope}
-                  className="text-green-600"
-                  size="lg"
-                />
-                <p>dsc.hust.2020@gmail.com</p>
-              </div>
+          <section className="pt-12">
+            <div className="grid grid-cols-2 gap-x-64 gap-y-12 justify-center border-t-2 border-stone-400 pt-12 mb-52">
               <div className="flex gap-8 text-xl w-max">
                 <FontAwesomeIcon
                   icon={faClock}
-                  className="text-yellow-500"
+                  className="text-red-600"
                   size="lg"
                 />
                 <p>Thứ Hai - Thứ Sáu | 8 AM - 11 PM</p>
+              </div>
+              <div className="flex gap-8 text-xl w-max">
+                <FontAwesomeIcon
+                  icon={faPhone}
+                  className="text-green-600"
+                  size="lg"
+                />
+                <p>037 838 3131</p>
               </div>
               <div className="flex gap-8 text-xl w-max">
                 <FontAwesomeIcon
@@ -84,27 +82,32 @@ export default function Contact() {
                 />
                 <p className="leading-8 -mt-1">
                   Đại học Bách Khoa Hà Nội <br /> Số 01, Đại Cồ Việt, Hai Bà
-                  Trưng, Hà Nội
+                  Trưng,
+                  <br /> Hà Nội
                 </p>
               </div>
-            </div>
-            <section className="mt-12 grid grid-cols-2">
-              <div>
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14898.762303292177!2d105.845658!3d21.005037!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ad5569f4fbf1%3A0x5bf30cadcd91e2c3!2zQ-G7lW5nIFRy4bqnbiDEkOG6oWkgTmdoxKlhIC0gxJDhuqFpIEjhu41jIELDoWNoIEtob2EgSMOgIE7hu5lp!5e0!3m2!1svi!2sus!4v1709368079475!5m2!1svi!2sus"
-                  className="border-none rounded-2xl md:max-lg:ml-2 w-[18.5rem] h-[12.5rem] lg:w-[28rem] lg:h-[16rem] shadow-md md:max-lg:col-span-2"
-                  allowFullScreen={true}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
+              <div className="flex gap-8 text-xl w-max">
+                <FontAwesomeIcon
+                  icon={faEnvelope}
+                  className="text-yellow-500"
+                  size="lg"
                 />
+                <p>dsc.hust.2020@gmail.com</p>
               </div>
-              <div>
-                <Image src={hero} alt="form" width={400} className="ml-40" />
-              </div>
-            </section>
+            </div>
+            <section className="mt-12 grid grid-cols-2"></section>
           </section>
         </div>
       </article>
+      <div>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14898.762303292177!2d105.845658!3d21.005037!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ad5569f4fbf1%3A0x5bf30cadcd91e2c3!2zQ-G7lW5nIFRy4bqnbiDEkOG6oWkgTmdoxKlhIC0gxJDhuqFpIEjhu41jIELDoWNoIEtob2EgSMOgIE7hu5lp!5e0!3m2!1svi!2sus!4v1709368079475!5m2!1svi!2sus"
+          className="border-none md:max-lg:ml-2 w-[18.5rem] h-[12.5rem] lg:w-full lg:h-[25rem] shadow-md md:max-lg:col-span-2"
+          allowFullScreen={true}
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+        />
+      </div>
       <article className="h-[180px] bg-blue-600">
         <div className="flex flex-col">
           <h1 className="text-center mx-auto my-4 text-3xl text-white pb-3 pt-3">
@@ -114,11 +117,13 @@ export default function Contact() {
             <div className="flex text-xl gap-5">
               <Button
                 className=" py-6 px-6 mr-5 rounded-xl text-xl text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild>
+                asChild
+              >
                 <Link
                   href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
                   className=" mr-5 flex items-center"
-                  target="_blank">
+                  target="_blank"
+                >
                   <Image
                     src={GoogleIcon}
                     alt="Google"
@@ -131,11 +136,13 @@ export default function Contact() {
 
               <Button
                 className="py-6 px-6 mr-5 rounded-xl text-xl text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild>
+                asChild
+              >
                 <Link
                   href="https://www.facebook.com/gdsc.hust"
                   className=" flex items-center"
-                  target="_blank">
+                  target="_blank"
+                >
                   <Image
                     src={FacebookIcon}
                     alt="Facebook"
@@ -147,11 +154,13 @@ export default function Contact() {
               </Button>
               <Button
                 className="py-6 px-6 mr-5 rounded-xl text-xl text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild>
+                asChild
+              >
                 <Link
                   href="https://www.linkedin.com/company/gdsc-hust/mycompany/"
                   className=" flex items-center"
-                  target="_blank">
+                  target="_blank"
+                >
                   <Image
                     src={LinkedInIcon}
                     alt="LinkedIn"
@@ -163,11 +172,13 @@ export default function Contact() {
               </Button>
               <Button
                 className="py-6 px-6 mr-5 rounded-xl text-xl text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild>
+                asChild
+              >
                 <Link
                   href="https://www.youtube.com/@gdsc-hanoiuniversityofscie5925"
                   className="flex items-center"
-                  target="_blank">
+                  target="_blank"
+                >
                   <Image
                     src={YoutubeIcon}
                     alt="Youtube"

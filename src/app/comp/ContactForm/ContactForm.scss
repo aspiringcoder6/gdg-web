@@ -10,7 +10,7 @@
   }
 
   .form-button {
-    @apply bg-blue-600 hover:bg-yellow-500 focus-visible:ring-0 hover:text-neutral-800 text-2xl text-white font-semibold p-6 rounded-full mt-8 shadow-lg;
+    @apply bg-stone-50 border border-gray-300 hover:bg-blue-600 focus-visible:ring-0 hover:text-white text-2xl text-blue-500 font-semibold p-6 rounded-full mt-8 shadow-lg;
   }
   .error {
     @apply text-sm font-semibold text-red-600 lg:text-base;
