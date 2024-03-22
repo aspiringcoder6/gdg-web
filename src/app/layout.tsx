@@ -7,7 +7,7 @@ import { Analytics } from "@vercel/analytics/react";
 import Header from "./comp/Header/Header";
 import { config } from "@fortawesome/fontawesome-svg-core";
 import "@fortawesome/fontawesome-svg-core/styles.css";
-import Animation from "@/data/Animation";
+import { Animation } from "@/data/Animation";
 
 config.autoAddCss = false;
 const notosans = Noto_Sans({ subsets: ["latin"] });

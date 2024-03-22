@@ -1,5 +1,5 @@
 import "./page.scss";
-import ImageSlide from "./comp/Homepage/HeroSlide/HeroSlide";
+import ImageSlide from "./comp/Homepage/Carousel/HeroSlide";
 import Gallery from "./comp/Homepage/Gallery/Gallery";
 import Highlights from "./comp/Homepage/Highlight/Highlights";
 import Image from "next/image";
@@ -63,8 +63,7 @@ export default function Page() {
         <div className="flex flex-col justify-center items-center w-full h-full">
           <h1
             className="max-lg:font-semibold text-stone-100 text-[2rem] phone-l:text-4xl font-semibold lg:text-6xl mb-4 lg:mb-10"
-            id="callout"
-          >
+            id="callout">
             Tham gia cùng chúng mình
           </h1>
           <Button className="text-xl phone-l:text-2xl lg:text-3xl mt-1 p-6 phone-l:p-7 lg:p-8 lg:px-10 w-max bg-stone-50 hover:bg-blue-600 focus-visible:ring-0 hover:text-white text-blue-500 font-semibold rounded-full shadow-lg">
