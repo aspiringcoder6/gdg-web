@@ -5,7 +5,7 @@ import {
   CarouselNext,
 } from "@/components/ui/carousel";
 import Image from "next/image";
-import logo_hust from "@/assets/image/HUST logo.png";
+import logo_hust from "@/assets/image/hust_logo.png";
 import logo_nic from "@/assets/image/nic.png";
 import logo_x_class from "@/assets/image/x-class.png";
 import logo_doan from "@/assets/image/Logo Đoàn XXXVI-1.png";
