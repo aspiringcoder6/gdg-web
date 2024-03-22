@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
+import { Noto_Sans } from "next/font/google";
 import "./globals.css";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
@@ -9,7 +10,7 @@ import "@fortawesome/fontawesome-svg-core/styles.css";
 import Animation from "@/data/Animation";
 
 config.autoAddCss = false;
-const montserrat = Montserrat({ subsets: ["latin"] });
+const notosans = Noto_Sans({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://gdsc-web-temp.vercel.app/"),
@@ -45,7 +46,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${montserrat.className} font-medium tracking-[0.01px]`}>
+      <body className={`${notosans.className} font-medium tracking-[0.01px]`}>
         <Animation />
         <Header />
         {children}
