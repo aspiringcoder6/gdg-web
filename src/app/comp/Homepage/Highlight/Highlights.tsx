@@ -8,11 +8,10 @@ import {
 
 export default function Highlights() {
   return (
-    <section className="grid md:grid-cols-2 lg:grid-cols-4 px-6 lg:mx-40 gap-8 mt-20">
+    <section className="grid md:grid-cols-2 xl:grid-cols-4 px-6 lg:mx-20 xl:mx-40 gap-8 mt-20">
       <article
         className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md bg-opacity-90"
-        data-aos="zoom-in-right"
-      >
+        data-aos="zoom-in-right">
         <FontAwesomeIcon
           icon={faPeopleRoof}
           className="text-red-600 text-5xl mb-4"
@@ -24,8 +23,7 @@ export default function Highlights() {
       </article>
       <article
         className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md bg-opacity-90"
-        data-aos="zoom-in"
-      >
+        data-aos="zoom-in">
         <FontAwesomeIcon
           icon={faCalendarDays}
           className="text-green-600 text-5xl mb-4"
@@ -37,8 +35,7 @@ export default function Highlights() {
       </article>
       <article
         className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md bg-opacity-90"
-        data-aos="zoom-in"
-      >
+        data-aos="zoom-in">
         <FontAwesomeIcon
           icon={faMicrochip}
           className="text-yellow-500 text-5xl mb-4"
@@ -48,8 +45,7 @@ export default function Highlights() {
       </article>
       <article
         className="bg-slate-50 text-xl p-8 rounded-2xl shadow-md bg-opacity-90"
-        data-aos="zoom-in-down"
-      >
+        data-aos="zoom-in-down">
         <FontAwesomeIcon
           icon={faHandshake}
           className="text-blue-600 text-5xl mb-4"

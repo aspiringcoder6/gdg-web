@@ -16,6 +16,7 @@ import test_8_5 from "@/assets/image/test_8-5.jpg";
 import test_11 from "@/assets/image/test_12.jpg";
 import test_12 from "@/assets/image/hai.png";
 import test_13 from "@/assets/image/vu.jpg";
+import test_14 from "@/assets/image/join_us.jpg";
 
 export interface GalleryItemProps {
   src: StaticImageData;
@@ -42,7 +43,7 @@ export const gallery_items: GalleryItemProps[] = [
     width: portrait_img_w.desktop,
     className: {
       image:
-        "phone-s:max-md:w-40 phone-m:max-lg:w-[170px] phone-l:max-md:w-[180px]",
+        "phone-s:max-md:w-40 phone-m:max-[1200px]:w-[170px] phone-l:max-md:w-[180px] min-[1200px]:max-xl:w-40 xl:max-2xl:w-[180px]",
     },
     style_aos: "fade-up-right",
   },
@@ -52,7 +53,8 @@ export const gallery_items: GalleryItemProps[] = [
     width: group_img_w.desktop,
     className: {
       box: `col-span-2 max-md:hidden`,
-      image: "md:max-lg:w-[352px]",
+      image:
+        "md:max-[1200px]:w-[352px] xl:max-2xl:w-[372px] min-[1200px]:max-xl:w-[332px]",
     },
     style_aos: "zoom-in-up",
   },
@@ -63,7 +65,7 @@ export const gallery_items: GalleryItemProps[] = [
     width: portrait_img_w.desktop,
     className: {
       image:
-        "phone-s:max-md:w-40 phone-m:max-lg:w-[170px] phone-l:max-md:w-[180px]",
+        "phone-s:max-md:w-40 phone-m:max-[1200px]:w-[170px] min-[1200px]:max-xl:w-40 phone-l:max-md:w-[180px] xl:max-2xl:w-[180px]",
     },
     style_aos: "fade-down",
   },
@@ -71,7 +73,11 @@ export const gallery_items: GalleryItemProps[] = [
     src: test_8_5,
     alt: "test_8.5",
     width: portrait_img_w.desktop,
-    className: { box: `max-lg:hidden` },
+    className: {
+      box: `max-lg:hidden`,
+      image:
+        "max-[1200px]:w-[170px] min-[1200px]:max-xl:w-40 xl:max-2xl:w-[180px]",
+    },
     style_aos: "flip-left",
   },
 
@@ -82,7 +88,7 @@ export const gallery_items: GalleryItemProps[] = [
     className: {
       box: `col-span-2`,
       image:
-        "phone-s:max-md:w-[332px] phone-m:max-lg:w-[352px] phone-l:max-md:w-[372px]",
+        "phone-s:max-md:w-[332px] phone-m:max-[1200px]:w-[352px] phone-l:max-md:w-[372px] xl:max-2xl:w-[372px] min-[1200px]:max-xl:w-[332px]",
     },
     style_aos: "zoom-in-up",
   },
@@ -92,9 +98,9 @@ export const gallery_items: GalleryItemProps[] = [
     alt: "grp_4",
     width: group_img_w.desktop,
     className: {
-      box: `col-span-2`,
+      box: `col-span-2 lg:max-[1200px]:hidden`,
       image:
-        "phone-s:max-md:w-[332px] phone-m:max-lg:w-[352px] phone-l:max-md:w-[372px]",
+        "phone-s:max-md:w-[332px] phone-m:max-[1200px]:w-[352px] phone-l:max-md:w-[372px] xl:max-2xl:w-[372px] min-[1200px]:max-xl:w-[332px]",
     },
     style_aos: "zoom-in-up",
   },
@@ -104,9 +110,9 @@ export const gallery_items: GalleryItemProps[] = [
     width: portrait_img_w.desktop,
     className: {
       image:
-        "phone-s:max-md:w-40 phone-m:max-lg:w-[170px] phone-l:max-md:w-[180px]",
+        "phone-s:max-md:w-40 phone-m:max-[1200px]:w-[170px] min-[1200px]:max-xl:w-40 phone-l:max-md:w-[180px] xl:max-2xl:w-[180px]",
     },
-    style_aos: "zoom-in-right",
+    style_aos: "zoom-out-up",
   },
   {
     src: test_4,
@@ -114,18 +120,18 @@ export const gallery_items: GalleryItemProps[] = [
     width: portrait_img_w.desktop,
     className: {
       image:
-        "phone-s:max-md:w-40 phone-m:max-lg:w-[170px] phone-l:max-md:w-[180px]",
+        "phone-s:max-md:w-40 phone-m:max-[1200px]:w-[170px] min-[1200px]:max-xl:w-40 phone-l:max-md:w-[180px] xl:max-2xl:w-[180px]",
     },
-    style_aos: "zoom-out-up",
+    style_aos: "zoom-in-down",
   },
   {
     src: grp_6,
     alt: "grp_6",
     width: group_img_w.desktop,
     className: {
-      box: `col-span-2 md:max-lg:hidden`,
+      box: `col-span-2 md:max-[1200px]:hidden`,
       image:
-        "phone-s:max-md:w-[332px] phone-m:max-lg:w-[352px] phone-l:max-md:w-[372px]",
+        "phone-s:max-md:w-[332px] phone-m:max-[1200px]:w-[352px] phone-l:max-md:w-[372px] xl:max-2xl:w-[372px] min-[1200px]:max-xl:w-[332px]",
     },
     style_aos: "zoom-in-up",
   },
@@ -134,7 +140,11 @@ export const gallery_items: GalleryItemProps[] = [
     src: test_13,
     alt: "test_13",
     width: portrait_img_w.desktop,
-    className: { box: `max-md:hidden`, image: "md:max-lg:w-[170px]" },
+    className: {
+      box: `max-lg:hidden`,
+      image:
+        "max-[1200px]:w-[170px] min-[1200px]:max-xl:w-40 xl:max-2xl:w-[180px]",
+    },
     style_aos: "zoom-out-down",
   },
 
@@ -142,14 +152,32 @@ export const gallery_items: GalleryItemProps[] = [
     src: test_5,
     alt: "test_5",
     width: portrait_img_w.desktop,
-    className: { box: `max-md:hidden`, image: "md:max-lg:w-[170px]" },
+    className: {
+      box: `max-md:hidden`,
+      image:
+        "md:max-[1200px]:w-[170px] min-[1200px]:max-xl:w-40 xl:max-2xl:w-[180px]",
+    },
     style_aos: "fade-right",
   },
   {
     src: test_11,
     alt: "test_11",
     width: portrait_img_w.desktop,
-    className: { box: `max-lg:hidden` },
+    className: {
+      box: `max-md:hidden`,
+      image:
+        "md:max-[1200px]:w-[170px] min-[1200px]:max-xl:w-40 xl:max-2xl:w-[180px]",
+    },
+    style_aos: "fade-up-right",
+  },
+  {
+    src: test_3,
+    alt: "test_3",
+    width: portrait_img_w.desktop,
+    className: {
+      box: `max-md:hidden lg:hidden`,
+      image: "md:max-lg:w-[170px]",
+    },
     style_aos: "fade-up-left",
   },
   {
@@ -158,7 +186,8 @@ export const gallery_items: GalleryItemProps[] = [
     width: group_img_w.desktop,
     className: {
       box: `col-span-2 max-md:hidden`,
-      image: "md:max-lg:w-[352px]",
+      image:
+        "md:max-[1200px]:w-[352px] min-[1200px]:max-xl:w-[332px] xl:max-2xl:w-[372px]",
     },
     style_aos: "flip-up",
   },
@@ -166,21 +195,53 @@ export const gallery_items: GalleryItemProps[] = [
     src: test_3,
     alt: "test_3",
     width: portrait_img_w.desktop,
-    className: { box: `max-md:hidden`, image: "md:max-lg:w-[170px]" },
-    style_aos: "fade-up-left",
+    className: {
+      box: `hidden lg:max-[1200px]:block`,
+      image: "max-xl:w-[170px]",
+    },
+    style_aos: "fade-up",
   },
   {
     src: test_6,
     alt: "test_6",
     width: portrait_img_w.desktop,
-    className: { box: `max-lg:hidden` },
+    className: {
+      box: `max-lg:hidden`,
+      image:
+        "max-[1200px]:w-[170px] min-[1200px]:max-xl:w-40 xl:max-2xl:w-[180px]",
+    },
     style_aos: "flip-left",
+  },
+  {
+    src: grp_4,
+    alt: "grp_4",
+    width: group_img_w.desktop,
+    className: {
+      box: `col-span-2 hidden lg:max-[1200px]:block`,
+      image: "max-xl:w-[352px]",
+    },
+    style_aos: "zoom-in-up",
+  },
+  {
+    src: test_14,
+    alt: "test_14",
+    width: portrait_img_w.desktop,
+    className: {
+      box: `hidden md:block`,
+      image:
+        "md:max-[1200px]:w-[170px] min-[1200px]:max-xl:w-40 xl:max-2xl:w-[180px]",
+    },
+    style_aos: "zoom-out-up",
   },
   {
     src: test_12,
     alt: "test_12",
     width: portrait_img_w.desktop,
-    className: { box: `max-md:hidden`, image: "md:max-lg:w-[170px]" },
+    className: {
+      box: `max-lg:hidden`,
+      image:
+        "max-[1200px]:w-[170px] min-[1200px]:max-xl:w-40 xl:max-2xl:w-[180px]",
+    },
     style_aos: "zoom-out-up",
   },
 ];
