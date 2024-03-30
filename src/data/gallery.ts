@@ -1,22 +1,23 @@
 import { StaticImageData } from "next/image";
 
-import grp_2 from "@/assets/image/grp2.jpg";
-import test from "@/assets/image/test.jpg";
-import grp_3 from "@/assets/image/grp3.jpg";
-import grp_4 from "@/assets/image/grp4.jpg";
-import grp_5 from "@/assets/image/grp5.jpg";
-import grp_6 from "@/assets/image/grp6.jpg";
-import test_3 from "@/assets/image/test_3.jpg";
-import test_4 from "@/assets/image/test_4.jpg";
-import test_5 from "@/assets/image/test_11.jpg";
-import test_6 from "@/assets/image/test_6.jpg";
-import test_8 from "@/assets/image/test_8.jpg";
-import test_9 from "@/assets/image/test_9.jpg";
-import test_8_5 from "@/assets/image/test_8-5.jpg";
-import test_11 from "@/assets/image/test_12.jpg";
-import test_12 from "@/assets/image/hai.png";
-import test_13 from "@/assets/image/vu.jpg";
-import test_14 from "@/assets/image/join_us.jpg";
+import grp_2 from "@/assets/images/gallery/grp2.jpg";
+import grp_3 from "@/assets/images/gallery/grp3.jpg";
+import grp_4 from "@/assets/images/gallery/grp4.jpg";
+import grp_5 from "@/assets/images/gallery/grp5.jpg";
+import grp_6 from "@/assets/images/gallery/grp6.jpg";
+
+import test from "@/assets/images/gallery/test.jpg";
+import test_3 from "@/assets/images/gallery/test_3.jpg";
+import test_4 from "@/assets/images/gallery/test_4.jpg";
+import test_5 from "@/assets/images/gallery/test_11.jpg";
+import test_6 from "@/assets/images/gallery/test_6.jpg";
+import test_8 from "@/assets/images/gallery/test_8.jpg";
+import test_9 from "@/assets/images/gallery/test_9.jpg";
+import test_8_5 from "@/assets/images/gallery/test_8-5.jpg";
+import test_11 from "@/assets/images/gallery/test_12.jpg";
+import test_12 from "@/assets/images/gallery/hai.png";
+import test_13 from "@/assets/images/gallery/vu.jpg";
+import test_14 from "@/assets/images/gallery/join_us.jpg";
 
 export interface GalleryItemProps {
   src: StaticImageData;
