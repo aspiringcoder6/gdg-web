@@ -2,7 +2,7 @@
 
 @layer components {
   .banner-contact {
-    @apply bg-[url('../../assets/image/contact-banner.png')] bg-cover bg-bottom bg-no-repeat h-[500px] flex items-center justify-center relative;
+    @apply bg-[url('../../assets/images/banners/contact-banner.png')] bg-cover bg-bottom bg-no-repeat h-[500px] flex items-center justify-center relative;
 
     &::before {
       content: "";

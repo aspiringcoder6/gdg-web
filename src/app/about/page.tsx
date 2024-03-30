@@ -35,7 +35,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="flex justify-center items-center h-[650px] bg-slate-50 bg-[url('../assets/image/banner-4.png')] bg-no-repeat bg-cover bg-[right_0rem_top_-22rem]">
+        <section className="flex justify-center items-center h-[650px] bg-slate-50 bg-[url('../assets/images/banners/banner-4.png')] bg-no-repeat bg-cover bg-[right_0rem_top_-22rem]">
           <div className="flex flex-col text-center">
             <h1
               className="text-8xl font-semibold mb-20 text-gray-800"
@@ -67,10 +67,10 @@ export default function Page() {
         <section className="grid grid-cols-2 h-max text-7xl">
           <article className="h-full ">
             <section className="grid grid-cols-2 h-3/5">
-              <div className="bg-[url('../assets/image/duy2.jpg')] bg-cover bg-center shadow-sm border-r-stone-300 border-r-2"></div>
-              <div className="bg-[url('../assets/image/minh.jpg')] bg-cover bg-center shadow-sm border-r-stone-300 "></div>
+              <div className="bg-[url('../assets/images/gallery/duy2.jpg')] bg-cover bg-center shadow-sm border-r-stone-300 border-r-2"></div>
+              <div className="bg-[url('../assets/images/gallery/minh.jpg')] bg-cover bg-center shadow-sm border-r-stone-300 "></div>
             </section>
-            <section className="bg-[url('../assets/image/banner_2.jpg')] h-2/5 bg-center bg-cover shadow-sm border-t-stone-300 border-r-stone-300 border-t-[3px]"></section>
+            <section className="bg-[url('../assets/images/gallery/banner_2.jpg')] h-2/5 bg-center bg-cover shadow-sm border-t-stone-300 border-r-stone-300 border-t-[3px]"></section>
           </article>
 
           <article className="flex flex-col gap-16 justify-center items-center py-20">

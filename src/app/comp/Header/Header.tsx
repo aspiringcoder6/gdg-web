@@ -1,5 +1,5 @@
 import "./Header.css";
-import logo from "@/assets/image/logo.png";
+import logo from "@/assets/images/logos/long logo.png";
 import Image from "next/image";
 import { NavBar, MobileNavBar } from "../NavBar/NavBar";
 import Link from "next/link";

@@ -5,9 +5,9 @@ import {
   CarouselNext,
 } from "@/components/ui/carousel";
 import Image from "next/image";
-import grp_1 from "@/assets/image/grp1.jpg";
-import glr_2 from "@/assets/image/heroslide.jpg";
-import grp_3 from "@/assets/image/glr3.png";
+import grp_1 from "@/assets/images/gallery/grp1.jpg";
+import glr_2 from "@/assets/images/gallery/heroslide.jpg";
+import grp_3 from "@/assets/images/gallery/glr3.png";
 import { AutoPlay } from "@/data/Animation";
 
 export default function ImageSlide() {

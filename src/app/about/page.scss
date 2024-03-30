@@ -30,7 +30,7 @@
   }
 
   .banner {
-    @apply bg-[url('../../assets/image/glr2.png')] bg-cover bg-no-repeat h-[500px] flex items-center justify-center relative;
+    @apply bg-[url('../../assets/images/banners/glr2.png')] bg-cover bg-no-repeat h-[500px] flex items-center justify-center relative;
 
     &::before {
       content: "";

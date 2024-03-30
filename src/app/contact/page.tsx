@@ -1,13 +1,12 @@
 import ContactForm from "@/app/comp/ContactForm/ContactForm";
 import "@/app/comp/Footer/Footer.css";
 import "@/app/contact/page.scss";
-import hero from "@/assets/image/hero.png";
-import logo from "@/assets/image/logo.svg";
+import logo from "@/assets/images/logos/short_logo.svg";
 import { Button } from "@/components/ui/button";
-import GoogleIcon from "@/assets/image/Google.svg";
-import FacebookIcon from "@/assets/image/Facebook.svg";
-import LinkedInIcon from "@/assets/image/LinkedIn.svg";
-import YoutubeIcon from "@/assets/image/YouTube.svg";
+import GoogleIcon from "@/assets/images/icons/Google.svg";
+import FacebookIcon from "@/assets/images/icons/Facebook.svg";
+import LinkedInIcon from "@/assets/images/icons/LinkedIn.svg";
+import YoutubeIcon from "@/assets/images/icons/YouTube.svg";
 import {
   faAngleRight,
   faClock,
@@ -42,8 +41,8 @@ export default function Contact() {
           </section>
         </div>
       </section>
-      <article className="h-max text-xl py-10 bg-slate-50 bg-[url('../assets/image/banner-3.png')] bg-no-repeat bg-contain">
-        <div className="w-[60%] mx-auto pb-20 rounded-2xl px-20 bg-white bg-[url('../assets/image/parabola.svg')] bg-no-repeat bg-bottom bg-auto bg-opacity-90 drop-shadow-md border border-stone-300">
+      <article className="h-max text-xl py-10 bg-slate-50 bg-[url('../assets/images/banners/banner-3.png')] bg-no-repeat bg-contain">
+        <div className="w-[60%] mx-auto pb-20 rounded-2xl px-20 bg-white bg-[url('../assets/images/banners/parabola.svg')] bg-no-repeat bg-bottom bg-auto bg-opacity-90 drop-shadow-md border border-stone-300">
           <section>
             <h1 className="text-6xl font-semibold mb-8 pt-8 text-gray-600 text-center">
               Liên hệ

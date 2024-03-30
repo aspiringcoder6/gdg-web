@@ -8,7 +8,7 @@ import {
   faLinkedin,
   faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
-import logo from "@/assets/image/logo.svg";
+import logo from "@/assets/images/logos/short_logo.svg";
 import { faLocationArrow } from "@fortawesome/free-solid-svg-icons";
 
 export default function Footer() {

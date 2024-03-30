@@ -2,7 +2,7 @@
 
 @layer components {
   .hero {
-    @apply flex flex-col justify-center lg:bg-[url('../assets/image/error-bg.png')] bg-cover bg-[12%_10%] lg:w-[110%] bg-no-repeat bg-opacity-20 relative z-10;
+    @apply flex flex-col justify-center lg:bg-[url('../assets/images/banners/error-bg.png')] bg-cover bg-[12%_10%] lg:w-[110%] bg-no-repeat bg-opacity-20 relative z-10;
   }
 
   @media screen and (min-width: 976px) {
@@ -28,6 +28,6 @@
   }
 
   .callout {
-    @apply py-12 md:py-16 bg-[url('../assets/image/banner-5.png')] bg-no-repeat max-md:bg-[length:50rem_auto] max-phone-l:bg-[center_left_-12rem] md:bg-cover md:bg-center relative;
+    @apply py-12 md:py-16 bg-[url('../assets/images/banners/banner-5.png')] bg-no-repeat max-md:bg-[length:50rem_auto] max-phone-l:bg-[center_left_-12rem] md:bg-cover md:bg-center relative;
   }
 }

@@ -5,12 +5,12 @@ import {
   CarouselNext,
 } from "@/components/ui/carousel";
 import Image from "next/image";
-import logo_hust from "@/assets/image/hust_logo.png";
-import logo_nic from "@/assets/image/nic.png";
-import logo_x_class from "@/assets/image/x-class.png";
-import logo_doan from "@/assets/image/Logo Đoàn XXXVI-1.png";
-import logo_gdg from "@/assets/image/gdg-hanoi.png";
-import logo_google_dev from "@/assets/image/google-for-developers.svg";
+import logo_hust from "@/assets/images/logos/hust_logo.png";
+import logo_nic from "@/assets/images/logos/nic.png";
+import logo_x_class from "@/assets/images/logos/x-class.png";
+import logo_doan from "@/assets/images/logos/Logo Đoàn XXXVI-1.png";
+import logo_gdg from "@/assets/images/logos/gdg-hanoi.png";
+import logo_google_dev from "@/assets/images/logos/google-for-developers.svg";
 import { AutoPlay } from "@/data/Animation";
 
 export default function PartnerSlide() {
