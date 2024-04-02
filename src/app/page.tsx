@@ -21,7 +21,9 @@ export default function Page() {
     <>
       <section className="h-max flex flex-col-reverse lg:grid lg:grid-cols-2 bg-slate-100 bg-opacity-75">
         <section className="hero">
-          <article className="max-lg:p-6 lg:pl-14 min-[1200px]:pl-20 xl:pl-28">
+          <article
+            className="max-lg:p-6 lg:pl-14 min-[1200px]:pl-20 xl:pl-28"
+            data-aos="fade-right">
             <h1 className="text-[1.75rem] md:text-3xl font-semibold text-stone-800 max-lg:mt-2 max-lg:leading-5 lg:text-[2rem] xl:text-4xl 2xl:text-5xl md:mb-2">
               We are in together
             </h1>
@@ -32,7 +34,7 @@ export default function Page() {
               <span className="text-blue-600">C</span>
               <span className="text-red-600">-HUST</span>
             </h2>
-            <p className="text-base md:text-xl lg:max-[1200px]:text-[1rem] min-[1200px]:max-xl:text-[1.2rem] xl:text-[1.3rem] 2xl:text-[1.5rem] xl:me-28 lg:pr-20 lg:leading-7 min-[1200px]:leading-8 xl:leading-9 2xl:leading-10">
+            <p className="text-base md:text-xl lg:max-[1200px]:text-[1rem] min-[1200px]:max-xl:text-[1.2rem] xl:text-[1.3rem] 2xl:text-[1.5rem] xl:me-28 lg:pr-20 lg:leading-7 min-[1200px]:leading-8 xl:leading-9 2xl:leading-10 font-normal">
               Là một thành viên trong mạng lưới Google Developer Student Clubs
               (GDSC) toàn cầu, GDSC-HUST luôn cố gắng trở thành một cộng đồng
               chung lành mạnh{" "}
@@ -52,7 +54,7 @@ export default function Page() {
               Highlights of <br className="md:hidden" />
               <span className="text-blue-600">GDSC-HUST</span>
             </h1>
-            <p>Google Development Student Club</p>
+            <p>Google Developer Student Club</p>
           </section>
           <Highlights />
           <Gallery />
