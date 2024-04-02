@@ -48,7 +48,8 @@ export default function ContactForm() {
             .required("Email không được để trống"),
           message: Yup.string()
             .required("Nội dung không được để trống")
-            .min(20, "Nội dung cần dài hơn 20 ký tự"),
+            .min(20, "Nội dung cần dài hơn 20 ký tự")
+            .max(3000, "Nội dung không được vượt quá 3000 ký tự"),
         })}
         onSubmit={(values, formikBag) => {
           axios.post("/api/send", values).then(res => {
