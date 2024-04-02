@@ -18,7 +18,7 @@ export default function Footer() {
     <footer>
       <div className="p-12 border-t-2 border-gray-300">
         <div className="max-w-screen-2xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 xl:grid-cols-4 gap-2 font-normal min-[1600px]:px-10 2xl:px-32">
+          <div className="grid grid-cols-1 md:grid-cols-3 xl:grid-cols-4 gap-2 font-normal min-[1600px]:px-10 2xl:px-20">
             <section className="mb-6 mx-auto">
               <Link href="/">
                 <Image
