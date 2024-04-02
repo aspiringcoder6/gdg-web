@@ -30,7 +30,7 @@
   }
 
   .banner {
-    @apply bg-[url('../../assets/images/banners/glr2.png')] bg-cover bg-no-repeat h-[500px] flex items-center justify-center relative;
+    @apply bg-[url('../../assets/images/banners/glr2.png')] bg-cover bg-center bg-no-repeat h-60 lg:h-80 xl:h-[450px] 2xl:h-[500px] flex items-end xl:justify-center relative;
 
     &::before {
       content: "";
@@ -38,11 +38,11 @@
     }
 
     h1 {
-      @apply lg:text-[4.5rem] font-semibold w-max;
+      @apply text-[2.5rem] leading-[2.5rem] md:text-5xl lg:text-6xl xl:text-[4.5rem] font-semibold w-max;
     }
 
     .banner-link {
-      @apply text-2xl mt-1 w-max;
+      @apply max-md:text-sm lg:text-xl xl:text-2xl mt-2.5 lg:mt-3 xl:mt-4 w-max font-normal;
     }
   }
 }

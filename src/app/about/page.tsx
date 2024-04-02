@@ -5,12 +5,14 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import "@/app/about/page.scss";
+import "./page.scss";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAngleRight } from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
 import Footer from "@/app/comp/Footer/Footer";
 import PartnerSlide from "../comp/Homepage/Carousel/AboutSlide";
+import Image from "next/image";
+import g1 from "@/assets/images/gallery/banner_2.jpg";
 
 export const metadata: Metadata = {
   title: "Về chúng tôi | GDSC-HUST",
@@ -22,28 +24,34 @@ export default function Page() {
       <main>
         <section className="banner">
           <div
-            className="w-2/3 px-8 relative top-16 text-stone-50"
-            data-aos="fade-left">
+            className="w-2/3 xl:w-3/4 max-lg:px-8 pl-10 md:max-xl:pl-16 pb-10 md:pb-12 xl:pb-[3.5rem] relative laptop:left-20 xl:left-0 text-stone-50"
+            data-aos={/* "fade-left" */ ""}>
             <h1>Về chúng tôi</h1>
             <section className="banner-link">
               <Link href="/" className="mr-2 hover:text-blue-400">
                 Trang chủ
               </Link>
-              <FontAwesomeIcon icon={faAngleRight} className="mx-2" size="xs" />
+              <FontAwesomeIcon
+                icon={faAngleRight}
+                className="xl:mx-2"
+                size="xs"
+              />
               <span className="ml-2">Về chúng tôi</span>
             </section>
           </div>
         </section>
 
-        <section className="flex justify-center items-center h-[650px] bg-slate-50 bg-[url('../assets/images/banners/banner-4.png')] bg-no-repeat bg-cover bg-[right_0rem_top_-22rem]">
-          <div className="flex flex-col text-center">
+        <section className="flex justify-center items-center h-max xl:h-max xl:py-8 bg-slate-50 lg:bg-[url('../assets/images/banners/banner-4.png')] bg-no-repeat bg-cover lg:max-xl:bg-[center_top_-3rem] xl:bg-[center_top_-16rem] min-[1600px]:bg-[center_top_-20rem] 2xl:bg-[center_top_-20rem]">
+          <div className="flex flex-col lg:text-center p-5 pb-8 lg:p-16">
             <h1
-              className="text-8xl font-semibold mb-20 text-gray-800"
-              data-aos="zoom-in-down">
+              className="text-[2rem] md:text-4xl lg:text-[3.5rem] xl:text-8xl font-semibold mb-2 md:mb-4 lg:mb-8 xl:mb-10 text-gray-800"
+              data-aos={/* "zoom-in-down" */ ""}>
               Giới thiệu
             </h1>
-            <div className="w-7/12 mx-auto bg-slate-50" data-aos="zoom-in">
-              <p className="text-2xl font-normal mb-10 text-gray-600">
+            <div
+              className="max-lg:leading-6 md:text-lg lg:text-xl xl:text-2xl text-gray-600 font-normal lg:max-[1200px]:px-20 min-[1200px]:max-xl:px-32 xl:px-40 min-[1600px]:px-52 2xl:px-80"
+              data-aos={/* "zoom-in" */ ""}>
+              <p className="mb-4 xl:mb-10">
                 <span className="font-semibold text-red-600">Google </span>
                 <span className="font-semibold text-green-600">Developer </span>
                 <span className="font-semibold text-yellow-500">Student </span>
@@ -54,7 +62,7 @@ export default function Page() {
                 nghệ và ham muốn khám phá những xu hướng và đổi mới công nghệ
                 toàn cầu.
               </p>
-              <p className="text-2xl font-normal text-gray-600">
+              <p>
                 Được sự ủng hộ và đồng hành của Google, mục tiêu chính của chúng
                 tôi là xây dựng các câu lạc bộ tại các trường Đại học, tập trung
                 vào việc tìm ra các giải pháp sáng tạo và hiệu quả cho những
@@ -64,22 +72,34 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="grid grid-cols-2 h-max text-7xl">
-          <article className="h-full ">
-            <section className="grid grid-cols-2 h-3/5">
+        <div className="h-1.5 w-full flex lg:hidden">
+          <div className="bg-red-600 w-1/4"></div>
+          <div className="bg-green-600 w-1/4"></div>
+          <div className="bg-yellow-500 w-1/4"></div>
+          <div className="bg-blue-600 w-1/4"></div>
+        </div>
+
+        <section className="grid md:grid-cols-[320px_auto] lg:grid-cols-[420px_auto] min-[1200px]:grid-cols-2 h-max lg:text-7xl">
+          <article className="max-md:hidden">
+            <section className="grid min-[1200px]:grid-cols-2 h-3/5">
               <div className="bg-[url('../assets/images/gallery/duy2.jpg')] bg-cover bg-center shadow-sm border-r-stone-300 border-r-2"></div>
               <div className="bg-[url('../assets/images/gallery/minh.jpg')] bg-cover bg-center shadow-sm border-r-stone-300 "></div>
             </section>
             <section className="bg-[url('../assets/images/gallery/banner_2.jpg')] h-2/5 bg-center bg-cover shadow-sm border-t-stone-300 border-r-stone-300 border-t-[3px]"></section>
           </article>
 
-          <article className="flex flex-col gap-16 justify-center items-center py-20">
-            <div className="bg-slate-100 w-9/12 rounded-2xl drop-shadow-md border border-stone-300 mx-auto">
-              <div className="text-[2.5rem] font-semibold pl-12 p-7 rounded-2xl gradient text-slate-100 shadow-inner">
+          <section className="grid grid-cols-2 h-[200px] md:hidden">
+            <div className="bg-[url('../assets/images/gallery/duy2.jpg')] bg-cover bg-center shadow-sm border-r-stone-300 border-r-2"></div>
+            <div className="bg-[url('../assets/images/gallery/minh.jpg')] bg-cover bg-center shadow-sm border-r-stone-300 "></div>
+          </section>
+
+          <article className="flex flex-col gap-10 xl:gap-16 justify-center items-center py-16 md:py-10 xl:py-16">
+            <div className="bg-slate-100 rounded-2xl drop-shadow-md border border-stone-300 max-md:mx-6 max-lg:mx-8 max-xl:mx-10 xl:mx-12 2xl:w-3/4">
+              <div className="text-2xl lg:text-3xl xl:text-[2.5rem] font-semibold p-4 pl-7 lg:pl-8 lg:p-5 xl:pl-12 xl:p-7 rounded-2xl gradient text-slate-100 shadow-inner">
                 Sứ mệnh
               </div>
-              <div className="p-12 font-normal text-gray-600">
-                <p className="text-xl mb-5">
+              <div className="xl:p-12 font-normal text-gray-600 p-5">
+                <p className="text-base xl:text-xl lg:text-lg mb-5">
                   <span className="font-semibold text-red-600">Google </span>
                   <span className="font-semibold text-green-600">
                     Developer{" "}
@@ -91,7 +111,7 @@ export default function Page() {
                   cầu nối giúp sinh viên thu hẹp khoảng cách giữa lý thuyết và
                   thực tiễn.
                 </p>
-                <p className="text-xl mb-5">
+                <p className="lg:text-lg xl:text-xl mb-5">
                   <FontAwesomeIcon
                     icon={faAngleRight}
                     className="mr-2 text-gray-500"
@@ -100,7 +120,7 @@ export default function Page() {
                   <span className="font-semibold">Sinh Viên : </span>Nâng cao
                   kiến thức, kĩ năng và mở rộng tầm nhìn về công nghệ.
                 </p>
-                <p className="mb-5 text-xl ">
+                <p className="mb-5 lg:text-lg xl:text-xl">
                   <FontAwesomeIcon
                     icon={faAngleRight}
                     className="mr-2 text-gray-500"
@@ -113,18 +133,21 @@ export default function Page() {
                 </p>
               </div>
             </div>
-            <div className="bg-slate-100 w-9/12 rounded-2xl drop-shadow-md border border-stone-300 mx-auto">
-              <div className="text-[2.5rem] font-semibold pl-12 p-7 rounded-2xl gradient text-slate-100 shadow-inner">
+
+            <Image src={g1} alt="gallery 1" className="md:hidden" />
+
+            <div className="bg-slate-100 w-phone md:w-tablet lg:w-laptop xl:w-desktop 2xl:w-3/4 rounded-2xl drop-shadow-md border border-stone-300">
+              <div className="text-2xl lg:text-3xl xl:text-[2.5rem] font-semibold pl-7 p-4 lg:pl-8 lg:p-5 xl:pl-12 xl:p-7 rounded-2xl gradient text-slate-100 shadow-inner">
                 Lợi ích
               </div>
-              <div className="text-xl p-12 font-normal text-gray-600">
-                <Accordion type="single" collapsible className="w-full">
+              <div className="lg:text-lg xl:text-xl xl:p-12 font-normal text-gray-600 py-3 px-5">
+                <Accordion type="single" collapsible className="">
                   <AccordionItem value="item-1">
-                    <AccordionTrigger className="hover:text-blue-500">
+                    <AccordionTrigger className="hover:text-blue-500 text-left">
                       Môi trường chuyên nghiệp
                     </AccordionTrigger>
                     <AccordionContent>
-                      <p className="text-lg">
+                      <p className="lg:text-base xl:text-lg">
                         <FontAwesomeIcon
                           icon={faAngleRight}
                           className="mr-2 text-gray-500"
@@ -141,8 +164,8 @@ export default function Page() {
                     <AccordionTrigger className="hover:text-blue-500">
                       Mở rộng kết nối
                     </AccordionTrigger>
-                    <AccordionContent>
-                      <p className="text-lg mb-3">
+                    <AccordionContent className="lg:text-base xl:text-lg">
+                      <p className="mb-3">
                         <FontAwesomeIcon
                           icon={faAngleRight}
                           className="mr-2 text-gray-500"
@@ -154,7 +177,7 @@ export default function Page() {
                         chuyên gia phát triển Google (GDE) và các chuyên gia
                         khác trong lĩnh vực.
                       </p>
-                      <p className="text-lg">
+                      <p>
                         <FontAwesomeIcon
                           icon={faAngleRight}
                           className="mr-2 text-gray-500"
@@ -171,7 +194,7 @@ export default function Page() {
                       Xây dựng giải pháp
                     </AccordionTrigger>
                     <AccordionContent>
-                      <p className="text-lg">
+                      <p className="lg:text-base xl:text-lg">
                         <FontAwesomeIcon
                           icon={faAngleRight}
                           className="mr-2 text-gray-500"
@@ -187,8 +210,8 @@ export default function Page() {
                     <AccordionTrigger className="hover:text-blue-500">
                       Nâng cao kĩ năng
                     </AccordionTrigger>
-                    <AccordionContent>
-                      <p className="text-lg mb-3">
+                    <AccordionContent className="lg:text-base xl:text-lg">
+                      <p className="mb-3">
                         <FontAwesomeIcon
                           icon={faAngleRight}
                           className="mr-2 text-gray-500"
@@ -197,7 +220,7 @@ export default function Page() {
                         Nâng cao kỹ năng công nghệ - Code, giải quyết vấn đề,
                         quản lý dự án.
                       </p>
-                      <p className="text-lg">
+                      <p>
                         <FontAwesomeIcon
                           icon={faAngleRight}
                           className="mr-2 text-gray-500"

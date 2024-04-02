@@ -26,6 +26,12 @@ const config = {
       "2xl": "1880px",
     },
     extend: {
+      width: {
+        phone: "calc(100% - 3rem)",
+        tablet: "calc(100% - 4rem)",
+        laptop: "calc(100% - 5rem)",
+        desktop: "calc(100% - 6rem)",
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
