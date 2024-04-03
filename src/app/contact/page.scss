@@ -17,4 +17,8 @@
       @apply text-2xl mt-1 w-max;
     }
   }
+
+  #GDSC_Contact_Location {
+    @apply border-none md:max-lg:ml-2 w-[18.5rem] h-[12.5rem] lg:w-full lg:h-[25rem] shadow-md md:max-lg:col-span-2;
+  }
 }

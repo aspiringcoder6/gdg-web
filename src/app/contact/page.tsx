@@ -18,6 +18,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { GoogleMapsEmbed } from "@next/third-parties/google";
 
 export const metadata: Metadata = {
   title: "Liên hệ | GDSC-HUST",
@@ -25,6 +26,8 @@ export const metadata: Metadata = {
 
 export default function Contact() {
   const curr_year = new Date().getFullYear();
+  const api_key = process.env.MAPS_API_KEY as string;
+
   return (
     <main className="h-full">
       <section className="banner-contact">
@@ -97,15 +100,13 @@ export default function Contact() {
           </section>
         </div>
       </article>
-      <div>
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14898.762303292177!2d105.845658!3d21.005037!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ad5569f4fbf1%3A0x5bf30cadcd91e2c3!2zQ-G7lW5nIFRy4bqnbiDEkOG6oWkgTmdoxKlhIC0gxJDhuqFpIEjhu41jIELDoWNoIEtob2EgSMOgIE7hu5lp!5e0!3m2!1svi!2sus!4v1709368079475!5m2!1svi!2sus"
-          className="border-none md:max-lg:ml-2 w-[18.5rem] h-[12.5rem] lg:w-full lg:h-[25rem] shadow-md md:max-lg:col-span-2"
-          allowFullScreen={true}
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-        />
-      </div>
+      <GoogleMapsEmbed
+        id="GDSC_Contact_Location"
+        mode="place"
+        apiKey={api_key}
+        q="Cổng+Trần+Đại+Nghĩa+-+Đại+Học+Bách+Khoa+Hà+Nội"
+        allowfullscreen={true}
+      />
       <article className="h-[180px] bg-blue-600">
         <div className="flex flex-col">
           <h1 className="text-center mx-auto my-4 text-3xl text-white pb-3 pt-3">
