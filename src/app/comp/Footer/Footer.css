@@ -1,0 +1,7 @@
+@tailwind components;
+
+@layer components {
+  #GDSC_Location {
+    @apply border-none rounded-2xl -ml-2 lg:max-xl:-ml-16 md:max-lg:ml-2 w-[18.5rem] h-[12.5rem] lg:w-[22.5rem] lg:h-[16rem] shadow-md md:max-lg:col-span-2;
+  }
+}

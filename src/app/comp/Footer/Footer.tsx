@@ -10,9 +10,11 @@ import {
 } from "@fortawesome/free-brands-svg-icons";
 import logo from "@/assets/images/logos/short_logo.svg";
 import { faLocationArrow } from "@fortawesome/free-solid-svg-icons";
+import { GoogleMapsEmbed } from "@next/third-parties/google";
 
 export default function Footer() {
   const curr_year = new Date().getFullYear();
+  const api_key = process.env.MAPS_API_KEY as string;
 
   return (
     <footer>
@@ -121,14 +123,16 @@ export default function Footer() {
                 </div>
               </section>
 
-              <section className="mb-10 max-lg:mx-auto">
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14898.762303292177!2d105.845658!3d21.005037!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ad5569f4fbf1%3A0x5bf30cadcd91e2c3!2zQ-G7lW5nIFRy4bqnbiDEkOG6oWkgTmdoxKlhIC0gxJDhuqFpIEjhu41jIELDoWNoIEtob2EgSMOgIE7hu5lp!5e0!3m2!1svi!2sus!4v1709368079475!5m2!1svi!2sus"
-                  className="border-none rounded-2xl -ml-2 lg:max-xl:-ml-16 md:max-lg:ml-2 w-[18.5rem] h-[12.5rem] lg:w-[22.5rem] lg:h-[16rem] shadow-md md:max-lg:col-span-2"
-                  allowFullScreen={true}
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
+              <section className="mb-10 max-lg:mx-auto ">
+                <div>
+                  <GoogleMapsEmbed
+                    id="GDSC_Location"
+                    mode="place"
+                    apiKey={api_key}
+                    q="Cổng+Trần+Đại+Nghĩa+-+Đại+Học+Bách+Khoa+Hà+Nội"
+                    allowfullscreen={true}
+                  />
+                </div>
               </section>
             </div>
           </div>
