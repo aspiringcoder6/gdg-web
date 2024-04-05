@@ -2,7 +2,7 @@
 
 @layer components {
   .banner-contact {
-    @apply bg-[url('../../assets/images/banners/contact-banner.png')] bg-cover bg-bottom bg-no-repeat h-[500px] flex items-center justify-center relative;
+    @apply bg-[url('../../assets/image/contact-banner.png')] bg-cover bg-bottom bg-no-repeat flex items-center justify-center relative lg:h-[500px] md:h-[350px] sm:h-[250px] phone-m:h-[250px];
 
     &::before {
       content: "";
@@ -14,7 +14,7 @@
     }
 
     .banner-link {
-      @apply text-2xl mt-1 w-max;
+      @apply lg:text-2xl mt-1 w-max;
     }
   }
 
