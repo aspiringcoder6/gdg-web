@@ -25,7 +25,8 @@ export default function Page() {
         <section className="banner">
           <div
             className="w-2/3 xl:w-3/4 max-lg:px-8 pl-10 md:max-xl:pl-16 pb-10 md:pb-12 xl:pb-[3.5rem] relative laptop:left-20 xl:left-0 text-stone-50"
-            data-aos={/* "fade-left" */ ""}>
+            data-aos={/* "fade-left" */ ""}
+          >
             <h1>Về chúng tôi</h1>
             <section className="banner-link">
               <Link href="/" className="mr-2 hover:text-blue-400">
@@ -45,12 +46,14 @@ export default function Page() {
           <div className="flex flex-col lg:text-center p-5 pb-8 lg:p-16">
             <h1
               className="text-[2rem] md:text-4xl lg:text-[3.5rem] xl:text-8xl font-semibold mb-2 md:mb-4 lg:mb-8 xl:mb-10 text-gray-800"
-              data-aos={/* "zoom-in-down" */ ""}>
+              data-aos={/* "zoom-in-down" */ ""}
+            >
               Giới thiệu
             </h1>
             <div
               className="max-lg:leading-6 md:text-lg lg:text-xl xl:text-2xl text-gray-600 font-normal lg:max-[1200px]:px-20 min-[1200px]:max-xl:px-32 xl:px-40 min-[1600px]:px-52 2xl:px-80"
-              data-aos={/* "zoom-in" */ ""}>
+              data-aos={/* "zoom-in" */ ""}
+            >
               <p className="mb-4 xl:mb-10">
                 <span className="font-semibold text-red-600">Google </span>
                 <span className="font-semibold text-green-600">Developer </span>

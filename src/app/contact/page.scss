@@ -2,7 +2,7 @@
 
 @layer components {
   .banner-contact {
-    @apply bg-[url('../../assets/image/contact-banner.png')] bg-cover bg-bottom bg-no-repeat flex items-center justify-center relative lg:h-[500px] md:h-[350px] sm:h-[250px] phone-m:h-[250px];
+    @apply bg-[url('../../assets/images/banners/contact-banner.png')] bg-cover bg-bottom bg-no-repeat h-60 lg:h-80 xl:h-[450px] 2xl:h-[500px] flex items-end xl:justify-center relative;
 
     &::before {
       content: "";
@@ -10,15 +10,15 @@
     }
 
     h1 {
-      @apply lg:text-[4.5rem] font-semibold w-max;
+      @apply text-[2.5rem] leading-[2.5rem] md:text-5xl lg:text-6xl xl:text-[4.5rem] font-semibold w-max;
     }
 
     .banner-link {
-      @apply lg:text-2xl mt-1 w-max;
+      @apply max-md:text-sm lg:text-xl xl:text-2xl mt-2.5 lg:mt-3 xl:mt-4 w-max font-normal;
     }
   }
 
   #GDSC_Contact_Location {
-    @apply border-none md:max-lg:ml-2 w-[18.5rem] h-[12.5rem] lg:w-full lg:h-[25rem] shadow-md md:max-lg:col-span-2;
+    @apply border-none md:max-lg:ml-2 h-[12.5rem] lg:w-full xl:h-[25rem] lg:h-[20rem] md:h-[20rem] sm:h-[15rem] phone-m:h-[15rem] shadow-md md:max-lg:col-span-2 sm:w-full phone-m:w-full phone-s:w-full;
   }
 }
