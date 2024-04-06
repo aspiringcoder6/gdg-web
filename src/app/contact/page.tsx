@@ -34,7 +34,7 @@ export default function Contact() {
       <section className="banner-contact">
         <div
           className="w-2/3 xl:w-3/4 max-xl:px-8 pl-10 md:max-xl:pl-16 pb-10 md:pb-12 xl:pb-[3.5rem] relative laptop:left-20 xl:left-0 text-stone-50"
-          data-aos="fade-left">
+          data-aos=/*"fade-left"*/ "">
           <h1>Liên hệ</h1>
           <section className="banner-link">
             <Link href="/" className="mr-2 hover:text-orange-600">
@@ -209,8 +209,10 @@ export default function Contact() {
                   </li>
                 </Link>
                 <Link href="/about">
-                  <li className="hover:text-blue-500 transition-all ease-in-out md:max-lg:text-sm text-base text-gray-500 font-medium">
-                    <span className="">Về chúng tôi</span>
+                  <li className="group hover:text-blue-500 transition-all ease-in-out xl:ml-10 lg:text-base xl:text-base sm:text-lg sm:ml-0 phone-m:text-lg phone-m:ml-0 phone-s:text-lg phone-s:ml-0 md:text-base text-gray-700">
+                    <span className="xl:ml-1.5 sm:ml-0 phone-m:ml-0">
+                      Về chúng tôi
+                    </span>
                   </li>
                 </Link>
               </div>
