@@ -14,11 +14,11 @@
     }
 
     .banner-link {
-      @apply max-md:text-sm lg:text-xl xl:text-2xl mt-2.5 lg:mt-3 xl:mt-4 w-max font-normal;
+      @apply max-md:text-sm md:text-base lg:text-xl xl:text-2xl mt-2.5 lg:mt-3 xl:mt-4 w-max font-normal;
     }
   }
 
   #GDSC_Contact_Location {
-    @apply border-none md:max-lg:ml-2 h-[12.5rem] lg:w-full xl:h-[25rem] lg:h-[20rem] md:h-[20rem] sm:h-[15rem] phone-m:h-[15rem] shadow-md md:max-lg:col-span-2 sm:w-full phone-m:w-full phone-s:w-full;
+    @apply border-none h-[12.5rem] lg:w-full xl:h-[25rem] lg:h-[20rem] md:h-[20rem] sm:h-[15rem] phone-m:h-[15rem] shadow-md md:max-lg:col-span-2 sm:w-full phone-m:w-full phone-s:w-full;
   }
 }

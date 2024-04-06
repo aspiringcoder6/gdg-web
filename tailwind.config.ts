@@ -17,7 +17,7 @@ const config = {
     screens: {
       "phone-s": "320px",
       "phone-m": "375px",
-      "phone-l": "450px",
+      "phone-l": "425px",
       sm: "576px",
       md: "768px",
       lg: "976px",
