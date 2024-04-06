@@ -120,7 +120,7 @@ export default function Contact() {
       </div>
       <article className="h-max bg-blue-600 pt-7 pb-10 px-6">
         <div className="">
-          <h1 className="text-center mx-auto xl:text-3xl text-white phone-s:text-2xl mb-5 phone-m:text-2xl font-semibold">
+          <h1 className="text-center mx-auto xl:text-3xl text-white phone-s:text-2xl max-md:mb-8 mb-5 phone-m:text-2xl font-semibold">
             Kết nối với chúng tôi
           </h1>
           <section className="mx-auto text-gray-500 max-md:text-center px-1 phone-l:px-4">
