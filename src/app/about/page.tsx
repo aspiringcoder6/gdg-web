@@ -45,7 +45,7 @@ export default function Page() {
         <section className="flex justify-center items-center h-max xl:h-max xl:py-8 bg-slate-50 lg:bg-[url('../assets/images/banners/banner-4.png')] bg-no-repeat bg-cover lg:max-xl:bg-[center_top_-3rem] xl:bg-[center_top_-16rem] min-[1600px]:bg-[center_top_-20rem] 2xl:bg-[center_top_-20rem]">
           <div className="flex flex-col lg:text-center p-5 pb-8 lg:p-16">
             <h1
-              className="text-[2rem] md:text-4xl lg:text-[3.5rem] xl:text-8xl font-semibold mb-2 md:mb-4 lg:mb-8 xl:mb-10 text-gray-800"
+              className="text-[2rem] md:text-4xl lg:text-[3.5rem] xl:text-8xl font-semibold mb-2 md:mb-4 lg:mb-8 xl:mb-10 text-neutral-600"
               data-aos={/* "zoom-in-down" */ ""}
             >
               Giới thiệu
