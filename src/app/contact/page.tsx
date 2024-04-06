@@ -209,7 +209,7 @@ export default function Contact() {
                   </li>
                 </Link>
                 <Link href="/about">
-                  <li className="group hover:text-blue-500 transition-all ease-in-out xl:ml-10 lg:text-base xl:text-base sm:text-lg sm:ml-0 phone-m:text-lg phone-m:ml-0 phone-s:text-lg phone-s:ml-0 md:text-base text-gray-700">
+                  <li className="hover:text-blue-500 transition-all ease-in-out md:max-lg:text-sm text-base text-gray-500 font-medium">
                     <span className="xl:ml-1.5 sm:ml-0 phone-m:ml-0">
                       Về chúng tôi
                     </span>
