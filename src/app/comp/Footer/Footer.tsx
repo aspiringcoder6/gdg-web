@@ -79,7 +79,7 @@ export default function Footer() {
                 <Link href="/">
                   <li className="mb-1 hover:text-blue-500">{`>`} Blogs</li>
                 </Link>*/}
-                <Link href="/">
+                <Link href="/contact">
                   <li className="mb-1.5 group hover:text-blue-500 hover:font-semibold transition-all ease-in-out">
                     <FontAwesomeIcon
                       icon={faLocationArrow}
@@ -99,25 +99,29 @@ export default function Footer() {
                   <Link
                     href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
                     className="hover:text-blue-500"
-                    target="_blank">
+                    target="_blank"
+                  >
                     <FontAwesomeIcon icon={faGoogle} />
                   </Link>
                   <Link
                     href="https://www.facebook.com/gdsc.hust"
                     className="hover:text-blue-500"
-                    target="_blank">
+                    target="_blank"
+                  >
                     <FontAwesomeIcon icon={faFacebookF} />
                   </Link>
                   <Link
                     href="https://www.linkedin.com/company/gdsc-hust/mycompany/"
                     className="hover:text-blue-500"
-                    target="_blank">
+                    target="_blank"
+                  >
                     <FontAwesomeIcon icon={faLinkedin} />
                   </Link>
                   <Link
                     href="https://www.youtube.com/@gdsc-hanoiuniversityofscie5925"
                     className="hover:text-blue-500"
-                    target="_blank">
+                    target="_blank"
+                  >
                     <FontAwesomeIcon icon={faYoutube} />
                   </Link>
                 </div>
