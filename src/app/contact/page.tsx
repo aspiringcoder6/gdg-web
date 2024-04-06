@@ -33,8 +33,7 @@ export default function Contact() {
       <section className="banner-contact">
         <div
           className="w-2/3 xl:w-3/4 max-xl:px-8 pl-10 md:max-xl:pl-16 pb-10 md:pb-12 xl:pb-[3.5rem] relative laptop:left-20 xl:left-0 text-stone-50"
-          data-aos=/*"fade-left"*/ ""
-        >
+          data-aos="fade-left">
           <h1>Liên hệ</h1>
           <section className="banner-link">
             <Link href="/" className="mr-2 hover:text-orange-600">
@@ -62,8 +61,7 @@ export default function Contact() {
             <div className="lg:flex xl:grid grid-cols-2 gap-x-64 xl:gap-y-12 justify-center border-t-2 border-stone-400 pt-12 xl:mb-52 lg:mb-[17rem] sm:flex flex-col sm:gap-y-5 sm:mb-[-5rem] phone-m:flex phone-m:gap-y-5 phone-s:max-phone-l:mb-[-5rem] lg:items-center sm:items-center">
               <div
                 className="flex gap-8 xl:text-xl min-[1440px]:max-[1600px]:text-lg sm:text-base phone-m:text-base
-              phone-s:text-sm w-max phone-s:max-phone-m:mb-6"
-              >
+              phone-s:text-sm w-max phone-s:max-phone-m:mb-6">
                 <FontAwesomeIcon
                   icon={faClock}
                   className="text-red-600"
@@ -128,14 +126,12 @@ export default function Contact() {
             <div className="flex text-xl gap-5 phone-s:max-phone-l:flex-col phone-m:max-sm:flex-col justify-center">
               <Button
                 className="xl:py-6 xl:px-6 xl:mr-5 phone-m:mr-0 sm:mr-0 rounded-xl xl:text-xl sm:py-4 sm:px-4 sm:text-base phone-m:py-4 phone-m:max-sm:px-14 phone-m:text-base text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild
-              >
+                asChild>
                 <Link
                   href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
                   className=" mr-5 flex items-center phone-s:max-phone-l:mr-0
                   phone-m:max-sm:mr-0"
-                  target="_blank"
-                >
+                  target="_blank">
                   <Image
                     src={GoogleIcon}
                     alt="Google"
@@ -148,13 +144,11 @@ export default function Contact() {
 
               <Button
                 className="xl:py-6 xl:px-6 xl:mr-5 sm:mr-0 rounded-xl xl:text-xl sm:py-4 sm:px-4 sm:text-base phone-m:py-4 phone-m:px-3 phone-m:text-base text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild
-              >
+                asChild>
                 <Link
                   href="https://www.facebook.com/gdsc.hust"
                   className=" flex items-center"
-                  target="_blank"
-                >
+                  target="_blank">
                   <Image
                     src={FacebookIcon}
                     alt="Facebook"
@@ -166,13 +160,11 @@ export default function Contact() {
               </Button>
               <Button
                 className="xl:py-6 xl:px-6 xl:mr-5 sm:mr-0 rounded-xl xl:text-xl sm:py-4 sm:px-4 sm:text-base phone-m:py-4 phone-m:px-3 phone-m:text-base text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild
-              >
+                asChild>
                 <Link
                   href="https://www.linkedin.com/company/gdsc-hust/mycompany/"
                   className=" flex items-center"
-                  target="_blank"
-                >
+                  target="_blank">
                   <Image
                     src={LinkedInIcon}
                     alt="LinkedIn"
@@ -184,13 +176,11 @@ export default function Contact() {
               </Button>
               <Button
                 className="xl:py-6 xl:px-6 xl:mr-5 sm:mr-0 rounded-xl xl:text-xl sm:py-4 sm:px-4 sm:text-base phone-m:py-4 phone-m:px-3 phone-m:text-base text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
-                asChild
-              >
+                asChild>
                 <Link
                   href="https://www.youtube.com/@gdsc-hanoiuniversityofscie5925"
                   className="flex items-center"
-                  target="_blank"
-                >
+                  target="_blank">
                   <Image
                     src={YoutubeIcon}
                     alt="Youtube"
@@ -209,12 +199,10 @@ export default function Contact() {
           <div className="max-w-screen-xl mx-auto">
             <div
               className="md:max-xl:grid
-            xl:grid grid-cols-2 gap-2 justify-center font-normal"
-            >
+            xl:grid grid-cols-2 gap-2 justify-center font-normal">
               <section
                 className="mt-5 flex items-center md:max-xl:flex-row md:max-xl:justify-start
-              xl:flex-row xl:justify-start sm:flex-col phone-m:flex-col phone-s:flex-col gap-4"
-              >
+              xl:flex-row xl:justify-start sm:flex-col phone-m:flex-col phone-s:flex-col gap-4">
                 <Link href="/">
                   <Image
                     src={logo}
