@@ -31,6 +31,7 @@ export interface ContactFormValues {
 
 export default function ContactForm() {
   const [open, setOpen] = useState(false);
+  const [error, setError] = useState(false);
   const initialFormValues: ContactFormValues = {
     name: "",
     email: "",
@@ -53,16 +54,18 @@ export default function ContactForm() {
         })}
         onSubmit={(values, formikBag) => {
           axios.post("/api/send", values).then(res => {
-            if (res.data.status === 200) {
+            if (res.status === 200) {
               formikBag.resetForm();
               setOpen(true);
-            } else {
+              setError(false);
+            } else if (res.status === 500) {
+              setError(true);
               console.log(res.data);
             }
           });
         }}
         validateOnBlur>
-        {({ errors, touched, setFieldTouched }) => (
+        {({ errors, touched, setFieldTouched, isSubmitting }) => (
           <Form className="mt-8 flex flex-col" autoComplete="off">
             <section className="grid lg:grid-cols-2 gap-x-4">
               <div className="flex flex-col">
@@ -145,31 +148,45 @@ export default function ContactForm() {
                 )}
               </div>
             </section>
-            <Button type="submit" className="form-button">
-              <FontAwesomeIcon icon={faArrowRight} className="mr-3" />
-              Gửi
-            </Button>
+            <div className="flex max-md:flex-col md:items-center mt-8 gap-4">
+              <Button type="submit" className="form-button">
+                <FontAwesomeIcon icon={faArrowRight} className="mr-3" />
+                Gửi
+              </Button>
+              {error && (
+                <div className="flex gap-3 items-center px-2">
+                  <FontAwesomeIcon
+                    icon={faCircleExclamation}
+                    size="sm"
+                    className="text-red-600"
+                  />
+                  <p className="error">
+                    Không gửi được email. Vui lòng thử lại
+                  </p>
+                </div>
+              )}
+            </div>
           </Form>
         )}
       </Formik>
       <Dialog open={open}>
-        <DialogContent className="pt-10 pb-6 px-10">
+        <DialogContent className="py-6 px-4 phone-l:px-6 md:pt-10 md:px-10 mr-8 max-md:w-[90%] rounded-xl">
           <DialogHeader>
             <DialogTitle className="flex items-center justify-center flex-col gap-6">
               <FontAwesomeIcon
                 icon={faCircleCheck}
-                className="text-8xl text-teal-500"
+                className="text-6xl phone-l:text-7xl md:text-8xl text-teal-500"
               />
-              <p className="text-[2.65rem] text-zinc-700 font-semibold">
+              <p className="md:mb-3 text-3xl phone-l:text-4xl md:text-[2.65rem] text-zinc-700 font-semibold">
                 Thành công
               </p>
             </DialogTitle>
-            <DialogDescription className="text-xl text-center pt-3 px-6">
+            <DialogDescription className="text-base md:text-xl text-center pt-3 phone-l:px-2 md:px-6">
               Cảm ơn bạn đã gửi phản hồi tới cho{" "}
               <span className="text-blue-600 font-semibold">GDSC-HUST</span>.
               Chúng tôi sẽ phản hồi lại tới bạn sớm nhất có thể.
             </DialogDescription>
-            <DialogDescription className="text-xl text-center pt-2 px-4">
+            <DialogDescription className="text-base md:text-xl text-center pt-2 md:px-4">
               Nếu bạn cần hỗ trợ thêm, vui lòng liên hệ với chúng tôi qua số{" "}
               <span className="text-blue-600 font-semibold">037 838 3131</span>{" "}
               hoặc email{" "}
@@ -180,7 +197,7 @@ export default function ContactForm() {
           </DialogHeader>
           <DialogClose asChild>
             <Button
-              className="mt-4 w-5/6 mx-auto p-7 rounded-full text-[1.35rem] bg-teal-600/80 hover:bg-teal-700"
+              className="mt-2 md:mt-4 w-5/6 mx-auto p-6 md:p-7 rounded-full text-lg md:text-[1.35rem] bg-teal-600/80 hover:bg-teal-700"
               onClick={() => {
                 setOpen(false);
               }}>
