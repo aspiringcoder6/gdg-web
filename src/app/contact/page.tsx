@@ -46,7 +46,10 @@ export default function Contact() {
         </div>
       </section>
       <article className="h-max text-xl py-10 bg-slate-50 xl:bg-[url('../assets/images/banners/banner-3.png')] lg:bg-[url('../assets/images/banners/banner-3.png')] lg:bg-auto bg-no-repeat xl:bg-contain sm:bg-none phone-m:bg-none min-[1880px]:bg-cover phone-s:max-sm:py-0">
-        <div className="mx-auto pb-20 rounded-2xl px-20 bg-white xl:bg-[url('../assets/images/banners/parabola.svg')] lg:bg-[url('../assets/images/banners/parabola.svg')] bg-no-repeat bg-bottom bg-auto bg-opacity-90 drop-shadow-md border border-stone-300 sm:w-[80%] sm:bg-none phone-m:bg-none xl:w-[60%] lg:w-[65%] md:w-[70%] phone-s:max-phone-l:px-5">
+        <div
+          className="mx-auto pb-20 rounded-2xl px-20 bg-white xl:bg-[url('../assets/images/banners/parabola.svg')] lg:bg-[url('../assets/images/banners/parabola.svg')] bg-no-repeat bg-bottom bg-auto bg-opacity-90 drop-shadow-md border border-stone-300 sm:w-[80%] sm:bg-none phone-m:bg-none xl:w-[60%] lg:w-[65%] md:w-[70%] phone-s:max-phone-l:px-5 phone-s:max-phone-l:border-none phone-m:max-sm:border-none phone-s:max-phone-l:rounded-none
+          phone-m:max-sm:rounded-none"
+        >
           <section>
             <h1 className="xl:text-6xl lg:text-5xl md:text-4xl font-semibold mb-8 pt-8 text-gray-600 text-center sm:text-3xl phone-m:text-3xl phone-s:text-2xl">
               Liên hệ
@@ -127,7 +130,7 @@ export default function Contact() {
           <section className="mb-10 mx-auto text-gray-500 max-md:text-center">
             <div className="flex text-xl gap-5 phone-s:max-phone-l:flex-col phone-m:max-sm:flex-col justify-center">
               <Button
-                className="xl:py-6 xl:px-6 xl:mr-5 phone-m:mr-0 sm:mr-0 rounded-xl xl:text-xl sm:py-4 sm:px-4 sm:text-base phone-m:py-4 phone-m:max-sm:px-14 phone-m:text-base text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
+                className="xl:py-6 xl:px-6 xl:mr-5 phone-m:mr-0 sm:mr-0 rounded-xl xl:text-xl sm:py-4 sm:px-4 sm:text-base phone-m:py-4 phone-m:max-sm:px-10 phone-m:text-base text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
                 asChild
               >
                 <Link
@@ -139,8 +142,8 @@ export default function Contact() {
                   <Image
                     src={GoogleIcon}
                     alt="Google"
-                    className="mr-3 xl:w-7 sm:w-5 phone-s:max-phone-l:w-5 phone-s:max-phone-l:ml-[-1rem]
-                    phone-m:max-sm:w-5 phone-m:max-sm:ml-[-2rem]"
+                    className="mr-3 xl:w-7 sm:w-5 phone-s:max-phone-l:w-5
+                    phone-m:max-sm:w-5"
                   />
                   <h1>Google</h1>
                 </Link>
@@ -159,7 +162,7 @@ export default function Contact() {
                     src={FacebookIcon}
                     alt="Facebook"
                     className="mr-3 xl:w-7 sm:w-5 phone-s:max-phone-l:w-5
-                    phone-m:max-sm:w-5 phone-m:max-sm:ml-[-1rem]"
+                    phone-m:max-sm:w-5"
                   />
                   <h1>Facebook</h1>
                 </Link>
@@ -177,7 +180,7 @@ export default function Contact() {
                     src={LinkedInIcon}
                     alt="LinkedIn"
                     className="mr-3 xl:w-7 sm:w-5 phone-s:max-phone-l:w-5
-                    phone-m:max-sm:w-5 phone-m:max-sm:ml-[-1rem]"
+                    phone-m:max-sm:w-5"
                   />
                   <h1>LinkedIn</h1>
                 </Link>
@@ -195,7 +198,7 @@ export default function Contact() {
                     src={YoutubeIcon}
                     alt="Youtube"
                     className="mr-3 xl:w-7 sm:w-5 phone-s:max-phone-l:w-5
-                    phone-m:max-sm:w-5 phone-m:max-sm:ml-[-1rem]"
+                    phone-m:max-sm:w-5"
                   />
                   <h1>Youtube</h1>
                 </Link>
@@ -224,12 +227,14 @@ export default function Contact() {
                 </Link>
                 <Link href="/">
                   <li className="hover:text-blue-500 transition-all ease-in-out xl:ml-10 xl:text-base sm:text-lg sm:ml-0 phone-m:text-lg phone-m:ml-0 phone-s:text-lg phone-s:ml-0 lg:text-base md:text-base text-gray-700">
-                    <span className="xl:ml-1.5 sm:ml-0">Trang chủ</span>
+                    <span className="xl:ml-1.5 sm:ml-0 phone-s:max-md:hover:font-semibold phone-s:max-md:transition-all phone-s:max-md:ease-in-out">
+                      Trang chủ
+                    </span>
                   </li>
                 </Link>
                 <Link href="/about">
                   <li className="group hover:text-blue-500 transition-all ease-in-out xl:ml-10 lg:text-base xl:text-base sm:text-lg sm:ml-0 phone-m:text-lg phone-m:ml-0 phone-s:text-lg phone-s:ml-0 md:text-base text-gray-700">
-                    <span className="xl:ml-1.5 sm:ml-0 phone-m:ml-0">
+                    <span className="xl:ml-1.5 sm:ml-0 phone-m:ml-0 phone-s:max-md:hover:font-semibold phone-s:max-md:transition-all phone-s:max-md:ease-in-out">
                       Về chúng tôi
                     </span>
                   </li>
