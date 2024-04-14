@@ -16,12 +16,12 @@ export default function EmailTemplate({
         <Body>
           <main className="max-w-[1200px] mx-auto">
             <Img
-              src="https://gdsc-web-temp.vercel.app/background.png"
+              src="https://gdsc.vn/background.png"
               alt="GDSC-HUST"
               className="rounded-t-xl bg-blue-100"
             />
             <Img
-              src="https://gdsc-web-temp.vercel.app/logo.png"
+              src="https://gdsc.vn/logo.png"
               alt="GDSC-HUST"
               className="mt-10"
             />
