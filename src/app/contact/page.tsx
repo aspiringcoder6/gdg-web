@@ -20,9 +20,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { GoogleMapsEmbed } from "@next/third-parties/google";
+import { openGraph } from "@/data/metadata";
 
 export const metadata: Metadata = {
   title: "Liên hệ | GDSC-HUST",
+  openGraph: openGraph("Liên hệ"),
 };
 
 export default function Contact() {

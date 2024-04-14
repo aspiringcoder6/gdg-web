@@ -8,12 +8,11 @@ import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import type { Metadata } from "next";
 import Footer from "./comp/Footer/Footer";
 import Link from "next/link";
+import { openGraph } from "@/data/metadata";
 
 export const metadata: Metadata = {
   title: "Trang chủ | GDSC-HUST",
-  openGraph: {
-    title: "Trang chủ | GDSC-HUST",
-  },
+  openGraph: openGraph("Trang chủ"),
 };
 
 export default function Page() {
