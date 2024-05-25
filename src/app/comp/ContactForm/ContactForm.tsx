@@ -52,17 +52,20 @@ export default function ContactForm() {
             .min(20, "Nội dung cần dài hơn 20 ký tự")
             .max(3000, "Nội dung không được vượt quá 3000 ký tự"),
         })}
-        onSubmit={(values, formikBag) => {
-          axios.post("/api/send", values).then(res => {
-            if (res.status === 200) {
+        onSubmit={async (values, formikBag) => {
+          if (error) {
+            setError(false);
+          }
+          await axios.post("/api/send", values).then(res => {
+            if (!res.data.error_state) {
               formikBag.resetForm();
               setOpen(true);
-              setError(false);
-            } else if (res.status === 500) {
-              setError(true);
+            } else {
               console.log(res.data);
             }
+            setError(res.data.error_state);
           });
+          formikBag.setSubmitting(false);
         }}
         validateOnBlur>
         {({ errors, touched, setFieldTouched, isSubmitting }) => (
@@ -148,13 +151,9 @@ export default function ContactForm() {
                 )}
               </div>
             </section>
-            <div className="flex max-md:flex-col md:items-center mt-8 gap-4">
-              <Button type="submit" className="form-button">
-                <FontAwesomeIcon icon={faArrowRight} className="mr-3" />
-                Gửi
-              </Button>
+            <div className="mt-8">
               {error && (
-                <div className="flex gap-3 items-center px-2">
+                <div className="flex gap-3 items-center px-2 mb-5">
                   <FontAwesomeIcon
                     icon={faCircleExclamation}
                     size="sm"
@@ -165,6 +164,21 @@ export default function ContactForm() {
                   </p>
                 </div>
               )}
+              <div className="flex items-center gap-4">
+                <Button
+                  type="submit"
+                  className="form-button"
+                  disabled={isSubmitting}
+                  aria-disabled={isSubmitting}>
+                  <FontAwesomeIcon icon={faArrowRight} className="mr-3" />
+                  Gửi
+                </Button>
+                {isSubmitting && (
+                  <div className="pl-2">
+                    <div className="custom-loader"></div>
+                  </div>
+                )}
+              </div>
             </div>
           </Form>
         )}

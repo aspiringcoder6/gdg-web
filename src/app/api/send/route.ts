@@ -29,32 +29,23 @@ export async function POST(req: NextRequest) {
     });
 
     if (sender_home.error === null && sender_client.error === null) {
-      return NextResponse.json(
-        {
-          message: "Email sent successfully",
-          error: null,
-          error_state: false,
-        },
-        { status: 200 }
-      );
+      return NextResponse.json({
+        message: "Email sent successfully",
+        error: null,
+        error_state: false,
+      });
     } else {
-      return NextResponse.json(
-        {
-          message: "Cannot send email",
-          error: sender_home.error || sender_client.error,
-          error_state: true,
-        },
-        { status: 500 }
-      );
+      return NextResponse.json({
+        message: "Cannot send email",
+        error: sender_home.error || sender_client.error,
+        error_state: true,
+      });
     }
   } catch (error) {
-    return NextResponse.json(
-      {
-        message: "Cannot send email",
-        error: error,
-        error_state: true,
-      },
-      { status: 500 }
-    );
+    return NextResponse.json({
+      message: "Cannot send email",
+      error: error,
+      error_state: true,
+    });
   }
 }
