@@ -20,7 +20,7 @@ export async function POST(req: NextRequest) {
 
     const sender_client = await resend.emails.send({
       from: "GDSC-HUST Homepage <noreply_gdsc_hust@resend.dev>",
-      to: ["minhhaihoang2312@gmail.com"],
+      to: ["minhhaihoang2312@gmail.com", data.email],
       subject: `New message from ${data.name}`,
       react: EmailTemplate({
         reportHome: false,
