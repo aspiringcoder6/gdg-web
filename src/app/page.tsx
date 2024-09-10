@@ -47,17 +47,17 @@ export default function Page() {
         <ImageSlide />
       </section>
       <div className="lg:bg-[url('../assets/images/banners/banner-6.png')] bg-no-repeat lg:max-xl:bg-contain lg:max-xl:bg-[center_top_4.5rem] xl:bg-cover">
-        <main className="max-w-[1800px] mx-auto mb-20">
-          <section className="features" data-aos="zoom-in-down">
+        <section className="max-w-[1800px] mx-auto mb-20">
+          <div className="features" data-aos="zoom-in-down">
             <h1>
               Highlights of <br className="md:hidden" />
               <span className="text-blue-600">GDSC-HUST</span>
             </h1>
             <p>Google Developer Student Club</p>
-          </section>
+          </div>
           <Highlights />
           <Gallery />
-        </main>
+        </section>
       </div>
       <article className="callout">
         <div
