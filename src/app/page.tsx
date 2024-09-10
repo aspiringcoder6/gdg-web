@@ -9,6 +9,7 @@ import type { Metadata } from "next";
 import Footer from "./comp/Footer/Footer";
 import Link from "next/link";
 import { openGraph } from "@/data/metadata";
+import PopUp from "./comp/Homepage/RecruitsComp/PopUp/PopUp";
 
 export const metadata: Metadata = {
   title: "Trang chủ | GDSC-HUST",
@@ -46,7 +47,7 @@ export default function Page() {
         </section>
         <ImageSlide />
       </section>
-      <div className="lg:bg-[url('../assets/images/banners/banner-6.png')] bg-no-repeat lg:max-xl:bg-contain lg:max-xl:bg-[center_top_4.5rem] xl:bg-cover">
+      <section className="lg:bg-[url('../assets/images/banners/banner-6.png')] bg-no-repeat lg:max-xl:bg-contain lg:max-xl:bg-[center_top_4.5rem] xl:bg-cover">
         <section className="max-w-[1800px] mx-auto mb-20">
           <div className="features" data-aos="zoom-in-down">
             <h1>
@@ -58,7 +59,7 @@ export default function Page() {
           <Highlights />
           <Gallery />
         </section>
-      </div>
+      </section>
       <article className="callout">
         <div
           className="flex flex-col justify-center items-center w-full h-full"
