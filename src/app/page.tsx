@@ -9,7 +9,6 @@ import type { Metadata } from "next";
 import Footer from "./comp/Footer/Footer";
 import Link from "next/link";
 import { openGraph } from "@/data/metadata";
-import PopUp from "./comp/Homepage/RecruitsComp/PopUp/PopUp";
 
 export const metadata: Metadata = {
   title: "Trang chủ | GDSC-HUST",
