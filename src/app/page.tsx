@@ -81,7 +81,7 @@ export default function Page() {
             asChild
             data-aos="fade-down"
             data-aos-delay="200">
-            <Link href="/contact">
+            <Link href="https://www.facebook.com/gdsc.hust/posts/pfbid026jRSsaGi7deYbfcNXrG89ME6gptoVozq2PMjKRFwV9nRjrTSTViWBMaJZMVnRTxHl?rdid=AkjTuQRvh97c4BDm">
               <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
               JOIN US
             </Link>
