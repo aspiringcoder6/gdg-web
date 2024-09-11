@@ -50,11 +50,6 @@ export default function Page() {
       </section>
 
       <section className="lg:bg-[url('../assets/images/banners/banner-6.png')] bg-no-repeat lg:max-xl:bg-contain lg:max-xl:bg-[center_top_4.5rem] xl:bg-cover">
-        <Image
-          src={recruit_banner}
-          alt="Recruit Banner"
-          className="w-full max-w-[1600px] mx-auto -z-10 relative mt-8"
-        />
         <section className="max-w-[1800px] mx-auto mb-20">
           <div className="features" data-aos="zoom-in-down">
             <h1>
@@ -67,7 +62,11 @@ export default function Page() {
           <Gallery />
         </section>
       </section>
-
+      <Image
+        src={recruit_banner}
+        alt="Recruit Banner"
+        className="w-full max-w-[1440px] mx-auto mb-2 md:mb-3 max-laptop:-mt-8 md:max-laptop:-mt-4 laptop:mb-4"
+      />
       <article className="callout">
         <div
           className="flex flex-col justify-center items-center w-full h-full"
