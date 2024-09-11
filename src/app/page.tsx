@@ -11,11 +11,14 @@ import type { Metadata } from "next";
 import Footer from "./comp/Footer/Footer";
 import Link from "next/link";
 import { openGraph } from "@/data/metadata";
+import dynamic from "next/dynamic";
 
 export const metadata: Metadata = {
   title: "Trang chủ | GDSC-HUST",
   openGraph: openGraph("Trang chủ"),
 };
+
+const Popup = dynamic(() => import("./comp/Recruitments/Popup/Popup"));
 
 export default function Page() {
   return (
@@ -81,13 +84,16 @@ export default function Page() {
             asChild
             data-aos="fade-down"
             data-aos-delay="200">
-            <Link href="https://www.facebook.com/gdsc.hust/posts/pfbid026jRSsaGi7deYbfcNXrG89ME6gptoVozq2PMjKRFwV9nRjrTSTViWBMaJZMVnRTxHl?rdid=AkjTuQRvh97c4BDm">
+            <Link
+              href="https://www.facebook.com/gdsc.hust/posts/pfbid026jRSsaGi7deYbfcNXrG89ME6gptoVozq2PMjKRFwV9nRjrTSTViWBMaJZMVnRTxHl?rdid=AkjTuQRvh97c4BDm"
+              target="_blank">
               <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
               JOIN US
             </Link>
           </Button>
         </div>
       </article>
+      <Popup />
       <Footer />
     </>
   );

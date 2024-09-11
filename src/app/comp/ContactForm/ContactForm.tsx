@@ -17,7 +17,6 @@ import {
   DialogClose,
   DialogContent,
   DialogDescription,
-  DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
 import { useState } from "react";
@@ -186,31 +185,30 @@ export default function ContactForm() {
       <Dialog open={open}>
         <DialogContent
           className="py-6 px-4 phone-l:px-6 md:pt-10 md:px-10 mr-8 max-md:w-[90%] rounded-xl"
-          title="hidden">
-          <DialogHeader>
-            <DialogTitle className="flex items-center justify-center flex-col gap-6">
-              <FontAwesomeIcon
-                icon={faCircleCheck}
-                className="text-6xl phone-l:text-7xl md:text-8xl text-teal-500"
-              />
-              <p className="md:mb-3 text-3xl phone-l:text-4xl md:text-[2.65rem] text-zinc-700 font-semibold">
-                Thành công
-              </p>
-            </DialogTitle>
-            <DialogDescription className="text-base md:text-xl text-center pt-3 phone-l:px-2 md:px-6">
-              Cảm ơn bạn đã gửi phản hồi tới cho{" "}
-              <span className="text-blue-600 font-semibold">GDSC-HUST</span>.
-              Chúng tôi sẽ phản hồi lại tới bạn sớm nhất có thể.
-            </DialogDescription>
-            <DialogDescription className="text-base md:text-xl text-center pt-2 md:px-4">
-              Nếu bạn cần hỗ trợ thêm, vui lòng liên hệ với chúng tôi qua số{" "}
-              <span className="text-blue-600 font-semibold">037 838 3131</span>{" "}
-              hoặc email{" "}
-              <span className="text-blue-600 font-semibold">
-                dsc.hust.2020@gmail.com
-              </span>
-            </DialogDescription>
-          </DialogHeader>
+          slot="hidden">
+          <DialogTitle className="flex items-center justify-center flex-col gap-3">
+            <FontAwesomeIcon
+              icon={faCircleCheck}
+              className="text-6xl phone-l:text-7xl md:text-8xl text-teal-500"
+            />
+            <p className="md:mb-3 text-3xl phone-l:text-4xl md:text-[2.65rem] text-zinc-700 font-semibold">
+              Thành công
+            </p>
+          </DialogTitle>
+          <DialogDescription className="text-base md:text-xl text-center phone-l:px-2 md:px-6">
+            Cảm ơn bạn đã gửi phản hồi tới cho{" "}
+            <span className="text-blue-600 font-semibold">GDSC-HUST</span>.
+            Chúng tôi sẽ phản hồi lại tới bạn sớm nhất có thể.
+          </DialogDescription>
+          <DialogDescription className="text-base md:text-xl text-center md:px-4">
+            Nếu bạn cần hỗ trợ thêm, vui lòng liên hệ với chúng tôi qua số{" "}
+            <span className="text-blue-600 font-semibold">037 838 3131</span>{" "}
+            hoặc email{" "}
+            <span className="text-blue-600 font-semibold">
+              dsc.hust.2020@gmail.com
+            </span>
+          </DialogDescription>
+
           <DialogClose asChild>
             <Button
               className="mt-2 md:mt-4 w-5/6 mx-auto p-6 md:p-7 rounded-full text-lg md:text-[1.35rem] bg-teal-600/80 hover:bg-teal-700"
