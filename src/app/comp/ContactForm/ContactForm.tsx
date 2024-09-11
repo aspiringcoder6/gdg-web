@@ -184,7 +184,9 @@ export default function ContactForm() {
         )}
       </Formik>
       <Dialog open={open}>
-        <DialogContent className="py-6 px-4 phone-l:px-6 md:pt-10 md:px-10 mr-8 max-md:w-[90%] rounded-xl">
+        <DialogContent
+          className="py-6 px-4 phone-l:px-6 md:pt-10 md:px-10 mr-8 max-md:w-[90%] rounded-xl"
+          title="hidden">
           <DialogHeader>
             <DialogTitle className="flex items-center justify-center flex-col gap-6">
               <FontAwesomeIcon

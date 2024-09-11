@@ -3,7 +3,7 @@ import logo from "@/assets/images/logos/long logo.png";
 import Image from "next/image";
 import { NavBar, MobileNavBar } from "../NavBar/NavBar";
 import Link from "next/link";
-import Banner from "../Homepage/RecruitsComp/Banner/Banner";
+import Banner from "../Homepage/RecruitsBanner/Banner";
 
 export default function Header() {
   return (
