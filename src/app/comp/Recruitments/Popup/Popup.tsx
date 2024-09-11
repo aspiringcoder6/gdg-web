@@ -21,8 +21,10 @@ export default function Popup() {
   }, []);
 
   return (
-    <Dialog open={open}>
-      <DialogContent className="max-md:w-[90%] p-1.5 rounded-3xl" slot="hidden">
+    <Dialog open={true}>
+      <DialogContent
+        className="max-md:w-[90%] p-1.5 rounded-xl sm:rounded-xl"
+        slot="hidden">
         <Button
           className="bg-transparent absolute left-4 top-4 focus-visible:ring-0 focus-visible:ring-offset-0 focus-visible:ring-transparent hover:bg-transparent"
           onClick={() => setOpen(false)}></Button>
