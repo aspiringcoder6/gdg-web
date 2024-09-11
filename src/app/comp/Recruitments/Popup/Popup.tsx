@@ -21,7 +21,7 @@ export default function Popup() {
   }, []);
 
   return (
-    <Dialog open={true}>
+    <Dialog open={open}>
       <DialogContent
         className="max-md:w-[90%] p-1.5 rounded-xl sm:rounded-xl"
         slot="hidden">
