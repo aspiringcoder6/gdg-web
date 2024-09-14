@@ -1,6 +1,6 @@
 "use client";
 
-import { Dialog, DialogContent, DialogClose } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
@@ -25,6 +25,7 @@ export default function Popup() {
       <DialogContent
         className="max-md:w-[90%] p-1.5 rounded-xl sm:rounded-xl"
         slot="hidden">
+        <DialogTitle className="hidden">Tuyển thành viên GEN 4</DialogTitle>
         <Button
           className="bg-transparent absolute left-4 top-4 focus-visible:ring-0 focus-visible:ring-offset-0 focus-visible:ring-transparent hover:bg-transparent"
           onClick={() => setOpen(false)}></Button>
