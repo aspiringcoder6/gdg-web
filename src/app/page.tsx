@@ -1,7 +1,5 @@
 import "./page.scss";
 import ImageSlide from "./comp/Homepage/Carousel/HeroSlide";
-import Image from "next/image";
-import recruit_banner from "@/assets/images/banners/recruit_gen4.png";
 import Gallery from "./comp/Homepage/Gallery/Gallery";
 import Highlights from "./comp/Homepage/Highlight/Highlights";
 import { Button } from "@/components/ui/button";
@@ -11,14 +9,11 @@ import type { Metadata } from "next";
 import Footer from "./comp/Footer/Footer";
 import Link from "next/link";
 import { openGraph } from "@/data/metadata";
-import dynamic from "next/dynamic";
 
 export const metadata: Metadata = {
   title: "Trang chủ | GDSC-HUST",
   openGraph: openGraph("Trang chủ"),
 };
-
-const Popup = dynamic(() => import("./comp/Recruitments/Popup/Popup"));
 
 export default function Page() {
   return (
@@ -65,11 +60,6 @@ export default function Page() {
           <Gallery />
         </section>
       </section>
-      <Image
-        src={recruit_banner}
-        alt="Recruit Banner"
-        className="w-full max-w-[1440px] mx-auto mb-2 md:mb-3 max-laptop:-mt-8 md:max-laptop:-mt-4 laptop:mb-4"
-      />
       <article className="callout">
         <div
           className="flex flex-col justify-center items-center w-full h-full"
@@ -84,16 +74,13 @@ export default function Page() {
             asChild
             data-aos="fade-down"
             data-aos-delay="200">
-            <Link
-              href="https://www.facebook.com/gdsc.hust/posts/pfbid026jRSsaGi7deYbfcNXrG89ME6gptoVozq2PMjKRFwV9nRjrTSTViWBMaJZMVnRTxHl?rdid=AkjTuQRvh97c4BDm"
-              target="_blank">
+            <Link href="/contact">
               <FontAwesomeIcon icon={faArrowRight} className="mr-4" />
               JOIN US
             </Link>
           </Button>
         </div>
       </article>
-      <Popup />
       <Footer />
     </>
   );
