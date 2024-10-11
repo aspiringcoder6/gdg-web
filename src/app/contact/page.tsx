@@ -1,7 +1,7 @@
 import ContactForm from "@/app/comp/ContactForm/ContactForm";
 import "@/app/comp/Footer/Footer.css";
 import "@/app/contact/page.scss";
-import logo from "@/assets/images/logos/short_logo.svg";
+import logo from "@/assets/images/logos/gdg_hust_short_colored.png";
 import parabol from "@/assets/images/banners/parabola.svg";
 import { Button } from "@/components/ui/button";
 import GoogleIcon from "@/assets/images/icons/Google.svg";
@@ -23,7 +23,7 @@ import { GoogleMapsEmbed } from "@next/third-parties/google";
 import { openGraph } from "@/data/metadata";
 
 export const metadata: Metadata = {
-  title: "Liên hệ | GDSC-HUST",
+  title: "Liên hệ | GDG-HUST",
   openGraph: openGraph("Liên hệ"),
 };
 
@@ -52,10 +52,9 @@ export default function Contact() {
           <section>
             <h1 className="xl:text-6xl lg:text-5xl md:text-[2.5rem] font-semibold mb-8 pt-8 text-gray-600 text-center phone-m:text-3xl phone-s:text-[1.75rem]">
               Liên hệ
-              <span className="text-red-600"> G</span>
-              <span className="text-green-600">D</span>
-              <span className="text-yellow-500">S</span>
-              <span className="text-blue-600">C</span>
+              <span className="text-green-600"> G</span>
+              <span className="text-yellow-500">D</span>
+              <span className="text-blue-600">G</span>
               <span className="text-red-600">-HUST</span>
             </h1>
             <ContactForm />
@@ -76,7 +75,7 @@ export default function Contact() {
                 className="text-green-600"
                 size="lg"
               />
-              <p className="text-gray-700">037 838 3131</p>
+              <p className="text-gray-700">034 386 5069</p>
             </div>
             <div className="flex gap-8 lg:text-xl w-max text-base md:text-lg">
               <FontAwesomeIcon
@@ -85,10 +84,8 @@ export default function Contact() {
                 size="xl"
               />
               <p className="leading-8 -mt-1 text-gray-700">
-                Đại học Bách Khoa Hà Nội <br className="" /> Số 01, Đại Cồ Việt,
-                Hai Bà Trưng,
-                <br className="phone-l:hidden min-[1200px]:max-xl:block" /> Hà
-                Nội
+                Tầng 2, BK Alumni House, <br className="min-[500px]:hidden" />
+                Đại học Bách Khoa Hà Nội
               </p>
             </div>
             <div className="flex gap-8 lg:text-xl w-max text-base md:text-lg">
@@ -116,7 +113,7 @@ export default function Contact() {
           id="GDSC_Contact_Location"
           mode="place"
           apiKey={api_key}
-          q="Cổng+Trần+Đại+Nghĩa+-+Đại+Học+Bách+Khoa+Hà+Nội"
+          q="BK+Alumni+House"
           allowfullscreen={true}
         />
       </div>
@@ -224,7 +221,7 @@ export default function Contact() {
               <div className="max-w-7xl font-medium xl:text-right text-center md:max-lg:text-sm lg:xl:text-base text-gray-700">
                 <p>
                   Copyright © {curr_year}
-                  <span className="font-semibold text-red-600"> GDSC-HUST</span>
+                  <span className="font-semibold text-red-600"> GDG-HUST</span>
                   . <br className="md:hidden" />
                   All Rights Reserved.
                 </p>

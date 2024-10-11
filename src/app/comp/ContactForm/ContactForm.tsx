@@ -133,7 +133,7 @@ export default function ContactForm() {
                     "content-field",
                     errors.message && touched.message && "border-red-600"
                   )}
-                  placeholder="Bạn muốn nhắn gửi gì tới GDSC-HUST?"
+                  placeholder="Bạn muốn nhắn gửi gì tới GDG-HUST?"
                   onFocus={() => {
                     setFieldTouched("message", false);
                   }}
@@ -197,12 +197,12 @@ export default function ContactForm() {
           </DialogTitle>
           <DialogDescription className="text-base md:text-xl text-center phone-l:px-2 md:px-6">
             Cảm ơn bạn đã gửi phản hồi tới cho{" "}
-            <span className="text-blue-600 font-semibold">GDSC-HUST</span>.
-            Chúng tôi sẽ phản hồi lại tới bạn sớm nhất có thể.
+            <span className="text-blue-600 font-semibold">GDG-HUST</span>. Chúng
+            tôi sẽ phản hồi lại tới bạn sớm nhất có thể.
           </DialogDescription>
           <DialogDescription className="text-base md:text-xl text-center md:px-4">
             Nếu bạn cần hỗ trợ thêm, vui lòng liên hệ với chúng tôi qua số{" "}
-            <span className="text-blue-600 font-semibold">037 838 3131</span>{" "}
+            <span className="text-blue-600 font-semibold">034 386 5069</span>{" "}
             hoặc email{" "}
             <span className="text-blue-600 font-semibold">
               dsc.hust.2020@gmail.com

@@ -67,8 +67,12 @@ export function MobileNavBar() {
 
   return (
     <Sheet>
-      <SheetTrigger className="lg:hidden">
-        <FontAwesomeIcon icon={faBars} size="xl" />
+      <SheetTrigger className="lg:hidden grow phone-l:text-right phone-l:text-lg sm:text-xl">
+        <FontAwesomeIcon
+          icon={faBars}
+          size="xl"
+          className="phone-l:me-6 min-[500px]:me-8"
+        />
       </SheetTrigger>
       <SheetContent side={"left"}>
         <nav className="text-xl font-medium tracking-[0.25px] mt-10">

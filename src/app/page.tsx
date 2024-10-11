@@ -11,7 +11,7 @@ import Link from "next/link";
 import { openGraph } from "@/data/metadata";
 
 export const metadata: Metadata = {
-  title: "Trang chủ | GDSC-HUST",
+  title: "Trang chủ | GDG-HUST",
   openGraph: openGraph("Trang chủ"),
 };
 
@@ -27,16 +27,15 @@ export default function Page() {
               We are in together
             </h1>
             <h2 className="text-[3rem] phone-m:text-[3.5rem] md:text-6xl lg:text-[4rem] xl:text-[5rem] 2xl:text-8xl font-semibold md:mb-4 xl:mb-6">
-              <span className="text-red-600">G</span>
-              <span className="text-green-600">D</span>
-              <span className="text-yellow-500">S</span>
-              <span className="text-blue-600">C</span>
+              <span className="text-green-600">G</span>
+              <span className="text-yellow-500">D</span>
+              <span className="text-blue-600">G</span>
               <span className="text-red-600">-HUST</span>
             </h2>
             <p className="text-base md:text-xl lg:max-[1200px]:text-[1rem] min-[1200px]:max-xl:text-[1.2rem] xl:text-[1.3rem] 2xl:text-[1.5rem] xl:me-28 lg:pr-20 lg:leading-7 min-[1200px]:leading-8 xl:leading-9 2xl:leading-10 font-normal">
-              Là một thành viên trong mạng lưới Google Developer Student Clubs
-              (GDSC) toàn cầu, GDSC-HUST luôn cố gắng trở thành một cộng đồng
-              chung lành mạnh{" "}
+              Là một thành viên trong mạng lưới Google Developer Groups on
+              Campus (GDGoC) toàn cầu, GDG-HUST luôn cố gắng trở thành một cộng
+              đồng chung lành mạnh{" "}
               {/*phát triển kỹ năng chuyên môn cũng như các kỹ năng mềm
               tới*/}{" "}
               cho toàn thể sinh viên đam mê công nghệ tại Đại học Bách Khoa Hà
@@ -52,9 +51,9 @@ export default function Page() {
           <div className="features" data-aos="zoom-in-down">
             <h1>
               Highlights of <br className="md:hidden" />
-              <span className="text-blue-600">GDSC-HUST</span>
+              <span className="text-blue-600">GDG-HUST</span>
             </h1>
-            <p>Google Developer Student Club</p>
+            <p>Google Developer Groups on Campus</p>
           </div>
           <Highlights />
           <Gallery />

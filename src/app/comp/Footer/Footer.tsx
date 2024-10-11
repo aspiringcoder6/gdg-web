@@ -8,7 +8,7 @@ import {
   faLinkedin,
   faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
-import logo from "@/assets/images/logos/short_logo.svg";
+import logo from "@/assets/images/logos/gdg_hust_short_colored.png";
 import { faLocationArrow } from "@fortawesome/free-solid-svg-icons";
 import { GoogleMapsEmbed } from "@next/third-parties/google";
 
@@ -37,7 +37,7 @@ export default function Footer() {
               <br></br>
               <div className="grid lg:max-xl:grid-cols-2 lg:max-xl:gap-y-2">
                 <h2 className="mb-3">
-                  <p className="text-gray-600">Số điện thoại: </p> 037 838 3131
+                  <p className="text-gray-600">Số điện thoại: </p> 034 386 5069
                 </h2>
                 <h2 className="mb-3">
                   <p className="text-gray-600">Email: </p>{" "}
@@ -48,8 +48,8 @@ export default function Footer() {
                   - Thứ Sáu | 8 AM - 11 PM
                 </h2>
                 <h2 className="mb-3">
-                  <p className="text-gray-600">Địa chỉ: </p> Số 01, Đại Cồ Việt,
-                  Hai Bà Trưng, Hà Nội
+                  <p className="text-gray-600">Địa chỉ: </p> Tầng 2, BK Alumni
+                  House, Đại học Bách Khoa Hà Nội
                 </h2>
               </div>
             </section>
@@ -97,31 +97,27 @@ export default function Footer() {
                 <h1 className="text-xl font-semibold">Liên kết</h1> <br></br>
                 <div className="flex text-xl gap-5">
                   <Link
-                    href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
+                    href="https://gdg.community.dev/gdg-on-campus-hanoi-university-of-science-technology-hanoi-vietnam/"
                     className="hover:text-blue-500"
-                    target="_blank"
-                  >
+                    target="_blank">
                     <FontAwesomeIcon icon={faGoogle} />
                   </Link>
                   <Link
-                    href="https://www.facebook.com/gdsc.hust"
+                    href="https://www.facebook.com/gdgoc.hust"
                     className="hover:text-blue-500"
-                    target="_blank"
-                  >
+                    target="_blank">
                     <FontAwesomeIcon icon={faFacebookF} />
                   </Link>
                   <Link
                     href="https://www.linkedin.com/company/gdsc-hust/mycompany/"
                     className="hover:text-blue-500"
-                    target="_blank"
-                  >
+                    target="_blank">
                     <FontAwesomeIcon icon={faLinkedin} />
                   </Link>
                   <Link
                     href="https://www.youtube.com/@gdsc-hanoiuniversityofscie5925"
                     className="hover:text-blue-500"
-                    target="_blank"
-                  >
+                    target="_blank">
                     <FontAwesomeIcon icon={faYoutube} />
                   </Link>
                 </div>
@@ -133,7 +129,7 @@ export default function Footer() {
                     id="GDSC_Location"
                     mode="place"
                     apiKey={api_key}
-                    q="Cổng+Trần+Đại+Nghĩa+-+Đại+Học+Bách+Khoa+Hà+Nội"
+                    q="BK+Alumni+House"
                     allowfullscreen={true}
                   />
                 </div>
@@ -147,7 +143,7 @@ export default function Footer() {
         <div className="max-w-7xl py-4 font-normal text-center">
           <p>
             Copyright © {curr_year}
-            <span className="font-semibold text-red-600"> GDSC-HUST</span>.{" "}
+            <span className="font-semibold text-red-600"> GDG-HUST</span>.{" "}
             <br className="md:hidden" />
             All Rights Reserved.
           </p>

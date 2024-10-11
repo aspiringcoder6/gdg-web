@@ -16,7 +16,7 @@ import g1 from "@/assets/images/gallery/banner_2.jpg";
 import { openGraph } from "@/data/metadata";
 
 export const metadata: Metadata = {
-  title: "Về chúng tôi | GDSC-HUST",
+  title: "Về chúng tôi | GDG-HUST",
   openGraph: openGraph("Về chúng tôi"),
 };
 
@@ -56,8 +56,8 @@ export default function Page() {
               <p className="mb-4 xl:mb-10">
                 <span className="font-semibold text-red-600">Google </span>
                 <span className="font-semibold text-green-600">Developer </span>
-                <span className="font-semibold text-yellow-500">Student </span>
-                <span className="font-semibold text-blue-600">Clubs </span>
+                <span className="font-semibold text-yellow-500">Groups </span>
+                <span className="font-semibold text-blue-600">on Campus </span>
                 là một cộng đồng năng động và đa dạng, được tạo ra để kết nối và
                 truyền cảm hứng cho những sinh viên tại các trường Đại học trên
                 toàn quốc, những người sở hữu niềm đam mê sâu sắc đối với công
@@ -106,12 +106,12 @@ export default function Page() {
                   <span className="font-semibold text-green-600">
                     Developer{" "}
                   </span>
-                  <span className="font-semibold text-yellow-500">
-                    Student{" "}
-                  </span>
-                  <span className="font-semibold text-blue-600">Clubs </span> là
-                  cầu nối giúp sinh viên thu hẹp khoảng cách giữa lý thuyết và
-                  thực tiễn.
+                  <span className="font-semibold text-yellow-500">Groups </span>
+                  <span className="font-semibold text-blue-600">
+                    on Campus{" "}
+                  </span>{" "}
+                  là cầu nối giúp sinh viên thu hẹp khoảng cách giữa lý thuyết
+                  và thực tiễn.
                 </p>
                 <p className="lg:text-lg xl:text-xl mb-5">
                   <FontAwesomeIcon

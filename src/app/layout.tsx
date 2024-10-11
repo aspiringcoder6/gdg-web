@@ -12,10 +12,10 @@ config.autoAddCss = false;
 const notosans = Noto_Sans({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://gdsc.vn"),
+  metadataBase: new URL("https://gdgoc.org/"),
   authors: [
     {
-      name: "GDSC-HUST",
+      name: "GDG-HUST",
       url: "https://gdsc.community.dev/hanoi-university-of-science-technology-hust",
     },
     {
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     },
   ],
   description:
-    "GDSC-HUST rất vinh dự là một thành viên trong mạng lưới Google Developer Student Clubs toàn cầu. GDSC-HUST luôn cố gắng mang lại một cộng đồng lành mạnh, phát triển kỹ năng chuyên môn cũng như các kỹ năng mềm tới cho toàn thể sinh viên đam mê công nghệ tại Đại học Bách Khoa Hà Nội.",
+    "GDG-HUST rất vinh dự là một thành viên trong mạng lưới Google Developer Groups on Campus toàn cầu. GDG-HUST luôn cố gắng mang lại một cộng đồng lành mạnh, phát triển kỹ năng chuyên môn cũng như các kỹ năng mềm tới cho toàn thể sinh viên đam mê công nghệ tại Đại học Bách Khoa Hà Nội.",
 };
 
 export default function RootLayout({

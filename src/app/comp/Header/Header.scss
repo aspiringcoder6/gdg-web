@@ -3,10 +3,10 @@
 @layer components {
   .header {
     --header-text: hsla(210, 4%, 35%, 1);
-    @apply flex max-lg:items-center justify-around text-[var(--header-text)] lg:pt-4 bg-neutral-50 bg-opacity-90 shadow-md sticky top-0 z-50;
+    @apply flex max-lg:items-center max-phone-m:px-2 phone-m:px-1 phone-m:pr-2 phone-l:px-4 lg:justify-around text-[var(--header-text)] lg:pt-2.5 lg:pb-1 bg-neutral-50 bg-opacity-90 shadow-md sticky top-0 z-50;
   }
 
   .logo {
-    @apply max-lg:w-64 max-lg:py-5 pb-[0.85rem];
+    @apply max-phone-m:w-72 w-80 sm:w-96 xl:w-[28rem] max-lg:py-4;
   }
 }
