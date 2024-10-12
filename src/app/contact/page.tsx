@@ -129,7 +129,7 @@ export default function Contact() {
                 className="xl:py-6 xl:px-6 xl:mr-5 rounded-xl xl:text-xl phone-m:py-4 phone-s:text-base text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
                 asChild>
                 <Link
-                  href="https://gdsc.community.dev/hanoi-university-of-science-technology-hust/"
+                  href="https://gdg.community.dev/gdg-on-campus-hanoi-university-of-science-technology-hanoi-vietnam/"
                   className="flex items-center
                   phone-m:max-sm:mr-0"
                   target="_blank">
@@ -146,7 +146,7 @@ export default function Contact() {
                 className="xl:py-6 xl:px-6 xl:mr-5 sm:mr-0 rounded-xl xl:text-xl sm:py-4 sm:px-4 phone-m:py-4 phone-m:px-3 phone-s:text-base text-blue-600/85 font-semibold bg-stone-100 hover:bg-blue-100"
                 asChild>
                 <Link
-                  href="https://www.facebook.com/gdsc.hust"
+                  href="https://www.facebook.com/gdgoc.hust"
                   className=" flex items-center"
                   target="_blank">
                   <Image
