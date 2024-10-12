@@ -84,7 +84,8 @@ export default function Contact() {
                 size="xl"
               />
               <p className="leading-8 -mt-1 text-gray-700">
-                Tầng 2, BK Alumni House, <br className="min-[500px]:hidden" />
+                Tầng 2, BK Alumni House,{" "}
+                <br className="min-[500px]:max-[1200px]:hidden" />
                 Đại học Bách Khoa Hà Nội
               </p>
             </div>
