@@ -30,7 +30,7 @@
   }
 
   .banner {
-    @apply bg-[url('../../assets/images/banners/glr2.png')] bg-cover bg-center bg-no-repeat h-60 lg:h-80 xl:h-[450px] 2xl:h-[500px] flex items-end xl:justify-center relative;
+    @apply bg-[url('../../assets/images/banners/grp1.jpg')] bg-cover bg-[center_80%] bg-no-repeat h-60 lg:h-80 xl:h-[450px] 2xl:h-[500px] flex items-end xl:justify-center relative;
 
     &::before {
       content: "";

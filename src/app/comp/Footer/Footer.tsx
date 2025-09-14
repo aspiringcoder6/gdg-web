@@ -40,8 +40,7 @@ export default function Footer() {
                   <p className="text-gray-600">Số điện thoại: </p> 034 386 5069
                 </h2>
                 <h2 className="mb-3">
-                  <p className="text-gray-600">Email: </p>{" "}
-                  dsc.hust.2020@gmail.com
+                  <p className="text-gray-600">Email: </p> gdgoc.hust@gmail.com
                 </h2>
                 <h2 className="mb-3">
                   <p className="text-gray-600">Thời gian hoạt động: </p> Thứ Hai
@@ -99,25 +98,29 @@ export default function Footer() {
                   <Link
                     href="https://gdg.community.dev/gdg-on-campus-hanoi-university-of-science-technology-hanoi-vietnam/"
                     className="hover:text-blue-500"
-                    target="_blank">
+                    target="_blank"
+                  >
                     <FontAwesomeIcon icon={faGoogle} />
                   </Link>
                   <Link
                     href="https://www.facebook.com/gdgoc.hust"
                     className="hover:text-blue-500"
-                    target="_blank">
+                    target="_blank"
+                  >
                     <FontAwesomeIcon icon={faFacebookF} />
                   </Link>
                   <Link
                     href="https://www.linkedin.com/company/gdsc-hust/mycompany/"
                     className="hover:text-blue-500"
-                    target="_blank">
+                    target="_blank"
+                  >
                     <FontAwesomeIcon icon={faLinkedin} />
                   </Link>
                   <Link
                     href="https://www.youtube.com/@gdsc-hanoiuniversityofscie5925"
                     className="hover:text-blue-500"
-                    target="_blank">
+                    target="_blank"
+                  >
                     <FontAwesomeIcon icon={faYoutube} />
                   </Link>
                 </div>

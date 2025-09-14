@@ -17,12 +17,12 @@ export default function EmailTemplate({
           <main className="max-w-[1200px] mx-auto">
             <Img
               src="https://gdsc.vn/background.png"
-              alt="GDSC-HUST"
+              alt="GDG-HUST"
               className="rounded-t-xl bg-blue-100"
             />
             <Img
               src="https://gdsc.vn/logo.png"
-              alt="GDSC-HUST"
+              alt="GDG-HUST"
               className="mt-10"
             />
             {reportHome ? (
@@ -39,8 +39,8 @@ export default function EmailTemplate({
               <div className="text-center">
                 <p>
                   Copyright © {curr_year}
-                  <span className="font-semibold text-red-600"> GDSC-HUST</span>
-                  . All Rights Reserved.
+                  <span className="font-semibold text-red-600"> GDG-HUST</span>.
+                  All Rights Reserved.
                 </p>
               </div>
             </article>
@@ -63,7 +63,7 @@ const ThankYouEmail = ({ name }: { name: string }) => (
         </p>
         <p className="text-xl pt-2 pr-20">
           Cảm ơn bạn đã gửi phản hồi tới cho{" "}
-          <span className="text-blue-600 font-semibold">GDSC-HUST</span>. Chúng
+          <span className="text-blue-600 font-semibold">GDG-HUST</span>. Chúng
           tôi sẽ phản hồi lại tới bạn sớm nhất có thể.
         </p>
         <p className="text-xl pt-2 pr-20">
@@ -71,7 +71,7 @@ const ThankYouEmail = ({ name }: { name: string }) => (
           <span className="text-blue-600 font-semibold">037 838 3131</span> hoặc
           email{" "}
           <span className="text-blue-600 font-semibold">
-            dsc.hust.2020@gmail.com
+            gdgoc.hust@gmail.com
           </span>
         </p>
       </article>

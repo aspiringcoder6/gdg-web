@@ -55,7 +55,7 @@ export default function ContactForm() {
           if (error) {
             setError(false);
           }
-          await axios.post("/api/send", values).then(res => {
+          await axios.post("/api/send", values).then((res) => {
             if (!res.data.error_state) {
               formikBag.resetForm();
               setOpen(true);
@@ -66,7 +66,8 @@ export default function ContactForm() {
           });
           formikBag.setSubmitting(false);
         }}
-        validateOnBlur>
+        validateOnBlur
+      >
         {({ errors, touched, setFieldTouched, isSubmitting }) => (
           <Form className="mt-8 flex flex-col" autoComplete="off">
             <section className="grid lg:grid-cols-2 gap-x-4">
@@ -168,7 +169,8 @@ export default function ContactForm() {
                   type="submit"
                   className="form-button"
                   disabled={isSubmitting}
-                  aria-disabled={isSubmitting}>
+                  aria-disabled={isSubmitting}
+                >
                   <FontAwesomeIcon icon={faArrowRight} className="mr-3" />
                   Gửi
                 </Button>
@@ -185,7 +187,8 @@ export default function ContactForm() {
       <Dialog open={open}>
         <DialogContent
           className="py-6 px-4 phone-l:px-6 md:pt-10 md:px-10 mr-8 max-md:w-[90%] rounded-xl"
-          slot="hidden">
+          slot="hidden"
+        >
           <DialogTitle className="flex items-center justify-center flex-col gap-3">
             <FontAwesomeIcon
               icon={faCircleCheck}
@@ -205,7 +208,7 @@ export default function ContactForm() {
             <span className="text-blue-600 font-semibold">034 386 5069</span>{" "}
             hoặc email{" "}
             <span className="text-blue-600 font-semibold">
-              dsc.hust.2020@gmail.com
+              gdgoc.hust@gmail.com
             </span>
           </DialogDescription>
 
@@ -214,7 +217,8 @@ export default function ContactForm() {
               className="mt-2 md:mt-4 w-5/6 mx-auto p-6 md:p-7 rounded-full text-lg md:text-[1.35rem] bg-teal-600/80 hover:bg-teal-700"
               onClick={() => {
                 setOpen(false);
-              }}>
+              }}
+            >
               Quay về trang
             </Button>
           </DialogClose>

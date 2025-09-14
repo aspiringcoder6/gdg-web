@@ -9,8 +9,8 @@ export async function POST(req: NextRequest) {
 
   try {
     const sender_home = await resend.emails.send({
-      from: "GDSC-HUST Homepage <noreply_gdsc_hust@resend.dev>",
-      to: ["minhhaihoang2312@gmail.com", "dsc.hust.2020@gmail.com"],
+      from: "GDG-HUST Homepage <noreply_gdsc_hust@resend.dev>",
+      to: ["minhhaihoang2312@gmail.com", "gdgoc.hust@gmail.com"],
       subject: `New message from ${data.name}`,
       react: EmailTemplate({
         reportHome: true,
@@ -19,7 +19,7 @@ export async function POST(req: NextRequest) {
     });
 
     const sender_client = await resend.emails.send({
-      from: "GDSC-HUST Homepage <noreply_gdsc_hust@resend.dev>",
+      from: "GDG-HUST Homepage <noreply_gdsc_hust@resend.dev>",
       to: ["minhhaihoang2312@gmail.com", data.email],
       subject: `New message from ${data.name}`,
       react: EmailTemplate({

@@ -8,7 +8,7 @@ export default function Header() {
   return (
     <header className="header" id="header">
       <Link href="/">
-        <Image src={logo} alt="GDSC logo" width={476} className="logo" />
+        <Image src={logo} alt="GDG logo" width={476} className="logo" />
       </Link>
       <NavBar />
       <MobileNavBar />
